@@ -51053,6 +51053,40 @@
             "ja": ""
           },
           "icon": "./data/savior-skill-assets/skills/1064_0-espr.webp",
+          "levelSummaries": [
+            {
+              "level": 1,
+              "description": {
+                "ko": "궁극기 사용 후 궁극기 피해량 +10%씩 (최대 +30%)",
+                "en": "Ultimate Skill DMG +10% per use (max +30%)",
+                "ja": "究極スキル使用後、究極スキルダメージ +10％ずつ（最大 +30％）"
+              }
+            },
+            {
+              "level": 2,
+              "description": {
+                "ko": "공격력 +5% · 궁극기 사용 후 궁극기 피해량 +10%씩 (최대 +30%)",
+                "en": "ATK +5% · Ultimate Skill DMG +10% per use (max +30%)",
+                "ja": "攻撃力 +5％・究極スキル使用後、究極スキルダメージ +10％ずつ（最大 +30％）"
+              }
+            },
+            {
+              "level": 3,
+              "description": {
+                "ko": "공격력 +10% · 궁극기 사용 후 궁극기 피해량 +20%씩 (최대 +60%)",
+                "en": "ATK +10% · Ultimate Skill DMG +20% per use (max +60%)",
+                "ja": "攻撃力 +10％・究極スキル使用後、究極スキルダメージ +20％ずつ（最大 +60％）"
+              }
+            },
+            {
+              "level": 4,
+              "description": {
+                "ko": "공격력 +15% · 궁극기 사용 후 궁극기 피해량 +30%씩 (최대 +90%)",
+                "en": "ATK +15% · Ultimate Skill DMG +30% per use (max +90%)",
+                "ja": "攻撃力 +15％・究極スキル使用後、究極スキルダメージ +30％ずつ（最大 +90％）"
+              }
+            }
+          ],
           "buffs": [
             {
               "name": {
