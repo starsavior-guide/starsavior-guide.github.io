@@ -1297,11 +1297,15 @@
     .journey-category-row { display:flex; justify-content:center; gap:7px; margin-top:10px; flex-wrap:wrap; }
     .journey-category-button { min-height:40px; padding:0 13px; border:1px solid var(--line-strong); border-radius:10px; background:var(--surface-2); color:var(--text); font:inherit; font-size:13px; font-weight:900; cursor:pointer; }
     .journey-category-button.is-active { border-color:color-mix(in srgb,var(--accent) 70%,var(--line)); background:color-mix(in srgb,var(--accent) 64%,#004b8c); color:#fff; }
-    .journey-legend { display:flex; width:max-content; max-width:100%; margin:12px auto 0; overflow:hidden; border:1px solid var(--line-strong); border-radius:10px; background:#03070d; }
-    .journey-legend span { display:inline-flex; align-items:center; gap:8px; padding:7px 11px; color:var(--text); font-size:12px; font-weight:850; }
-    .journey-legend i { width:28px; height:25px; border-radius:5px; }
-    .journey-legend i.success { background:rgba(0,83,48,.65); }
-    .journey-legend i.failure { background:rgba(104,13,20,.55); }
+    .journey-legend { display:flex; width:max-content; max-width:100%; margin:12px auto 0; overflow:hidden; border:1px solid var(--line-strong); border-radius:10px; background:#161e2b; }
+    .journey-legend span { display:inline-flex; align-items:center; gap:8px; padding:7px 11px; color:#f4f7fb; font-size:12px; font-weight:850; }
+    .journey-legend i { flex:0 0 28px; width:28px; height:25px; border-radius:5px; }
+    .journey-legend i.success { background:#54b987; }
+    .journey-legend i.failure { background:#df6d73; }
+    html[data-theme="light"] .journey-legend { background:#f6f8fb; }
+    html[data-theme="light"] .journey-legend span { color:#172033; }
+    html[data-theme="light"] .journey-legend i.success { background:#167344; }
+    html[data-theme="light"] .journey-legend i.failure { background:#b52c3e; }
     .journey-results { display:grid; gap:14px; padding:16px; }
     .journey-status { padding:46px 16px; color:var(--muted); font-size:15px; font-weight:850; text-align:center; }
     .journey-status.error { color:#ff9da6; }
