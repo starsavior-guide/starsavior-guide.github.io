@@ -19,7 +19,7 @@ with tarfile.open("/tmp/journey-source.tar.gz","r:gz") as archive:
         return x
     data=prune(data)
     old=json.loads((root/"data/journey/ko/journey.json").read_text())
-    data["_categories"]={e["title"]:e["categories"][0] for e in old["events"] if e.get("categories")}
+    data["_categories"]={"리세트의 일과":"reset","리세트의 유혹":"reset","리세트의 행운":"reset","리세트의 휴가":"reset","리세트의 우울":"reset","리세트의 친구":"reset","레이더스 인카운터 승리":"raid","레이더스 인카운터 패배":"raid","슬라포칼립스 승리":"raid","슬라포칼립스 패배":"raid","스틸 컴 인 승리":"raid","스틸 컴 인 패배":"raid","런 어 웨이 솔저스 승리":"raid","런 어 웨이 솔저스 패배":"raid","노 포션, 노 패션! 승리":"raid","노 포션, 노 패션! 패배":"raid","미궁 탐사":"aganon","습격":"aganon","구명의 선물":"aganon","갑작스러운 조우 - 슬라임":"aganon","단원과의 식사":"aganon","단원과의 관람":"aganon","단원과의 대화":"aganon","단원과의 산책":"aganon","비치발리볼 대회 예선전":"flora","비치발리볼 대회 준결승전":"flora","행복의 선물":"flora","비치발리볼 대회 결승전 승리":"flora","갑작스러운 조우 - 약탈자":"flora","온천 축제 준비":"kalaid","축제의 불청객":"kalaid","인연의 선물":"kalaid","물길 개척단 호위 승리":"kalaid","갑작스러운 조우 - 강도 기사":"kalaid","오늘의 날씨 - 돌풍":"weather","오늘의 날씨 - 호우":"weather","오늘의 날씨 - 쾌청":"weather","오늘의 날씨 - 안개":"weather","오늘의 날씨 - 낙뢰":"weather","오늘의 날씨 - 순풍":"weather","오늘의 날씨 - 열대야":"weather","오늘의 날씨 - 폭설":"weather"}
     b=json.dumps(data,ensure_ascii=False,separators=(",",":")).encode()
     assert sha(b)=="08af11a4b7c49f3d073a0d437ff65bba36294fd5","Transformed data mismatch"
     (target/"journey-choice.json").write_bytes(b)

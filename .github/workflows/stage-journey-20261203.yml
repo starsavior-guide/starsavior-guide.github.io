@@ -5,6 +5,7 @@ on:
       - preview/journey-20261203
     paths:
       - .github/workflows/stage-journey-20261203.yml
+      - .journey-staging/stage.py
 permissions:
   contents: write
 jobs:
@@ -26,6 +27,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add app-core.js data/journey-20261203
           git rm -r .journey-staging
-          git rm .github/workflows/stage-journey-20261203.yml
           git commit -m 'Restore local Journey database with validated 2026-12-03 snapshot'
           git push origin HEAD:refs/heads/preview/journey-20261203
