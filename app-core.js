@@ -11749,7 +11749,7 @@ function latestJourneyEntity(ref, doc) {
   return ref ? (doc._entities?.[ref.kind]?.[String(ref.id)] || ref) : null;
 }
 function latestJourneyStat(s,doc) { return `${latestJourneyText(doc._labels?.[s.type]) || s.type || ''} ${Number(s.value)>=0?'+':''}${s.value ?? ''}`; }
-function latestJourneyDetails(ref,doc,effectOnly=false) {
+function latestJourneyDetails(ref,doc,effectOnly=false,inline=false) {
   const e=latestJourneyEntity(ref,doc); if(!e)return '';
   const w=latestJourneyWords(); const lines=[];
   if(!effectOnly) for(const text of [e.desc,e.description]) if(latestJourneyText(text))lines.push(`<div>${latestJourneyRich(text)}</div>`);
@@ -11764,6 +11764,7 @@ function latestJourneyDetails(ref,doc,effectOnly=false) {
   if(e.req_coin)lines.push(`<div>${escapeHtml(latestJourneyText(doc._labels?.RT_COIN))} ${escapeHtml(String(e.req_coin))}</div>`);
   if(!effectOnly && e.events?.length)lines.push(`<div>${escapeHtml(w.source)}: ${e.events.map(t=>escapeHtml(latestJourneyText(t))).join(' · ')}</div>`);
   if(!lines.length)return '';
+  if(inline) return `<div class="journey-inline-effect">${lines.map(line=>`<p>${line.replace(/^<div>|<\/div>$/g,"")}</p>`).join("")}</div>`;
   return `<details class="journey-arcana-reward-description"><summary>${escapeHtml(w.detail)}</summary>${lines.join('')}</details>`;
 }
 
@@ -11794,34 +11795,61 @@ function latestJourneyTrainingRelics(r,doc,renderOption) {
   return `<div class="journey-arcana-reward-alternative"><section class="journey-relic-support-group" style="margin:6px 0;padding:8px;border:1px solid rgba(128,128,128,.28);border-radius:8px;min-width:0"><div style="font-weight:750;margin-bottom:6px;word-break:keep-all;overflow-wrap:anywhere">${escapeHtml(words.heading)}</div>${refs.map(renderOption).join('')}${group.ids.includes(5370012)?`<div class="journey-arcana-reward-description">${escapeHtml(words.note)}</div>`:''}</section></div>`;
 }
 function latestJourneyReward(r,doc,isAncientRelic=false) {
-  const w=latestJourneyWords(), ref=r.ref || r.target_ref;
+  const w=latestJourneyWords(),ref=r.ref || r.target_ref,entity=latestJourneyEntity(ref,doc);
   const refs=r.option_refs || [];
   const isTrainingLink=r.type==="RT_JOURNEY_ITEM" && latestJourneyRelicGroups(doc).some(g=>g.token===Number(r.reward_id));
-  const renderOption=o=>`<div class="journey-result-block tone-neutral"><div class="journey-arcana-reward-main">${latestJourneyIcon(o)}<span>${escapeHtml(latestJourneyText(o.name))}</span></div>${latestJourneyDetails(o,doc,(isAncientRelic || isTrainingLink) && Number(o.id)>=5370001 && Number(o.id)<=5370012)}</div>`;
+  const renderOption=o=>{const only=(isAncientRelic || isTrainingLink) && Number(o.id)>=5370001 && Number(o.id)<=5370012;
+    return '<div class="arcana-reward-item is-rich journey-ui-rich">'+latestJourneyIcon(o)+'<div><div class="arcana-reward-title"><span>'+escapeHtml(latestJourneyText(o.name))+'</span></div>'+latestJourneyDetails(o,doc,only,true)+'</div></div>';
+  };
   const training=latestJourneyTrainingRelics(r,doc,renderOption);
   if(training) return training;
   const options=isAncientRelic && r.type==="NT_CHARM" ? latestJourneyRelicOptions(refs,renderOption,doc) : refs.map(renderOption).join('');
-  return `<div class="journey-arcana-reward-alternative"><div class="journey-arcana-reward-main">${latestJourneyIcon(ref,r.icon)}<span class="journey-arcana-reward-label">${latestJourneyRich(r.text)}</span></div>${latestJourneyDetails(ref,doc)}${options?`<details open class="journey-arcana-reward-description"><summary>${escapeHtml(w.options)} (${r.option_refs.length})</summary>${options}</details>`:''}</div>`;
+  const statIcons={JST_POWER:"power",JST_HEALTH:"health",JST_ENDURANCE:"endurance",JST_FOCUS:"focus",JST_PROTECT:"protect"};
+  const statIcon=r.type==="RT_STAT" && statIcons[r.reward_stat] ? '<img src="./data/arcana-assets/status/'+statIcons[r.reward_stat]+'.webp" alt="" loading="lazy">' : '';
+  const icon=statIcon || latestJourneyIcon(ref,r.icon);
+  const numeric=String(latestJourneyText(r.text)).match(/^(.*?)\s+([+-]\s*\d+(?:[.,]\d+)?%?(?:\s*[~～–]\s*[+-]?\s*\d+(?:[.,]\d+)?%?)?)$/);
+  const numberMarkup=value=>value?'<strong class="'+(String(value).trim().startsWith("-")?'is-negative':'')+'">'+escapeHtml(value)+'</strong>':'';
+  if(ref || options) {
+    let label=latestJourneyText(r.text), amount="", details="";
+    if(r.type==="RT_JOURNEY_BUFF" && entity?.name) {
+      label=latestJourneyText(entity.name);
+      const template=latestJourneyText(doc._templates?.turn);
+      const turns=Number(r.min);
+      if(Number.isFinite(turns) && turns>0) amount=template.includes('{0}')?template.replace('{0}',turns):String(turns)+({ko:'턴',en:' turns',ja:'ターン'}[currentLanguage]||'');
+      details=latestJourneyText(entity.desc)?'<p>'+latestJourneyRich(entity.desc)+'</p>':latestJourneyDetails(ref,doc,false,true);
+    } else if((r.type==="RT_SE_POTEN" || r.type==="RT_STAT_POTEN") && entity?.name) {
+      label=latestJourneyText(entity.name);
+      // Keep explicit discount/amount qualifiers from the source.
+      const original=latestJourneyText(r.text);
+      if(original && original!==label && original.includes(label)) label=original;
+      details=latestJourneyDetails(ref,doc,false,true);
+    } else {
+      details=latestJourneyDetails(ref,doc,false,true);
+    }
+    return '<div class="arcana-reward-item is-rich journey-ui-rich">'+icon+'<div><div class="arcana-reward-title"><span>'+escapeHtml(label)+'</span>'+numberMarkup(amount)+'</div>'+details+(options?'<details open class="journey-ui-options"><summary>'+escapeHtml(w.options)+' ('+refs.length+')</summary>'+options+'</details>':'')+'</div></div>';
+  }
+  return '<div class="arcana-reward-item">'+icon+'<span>'+escapeHtml(numeric?numeric[1]:latestJourneyText(r.text))+'</span>'+numberMarkup(numeric?.[2])+'</div>';
 }
 function latestJourneyOutcome(groups,tone,doc,isAncientRelic=false) {
-  if(!groups?.length)return ''; const labels=getJourneyLabels(),w=latestJourneyWords();
-  return `<div class="journey-result-block journey-arcana-structured-outcome tone-${tone}"><div class="journey-arcana-outcome-title">${escapeHtml(labels[tone==='success'?'success':'failure'])}</div>${groups.map(g=>`<div class="journey-arcana-reward-group">${g.map((r,i)=>(i?`<span class="journey-arcana-reward-or">${escapeHtml(w.or)}</span>`:'')+latestJourneyReward(r,doc,isAncientRelic)).join('')}</div>`).join('')}</div>`;
+  if(!groups?.length)return '';
+  return '<div class="arcana-choice-result is-'+tone+'"><strong>'+escapeHtml(arcanaUi(tone))+'</strong><div>'+groups.map(g=>'<div class="arcana-reward-group">'+g.map((r,i)=>(i?'<span class="arcana-reward-or">'+escapeHtml(latestJourneyWords().or)+'</span>':'')+latestJourneyReward(r,doc,isAncientRelic)).join('')+'</div>').join('')+'</div></div>';
 }
 function latestJourneyVariants(choice) {
   const selected=({easy:'SD_EASY',normal:'SD_NORMAL',hard:'SD_HARD'})[journeyDatabaseState.difficulty];
   return (choice.variants||[]).filter(v=>!selected || !v.difficulty_keys?.length || v.difficulty_keys.includes(selected));
 }
 function latestJourneyEventVisible(e) {return (e.choices||[]).some(c=>latestJourneyVariants(c).length);}
-function latestJourneyEvent(e,doc) {
+function latestJourneyEvent(e,doc,eventIndex=0) {
   const isAncientRelic=e?.name?.['ko-KR']==='고대 구원자의 유물';
-  const w=latestJourneyWords(); const list=(e.choices||[]).map((c,i)=>({c,i,vs:latestJourneyVariants(c)})).filter(x=>x.vs.length);
-  const variants=(vs)=>vs.map((v,i)=>{
-    const meta=[...(v.difficulties||[]),...(v.battle_names||[])].map(latestJourneyText).filter(Boolean).map(s=>`<span class="journey-data-row is-difficulty">${escapeHtml(s)}</span>`).join(' ');
-    const cond=v.condition?`<div class="journey-result-block tone-neutral"><div class="journey-arcana-outcome-title">${escapeHtml(w.condition)}</div>${latestJourneyReward(v.condition,doc)}</div>`:'';
+  const w=latestJourneyWords();
+  const list=(e.choices||[]).map((c,i)=>({c,i,vs:latestJourneyVariants(c)})).filter(x=>x.vs.length);
+  const variants=vs=>vs.map((v,i)=>{
+    const meta=[...(v.difficulties||[]),...(v.battle_names||[])].map(latestJourneyText).filter(Boolean).map(t=>'<span class="journey-data-row is-difficulty">'+escapeHtml(t)+'</span>').join(' ');
+    const cond=v.condition?'<div class="arcana-choice-result journey-ui-condition"><strong>'+escapeHtml(w.condition)+'</strong><div>'+latestJourneyReward(v.condition,doc)+'</div></div>':'';
     const outcomes=latestJourneyOutcome(v.success_rewards,'success',doc,isAncientRelic)+latestJourneyOutcome(v.failure_rewards,'failure',doc,isAncientRelic);
-    return `<div class="journey-result-block tone-neutral">${vs.length>1?`<div class="journey-arcana-outcome-title">${escapeHtml(w.variant)} ${i+1}</div>`:''}${meta}${cond}${outcomes||`<div class="journey-data-row">${escapeHtml(w.none)}</div>`}</div>`;
+    return '<div class="journey-ui-variant">'+(vs.length>1?'<div class="journey-ui-variant-label">'+escapeHtml(w.variant)+' '+(i+1)+'</div>':'')+meta+cond+(outcomes||'<div class="journey-data-row">'+escapeHtml(w.none)+'</div>')+'</div>';
   }).join('');
-  return `<section class="journey-arcana-event-group"><div class="journey-arcana-event-title">${escapeHtml(latestJourneyText(e.name))}</div>${e.type?`<div class="journey-data-row is-difficulty">${escapeHtml(latestJourneyText(e.type))}</div>`:''}${(e.times||[]).map(t=>`<span class="journey-data-row is-difficulty">${escapeHtml(String(t))}</span>`).join('')}${list.map(({c,i,vs})=>`<div class="journey-arcana-choice-stack"><div class="journey-arcana-choice-title">${latestJourneyText(c.name)||list.length>1?`<span>${i+1}</span> ${escapeHtml(latestJourneyText(c.name))}`:''}</div>${variants(vs.slice(0,15))}${vs.length>15?`<details><summary>${escapeHtml(w.more)} (${vs.length-15})</summary>${variants(vs.slice(15))}</details>`:''}</div>`).join('')}</section>`;
+  return '<article class="arcana-event journey-ui-event"><h3><span>'+(eventIndex+1)+'</span>'+escapeHtml(latestJourneyText(e.name))+'</h3>'+((e.times||[]).map(t=>'<span class="journey-data-row is-difficulty">'+escapeHtml(String(t))+'</span>').join(''))+'<div class="arcana-choice-list">'+list.map(({c,i,vs})=>'<div class="arcana-choice"><h4><span>'+(i+1)+'</span>'+escapeHtml(latestJourneyText(c.name)||arcanaUi('automatic'))+'</h4>'+variants(vs.slice(0,15))+(vs.length>15?'<details><summary>'+escapeHtml(w.more)+' ('+(vs.length-15)+')</summary>'+variants(vs.slice(15))+'</details>':'')+'</div>').join('')+'</div></article>';
 }
 function latestJourneyNormalizeSearch(v) {
   return String(v || '').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
@@ -11884,7 +11912,7 @@ function renderLatestJourneyResults() {
   if(s.latestKey!==key){s.latestKey=key;s.latestLimit=20;}
   const limit=s.latestLimit||20;
   const external=`<div class="journey-data-row"><a href="https://starsavior-journey-choice.pages.dev/journey-choice" target="_blank" rel="noopener noreferrer">${escapeHtml(w.external)} ↗</a></div>`;
-  out.innerHTML=external+`<div class="journey-data-row">${escapeHtml(w.count)}: ${cards.length}</div>`+(cards.length?cards.slice(0,limit).map(({a,e})=>a?`<article class="journey-entry-card journey-arcana-card"><div class="journey-data-row is-title">[${escapeHtml(l.arcana)}] ${escapeHtml(latestJourneyText(a.name))}</div><div class="journey-data-row">${escapeHtml(a.rarity||'')} · ${escapeHtml(latestJourneyText(a.char_name))}</div>${a.events.filter(latestJourneyEventVisible).map(ev=>latestJourneyEvent(ev,d)).join('')}</article>`:`<article class="journey-entry-card">${latestJourneyEvent(e,d)}</article>`).join(''):`<div class="journey-status">${escapeHtml(l.empty)}</div>`)+(cards.length>limit?`<button type="button" id="journey-latest-more" class="journey-category-button">${escapeHtml(w.more)} (${cards.length-limit})</button>`:'');
+  out.innerHTML=external+`<div class="journey-data-row">${escapeHtml(w.count)}: ${cards.length}</div>`+(cards.length?cards.slice(0,limit).map(({a,e})=>a?`<article class="journey-entry-card journey-arcana-card"><div class="journey-data-row is-title">[${escapeHtml(l.arcana)}] ${escapeHtml(latestJourneyText(a.name))}</div><div class="journey-data-row">${escapeHtml(a.rarity||'')} · ${escapeHtml(latestJourneyText(a.char_name))}</div><div class="arcana-section-title-row journey-ui-heading"><h2>${escapeHtml(arcanaUi("events"))}</h2><span>${a.events.filter(latestJourneyEventVisible).length}${escapeHtml(arcanaUi("eventCount"))}</span></div><div class="arcana-event-list">${a.events.filter(latestJourneyEventVisible).map((ev,i)=>latestJourneyEvent(ev,d,i)).join('')}</div></article>`:`<article class="journey-entry-card"><div class="arcana-event-list">${latestJourneyEvent(e,d)}</div></article>`).join(''):`<div class="journey-status">${escapeHtml(l.empty)}</div>`)+(cards.length>limit?`<button type="button" id="journey-latest-more" class="journey-category-button">${escapeHtml(w.more)} (${cards.length-limit})</button>`:'');
   out.querySelector('#journey-latest-more')?.addEventListener('click',()=>{s.latestLimit=limit+20;renderLatestJourneyResults();});
 }
 async function loadLatestJourneyDatabase() {
