@@ -1,0 +1,16 @@
+{
+  "built_at": "2026-12-03T14:10:15Z",
+  "arcanas": 86,
+  "journeys": 82,
+  "arcana_events": 218,
+  "variants": 610,
+  "referenced_assets": 243,
+  "included_assets": 243,
+  "missing_assets": [],
+  "languages": [
+    "ko",
+    "en",
+    "ja"
+  ],
+  "source_match_except_image_extensions": true
+}
