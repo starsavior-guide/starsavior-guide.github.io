@@ -11767,29 +11767,39 @@ function latestJourneyDetails(ref,doc) {
   return `<details class="journey-arcana-reward-description"><summary>${escapeHtml(w.detail)}</summary>${lines.join('')}</details>`;
 }
 
-function latestJourneyRelicOptions(refs, renderOption) {
-  const groups = [
-    { ids: [5370001,5370005,5370006], labels: {ko:'공격에 도움이 되는 응원',en:'Support for Offense',ja:'攻撃に役立つ応援'} },
-    { ids: [5370002,5370003,5370004], labels: {ko:'생존에 도움이 되는 응원',en:'Support for Survival',ja:'生存に役立つ応援'} },
-    { ids: [5370007,5370008,5370012], labels: {ko:'변수 대처에 도움이 되는 응원',en:'Support for Unforeseen Situations',ja:'不測の事態への対応に役立つ応援'} },
-    { ids: [5370010,5370011,5370009], labels: {ko:'전술 운용에 도움이 되는 응원',en:'Support for Tactical Operations',ja:'戦術運用に役立つ応援'} }
-  ];
+function latestJourneyRelicGroups(doc) {
+  const choices=doc?.journeys?.['훈련의 방향성']?.choices || [];
+  const ids=[[5370001,5370005,5370006],[5370002,5370003,5370004],[5370007,5370008,5370012],[5370010,5370011,5370009]];
+  return ids.map((items,i)=>({ids:items,token:5270004+i,title:latestJourneyText(choices[i]?.name)}));
+}
+function latestJourneyRelicOptions(refs, renderOption, doc) {
+  const groups=latestJourneyRelicGroups(doc);
   const byId = new Map(refs.map(ref => [Number(ref.id), ref]));
   const known = new Set(groups.flatMap(group => group.ids));
   const grouped = groups.map(group => {
     const options = group.ids.map(id => byId.get(id)).filter(Boolean);
     if (!options.length) return '';
-    const title = group.labels[currentLanguage] || group.labels.ko;
+    const title = group.title;
     return `<section class="journey-relic-support-group" style="margin:8px 0;padding:8px;border:1px solid rgba(128,128,128,.28);border-radius:8px;min-width:0"><div style="font-weight:750;font-size:inherit;margin:0 0 6px;word-break:keep-all;overflow-wrap:anywhere">${escapeHtml(title)}</div>${options.map(renderOption).join('')}</section>`;
   }).join('');
   return grouped + refs.filter(ref => !known.has(Number(ref.id))).map(renderOption).join('');
 }
 
+function latestJourneyTrainingRelics(r,doc,renderOption) {
+  const group=latestJourneyRelicGroups(doc).find(g=>g.token===Number(r.reward_id));
+  if(!group || r.type!=='RT_JOURNEY_ITEM') return null;
+  const words=({ko:{heading:'이후 고대 구원자의 유물 보상 후보',note:'IX는 해당 유물이 등장하는 경우에만 선택 가능',token:'연계 아이템 정보'},en:{heading:'Reward candidates in the subsequent Relic of an Ancient Savior event',note:'IX is selectable only when available in the event.',token:'Linked item details'},ja:{heading:'後続の古代救援者の遺物イベントの報酬候補',note:'IXはイベントに出現する場合のみ選択可能。',token:'連携アイテムの詳細'}})[currentLanguage] || {heading:'이후 고대 구원자의 유물 보상 후보',note:'IX는 해당 유물이 등장하는 경우에만 선택 가능',token:'연계 아이템 정보'};
+  const refs=group.ids.map(id=>doc._entities?.RT_JOURNEY_ITEM?.[id]).filter(Boolean).map(e=>({...e,kind:'RT_JOURNEY_ITEM'}));
+  if(!refs.length) return null;
+  return `<div class="journey-arcana-reward-alternative"><section class="journey-relic-support-group" style="margin:6px 0;padding:8px;border:1px solid rgba(128,128,128,.28);border-radius:8px;min-width:0"><div style="font-weight:750;margin-bottom:6px;word-break:keep-all;overflow-wrap:anywhere">${escapeHtml(words.heading)}</div>${refs.map(renderOption).join('')}${group.ids.includes(5370012)?`<div class="journey-arcana-reward-description">${escapeHtml(words.note)}</div>`:''}<details class="journey-arcana-reward-description"><summary>${escapeHtml(words.token)}</summary><div>${escapeHtml(latestJourneyText(r.text))}</div>${latestJourneyDetails(r.ref,doc)}</details></section></div>`;
+}
 function latestJourneyReward(r,doc,isAncientRelic=false) {
   const w=latestJourneyWords(), ref=r.ref || r.target_ref;
   const refs=r.option_refs || [];
   const renderOption=o=>`<div class="journey-result-block tone-neutral"><div class="journey-arcana-reward-main">${latestJourneyIcon(o)}<span>${escapeHtml(latestJourneyText(o.name))}</span></div>${latestJourneyDetails(o,doc)}</div>`;
-  const options=isAncientRelic && r.type==="NT_CHARM" ? latestJourneyRelicOptions(refs,renderOption) : refs.map(renderOption).join('');
+  const training=latestJourneyTrainingRelics(r,doc,renderOption);
+  if(training) return training;
+  const options=isAncientRelic && r.type==="NT_CHARM" ? latestJourneyRelicOptions(refs,renderOption,doc) : refs.map(renderOption).join('');
   return `<div class="journey-arcana-reward-alternative"><div class="journey-arcana-reward-main">${latestJourneyIcon(ref,r.icon)}<span class="journey-arcana-reward-label">${latestJourneyRich(r.text)}</span></div>${latestJourneyDetails(ref,doc)}${options?`<details open class="journey-arcana-reward-description"><summary>${escapeHtml(w.options)} (${r.option_refs.length})</summary>${options}</details>`:''}</div>`;
 }
 function latestJourneyOutcome(groups,tone,doc,isAncientRelic=false) {
