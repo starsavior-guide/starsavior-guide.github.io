@@ -11822,13 +11822,60 @@ function latestJourneyEvent(e,doc) {
   }).join('');
   return `<section class="journey-arcana-event-group"><div class="journey-arcana-event-title">${escapeHtml(latestJourneyText(e.name))}</div>${e.type?`<div class="journey-data-row is-difficulty">${escapeHtml(latestJourneyText(e.type))}</div>`:''}${(e.times||[]).map(t=>`<span class="journey-data-row is-difficulty">${escapeHtml(String(t))}</span>`).join('')}${list.map(({c,i,vs})=>`<div class="journey-arcana-choice-stack"><div class="journey-arcana-choice-title">${latestJourneyText(c.name)||list.length>1?`<span>${i+1}</span> ${escapeHtml(latestJourneyText(c.name))}`:''}</div>${variants(vs.slice(0,15))}${vs.length>15?`<details><summary>${escapeHtml(w.more)} (${vs.length-15})</summary>${variants(vs.slice(15))}</details>`:''}</div>`).join('')}</section>`;
 }
-function latestJourneySearch(v) { return JSON.stringify(v).normalize('NFKC').toLowerCase().replace(/\s+/g,''); }
+function latestJourneyNormalizeSearch(v) {
+  return String(v || '').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+}
+function latestJourneySearchFields(entry, doc) {
+  const fields=[];
+  const add=value=>{
+    const label=latestJourneyText(value);
+    if(label) fields.push(latestJourneyNormalizeSearch(label));
+  };
+  const addRef=ref=>{if(ref) add(ref.name || latestJourneyEntity(ref,doc)?.name);};
+  const addReward=(r, isRelic)=>{
+    if(!r) return;
+    const training=latestJourneyRelicGroups(doc).find(g=>g.token===Number(r.reward_id) && r.type==='RT_JOURNEY_ITEM');
+    if(training) {
+      for(const id of training.ids) add(doc._entities?.RT_JOURNEY_ITEM?.[id]?.name);
+      return;
+    }
+    add(r.text); addRef(r.ref); addRef(r.target_ref);
+    for(const ref of r.option_refs || []) addRef(ref);
+    if(isRelic && r.type==='NT_CHARM') {
+      const ids=new Set((r.option_refs || []).map(ref=>Number(ref.id)));
+      for(const group of latestJourneyRelicGroups(doc)) if(group.ids.some(id=>ids.has(id))) add(group.title);
+    }
+  };
+  const event=e=>{
+    add(e.name);
+    const isRelic=e.name?.['ko-KR']==='고대 구원자의 유물';
+    for(const c of e.choices || []) {
+      const variants=latestJourneyVariants(c);
+      if(!variants.length) continue;
+      add(c.name);
+      for(const v of variants) {
+        addReward(v.condition,isRelic);
+        for(const name of v.battle_names || []) add(name);
+        for(const group of [...(v.success_rewards || []),...(v.failure_rewards || [])])
+          for(const reward of group || []) addReward(reward,isRelic);
+      }
+    }
+  };
+  add(entry.name); add(entry.char_name);
+  if(Array.isArray(entry.events)) {
+    for(const e of entry.events) if(latestJourneyEventVisible(e)) event(e);
+  } else event(entry);
+  return fields;
+}
+function latestJourneySearchMatches(entry, doc, query) {
+  return !query || latestJourneySearchFields(entry,doc).some(field=>field.includes(query));
+}
 function renderLatestJourneyResults() {
   const out=document.querySelector('#journey-results'); if(!out)return;
   const s=journeyDatabaseState,d=s.data,l=getJourneyLabels(),w=latestJourneyWords();
   if(!d){out.innerHTML=`<div class="journey-status">${escapeHtml(l.loading)}</div>`;return;}
-  const q=String(s.query||'').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
-  const matches=v=>!q || latestJourneySearch(v).includes(q);
+  const q=latestJourneyNormalizeSearch(s.query);
+  const matches=v=>latestJourneySearchMatches(v,d,q);
   const a=s.showArcana && s.category==='all' ? (d.arcanas||[]).filter(x=>matches(x)&&x.events.some(latestJourneyEventVisible)).map(x=>({a:x})) : [];
   const e=s.showEvents ? Object.entries(d.journeys||{}).filter(([k,v])=>(s.category==='all'||d._categories[k]===s.category)&&matches(v)&&latestJourneyEventVisible(v)).map(([k,v])=>({e:v})) : [];
   const cards=[...a,...e];
