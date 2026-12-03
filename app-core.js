@@ -11766,14 +11766,35 @@ function latestJourneyDetails(ref,doc) {
   if(!lines.length)return '';
   return `<details class="journey-arcana-reward-description"><summary>${escapeHtml(w.detail)}</summary>${lines.join('')}</details>`;
 }
-function latestJourneyReward(r,doc) {
+
+function latestJourneyRelicOptions(refs, renderOption) {
+  const groups = [
+    { ids: [5370001,5370005,5370006], labels: {ko:'공격에 도움이 되는 응원',en:'Support for Offense',ja:'攻撃に役立つ応援'} },
+    { ids: [5370002,5370003,5370004], labels: {ko:'생존에 도움이 되는 응원',en:'Support for Survival',ja:'生存に役立つ応援'} },
+    { ids: [5370007,5370008,5370012], labels: {ko:'변수 대처에 도움이 되는 응원',en:'Support for Unforeseen Situations',ja:'不測の事態への対応に役立つ応援'} },
+    { ids: [5370010,5370011,5370009], labels: {ko:'전술 운용에 도움이 되는 응원',en:'Support for Tactical Operations',ja:'戦術運用に役立つ応援'} }
+  ];
+  const byId = new Map(refs.map(ref => [Number(ref.id), ref]));
+  const known = new Set(groups.flatMap(group => group.ids));
+  const grouped = groups.map(group => {
+    const options = group.ids.map(id => byId.get(id)).filter(Boolean);
+    if (!options.length) return '';
+    const title = group.labels[currentLanguage] || group.labels.ko;
+    return `<section class="journey-relic-support-group" style="margin:8px 0;padding:8px;border:1px solid rgba(128,128,128,.28);border-radius:8px;min-width:0"><div style="font-weight:750;font-size:inherit;margin:0 0 6px;word-break:keep-all;overflow-wrap:anywhere">${escapeHtml(title)}</div>${options.map(renderOption).join('')}</section>`;
+  }).join('');
+  return grouped + refs.filter(ref => !known.has(Number(ref.id))).map(renderOption).join('');
+}
+
+function latestJourneyReward(r,doc,isAncientRelic=false) {
   const w=latestJourneyWords(), ref=r.ref || r.target_ref;
-  const options=(r.option_refs || []).map(o=>`<div class="journey-result-block tone-neutral"><div class="journey-arcana-reward-main">${latestJourneyIcon(o)}<span>${escapeHtml(latestJourneyText(o.name))}</span></div>${latestJourneyDetails(o,doc)}</div>`).join('');
+  const refs=r.option_refs || [];
+  const renderOption=o=>`<div class="journey-result-block tone-neutral"><div class="journey-arcana-reward-main">${latestJourneyIcon(o)}<span>${escapeHtml(latestJourneyText(o.name))}</span></div>${latestJourneyDetails(o,doc)}</div>`;
+  const options=isAncientRelic && r.type==="NT_CHARM" ? latestJourneyRelicOptions(refs,renderOption) : refs.map(renderOption).join('');
   return `<div class="journey-arcana-reward-alternative"><div class="journey-arcana-reward-main">${latestJourneyIcon(ref,r.icon)}<span class="journey-arcana-reward-label">${latestJourneyRich(r.text)}</span></div>${latestJourneyDetails(ref,doc)}${options?`<details open class="journey-arcana-reward-description"><summary>${escapeHtml(w.options)} (${r.option_refs.length})</summary>${options}</details>`:''}</div>`;
 }
-function latestJourneyOutcome(groups,tone,doc) {
+function latestJourneyOutcome(groups,tone,doc,isAncientRelic=false) {
   if(!groups?.length)return ''; const labels=getJourneyLabels(),w=latestJourneyWords();
-  return `<div class="journey-result-block journey-arcana-structured-outcome tone-${tone}"><div class="journey-arcana-outcome-title">${escapeHtml(labels[tone==='success'?'success':'failure'])}</div>${groups.map(g=>`<div class="journey-arcana-reward-group">${g.map((r,i)=>(i?`<span class="journey-arcana-reward-or">${escapeHtml(w.or)}</span>`:'')+latestJourneyReward(r,doc)).join('')}</div>`).join('')}</div>`;
+  return `<div class="journey-result-block journey-arcana-structured-outcome tone-${tone}"><div class="journey-arcana-outcome-title">${escapeHtml(labels[tone==='success'?'success':'failure'])}</div>${groups.map(g=>`<div class="journey-arcana-reward-group">${g.map((r,i)=>(i?`<span class="journey-arcana-reward-or">${escapeHtml(w.or)}</span>`:'')+latestJourneyReward(r,doc,isAncientRelic)).join('')}</div>`).join('')}</div>`;
 }
 function latestJourneyVariants(choice) {
   const selected=({easy:'SD_EASY',normal:'SD_NORMAL',hard:'SD_HARD'})[journeyDatabaseState.difficulty];
@@ -11781,11 +11802,12 @@ function latestJourneyVariants(choice) {
 }
 function latestJourneyEventVisible(e) {return (e.choices||[]).some(c=>latestJourneyVariants(c).length);}
 function latestJourneyEvent(e,doc) {
+  const isAncientRelic=e?.name?.['ko-KR']==='고대 구원자의 유물';
   const w=latestJourneyWords(); const list=(e.choices||[]).map((c,i)=>({c,i,vs:latestJourneyVariants(c)})).filter(x=>x.vs.length);
   const variants=(vs)=>vs.map((v,i)=>{
     const meta=[...(v.difficulties||[]),...(v.battle_names||[])].map(latestJourneyText).filter(Boolean).map(s=>`<span class="journey-data-row is-difficulty">${escapeHtml(s)}</span>`).join(' ');
     const cond=v.condition?`<div class="journey-result-block tone-neutral"><div class="journey-arcana-outcome-title">${escapeHtml(w.condition)}</div>${latestJourneyReward(v.condition,doc)}</div>`:'';
-    const outcomes=latestJourneyOutcome(v.success_rewards,'success',doc)+latestJourneyOutcome(v.failure_rewards,'failure',doc);
+    const outcomes=latestJourneyOutcome(v.success_rewards,'success',doc,isAncientRelic)+latestJourneyOutcome(v.failure_rewards,'failure',doc,isAncientRelic);
     return `<div class="journey-result-block tone-neutral">${vs.length>1?`<div class="journey-arcana-outcome-title">${escapeHtml(w.variant)} ${i+1}</div>`:''}${meta}${cond}${outcomes||`<div class="journey-data-row">${escapeHtml(w.none)}</div>`}</div>`;
   }).join('');
   return `<section class="journey-arcana-event-group"><div class="journey-arcana-event-title">${escapeHtml(latestJourneyText(e.name))}</div>${e.type?`<div class="journey-data-row is-difficulty">${escapeHtml(latestJourneyText(e.type))}</div>`:''}${(e.times||[]).map(t=>`<span class="journey-data-row is-difficulty">${escapeHtml(String(t))}</span>`).join('')}${list.map(({c,i,vs})=>`<div class="journey-arcana-choice-stack"><div class="journey-arcana-choice-title">${latestJourneyText(c.name)||list.length>1?`<span>${i+1}</span> ${escapeHtml(latestJourneyText(c.name))}`:''}</div>${variants(vs.slice(0,15))}${vs.length>15?`<details><summary>${escapeHtml(w.more)} (${vs.length-15})</summary>${variants(vs.slice(15))}</details>`:''}</div>`).join('')}</section>`;
