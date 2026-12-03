@@ -2713,6 +2713,35 @@
         }
       ],
       "source": "https://ss.espr.gg/ko/database/potentials/endless-terminus"
+    },
+    {
+      "id": 11064,
+      "strId": "POTEN_PASSIVE_11064",
+      "type": "특수 잠재력",
+      "class": "",
+      "name": {
+        "ko": "멈추지 않는 펜",
+        "en": "Unstoppable Pen",
+        "ja": "止まらないペン"
+      },
+      "description": {
+        "ko": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+        "en": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+        "ja": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。"
+      },
+      "icon": "./data/arcana-assets/potentials/11064.webp",
+      "background": "./data/arcana-assets/potential-backgrounds/blue.webp",
+      "levels": [
+        {
+          "level": 1,
+          "description": {
+            "ko": "공격력이 15% 증가합니다. 궁극기 사용 후 궁극기 피해량이 10%씩 증가하며 최대 3회 중첩됩니다.",
+            "en": "Increases ATK by 15%. Increases Ultimate Skill DMG by 10% after using an Ultimate Skill. Stacks up to 3 times.",
+            "ja": "攻撃力が15％上がる。究極スキル使用後、究極スキルのダメージが10％ずつ上がる。この効果は最大3回までスタックできる。"
+          }
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/potentials/unstoppable-pen"
     }
   ],
   "journeyBuffs": [
@@ -6299,10 +6328,22 @@
             "valueIntPerPromote": 1,
             "valueRatePerPromote": 0,
             "values": {
-              "35": { "value": 7, "display": "7" },
-              "40": { "value": 8, "display": "8" },
-              "45": { "value": 8, "display": "8" },
-              "50": { "value": 9, "display": "9" }
+              "35": {
+                "value": 7,
+                "display": "7"
+              },
+              "40": {
+                "value": 8,
+                "display": "8"
+              },
+              "45": {
+                "value": 8,
+                "display": "8"
+              },
+              "50": {
+                "value": 9,
+                "display": "9"
+              }
             }
           },
           {
@@ -6320,10 +6361,22 @@
             "valueIntPerPromote": 1,
             "valueRatePerPromote": 0,
             "values": {
-              "35": { "value": 11, "display": "11" },
-              "40": { "value": 12, "display": "12" },
-              "45": { "value": 13, "display": "13" },
-              "50": { "value": 14, "display": "14" }
+              "35": {
+                "value": 11,
+                "display": "11"
+              },
+              "40": {
+                "value": 12,
+                "display": "12"
+              },
+              "45": {
+                "value": 13,
+                "display": "13"
+              },
+              "50": {
+                "value": 14,
+                "display": "14"
+              }
             }
           },
           {
@@ -6341,10 +6394,22 @@
             "valueIntPerPromote": 3,
             "valueRatePerPromote": 0,
             "values": {
-              "35": { "value": 3, "display": "3" },
-              "40": { "value": 6, "display": "6" },
-              "45": { "value": 9, "display": "9" },
-              "50": { "value": 12, "display": "12" }
+              "35": {
+                "value": 3,
+                "display": "3"
+              },
+              "40": {
+                "value": 6,
+                "display": "6"
+              },
+              "45": {
+                "value": 9,
+                "display": "9"
+              },
+              "50": {
+                "value": 12,
+                "display": "12"
+              }
             }
           }
         ],
@@ -6364,10 +6429,22 @@
             "valueIntPerPromote": 1,
             "valueRatePerPromote": 0,
             "values": {
-              "35": { "value": 1, "display": "1" },
-              "40": { "value": 1, "display": "1" },
-              "45": { "value": 2, "display": "2" },
-              "50": { "value": 2, "display": "2" }
+              "35": {
+                "value": 1,
+                "display": "1"
+              },
+              "40": {
+                "value": 1,
+                "display": "1"
+              },
+              "45": {
+                "value": 2,
+                "display": "2"
+              },
+              "50": {
+                "value": 2,
+                "display": "2"
+              }
             }
           },
           {
@@ -6385,10 +6462,22 @@
             "valueIntPerPromote": 0,
             "valueRatePerPromote": 12,
             "values": {
-              "35": { "value": 1208, "display": "12.08%" },
-              "40": { "value": 1268, "display": "12.68%" },
-              "45": { "value": 1328, "display": "13.28%" },
-              "50": { "value": 1388, "display": "13.88%" }
+              "35": {
+                "value": 1208,
+                "display": "12.08%"
+              },
+              "40": {
+                "value": 1268,
+                "display": "12.68%"
+              },
+              "45": {
+                "value": 1328,
+                "display": "13.28%"
+              },
+              "50": {
+                "value": 1388,
+                "display": "13.88%"
+              }
             }
           }
         ],
@@ -6408,10 +6497,22 @@
             "valueIntPerPromote": 5,
             "valueRatePerPromote": 0,
             "values": {
-              "35": { "value": 260, "display": "260" },
-              "40": { "value": 275, "display": "275" },
-              "45": { "value": 285, "display": "285" },
-              "50": { "value": 300, "display": "300" }
+              "35": {
+                "value": 260,
+                "display": "260"
+              },
+              "40": {
+                "value": 275,
+                "display": "275"
+              },
+              "45": {
+                "value": 285,
+                "display": "285"
+              },
+              "50": {
+                "value": 300,
+                "display": "300"
+              }
             }
           },
           {
@@ -6429,10 +6530,22 @@
             "valueIntPerPromote": 0,
             "valueRatePerPromote": 22,
             "values": {
-              "35": { "value": 1948, "display": "19.48%" },
-              "40": { "value": 2058, "display": "20.58%" },
-              "45": { "value": 2168, "display": "21.68%" },
-              "50": { "value": 2278, "display": "22.78%" }
+              "35": {
+                "value": 1948,
+                "display": "19.48%"
+              },
+              "40": {
+                "value": 2058,
+                "display": "20.58%"
+              },
+              "45": {
+                "value": 2168,
+                "display": "21.68%"
+              },
+              "50": {
+                "value": 2278,
+                "display": "22.78%"
+              }
             }
           }
         ],
@@ -6448,11 +6561,34 @@
           },
           "choices": [
             {
-              "name": { "ko": "", "en": "", "ja": "" },
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
               "successRewards": [
-                [{ "type": "RT_STAMINA", "min": 10, "max": 10 }],
-                [{ "type": "RT_POTEN_POINT", "min": 10, "max": 10 }],
-                [{ "type": "RT_SE_POTEN", "min": 1, "max": 1, "rewardId": 21005 }]
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 21005
+                  }
+                ]
               ],
               "failureRewards": []
             }
@@ -6467,45 +6603,93 @@
           },
           "choices": [
             {
-              "name": { "ko": "", "en": "", "ja": "" },
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
               "successRewards": [
-                [{
-                  "type": "RT_STAT",
-                  "min": 15,
-                  "max": 15,
-                  "rewardStat": "JST_HEALTH",
-                  "statName": { "ko": "체력", "en": "Vitality", "ja": "体力" },
-                  "icon": "./data/arcana-assets/status/health.webp"
-                }],
-                [{
-                  "type": "RT_STAT",
-                  "min": 8,
-                  "max": 8,
-                  "rewardStat": "JST_ENDURANCE",
-                  "statName": { "ko": "인내", "en": "Endurance", "ja": "忍耐" },
-                  "icon": "./data/arcana-assets/status/endurance.webp"
-                }],
-                [{ "type": "RT_SE_POTEN", "min": 1, "max": 1, "rewardId": 20006 }],
-                [{ "type": "RT_POTEN_POINT", "min": 10, "max": 10 }]
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 20006
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 10,
+                    "max": 10
+                  }
+                ]
               ],
               "failureRewards": [
-                [{
-                  "type": "RT_STAT",
-                  "min": 15,
-                  "max": 15,
-                  "rewardStat": "JST_HEALTH",
-                  "statName": { "ko": "체력", "en": "Vitality", "ja": "体力" },
-                  "icon": "./data/arcana-assets/status/health.webp"
-                }],
-                [{
-                  "type": "RT_STAT",
-                  "min": 8,
-                  "max": 8,
-                  "rewardStat": "JST_ENDURANCE",
-                  "statName": { "ko": "인내", "en": "Endurance", "ja": "忍耐" },
-                  "icon": "./data/arcana-assets/status/endurance.webp"
-                }],
-                [{ "type": "RT_SE_POTEN", "min": 1, "max": 1, "rewardId": 20006 }]
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_ENDURANCE",
+                    "statName": {
+                      "ko": "인내",
+                      "en": "Endurance",
+                      "ja": "忍耐"
+                    },
+                    "icon": "./data/arcana-assets/status/endurance.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 20006
+                  }
+                ]
               ]
             }
           ]
@@ -6519,27 +6703,63 @@
           },
           "choices": [
             {
-              "name": { "ko": "", "en": "", "ja": "" },
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
               "successRewards": [
-                [{
-                  "type": "RT_STAT",
-                  "min": 10,
-                  "max": 10,
-                  "rewardStat": "JST_HEALTH",
-                  "statName": { "ko": "체력", "en": "Vitality", "ja": "体力" },
-                  "icon": "./data/arcana-assets/status/health.webp"
-                }],
-                [{
-                  "type": "RT_STAT",
-                  "min": 5,
-                  "max": 5,
-                  "rewardStat": "JST_POWER",
-                  "statName": { "ko": "힘", "en": "Strength", "ja": "力" },
-                  "icon": "./data/arcana-assets/status/power.webp"
-                }],
-                [{ "type": "RT_STAMINA", "min": 10, "max": 10 }],
-                [{ "type": "RT_SE_POTEN", "min": 1, "max": 1, "rewardId": 21004 }],
-                [{ "type": "RT_SE_POTEN", "min": 1, "max": 1, "rewardId": 11014 }]
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 21004
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "min": 1,
+                    "max": 1,
+                    "rewardId": 11014
+                  }
+                ]
               ],
               "failureRewards": []
             }
@@ -35771,6 +35991,533 @@
       ],
       "source": "https://ss.espr.gg/ko/database/arcanas/faded-dream",
       "capturedAt": "2026-11-12T03:38:44.166Z"
+    },
+    {
+      "id": 7106401,
+      "name": {
+        "ko": "그대에게 헌사를",
+        "en": "A Tribute to You",
+        "ja": "其方に献辞を"
+      },
+      "character": {
+        "ko": "레이시",
+        "en": "Lacy",
+        "ja": "レイシー"
+      },
+      "rarity": "SSR",
+      "mainStat": {
+        "ko": "힘",
+        "en": "Strength",
+        "ja": "力"
+      },
+      "assists": [
+        {
+          "ko": "공격력",
+          "en": "ATK",
+          "ja": "攻撃力"
+        },
+        {
+          "ko": "구원자",
+          "en": "Savior",
+          "ja": "救援者"
+        }
+      ],
+      "image": "./data/arcana-assets/cards/7106401.webp",
+      "mainStatIcon": "./data/arcana-assets/status/power.webp",
+      "specialPotentialId": 11064,
+      "uniqueEffect": {
+        "name": {
+          "ko": "용과 단장의 훈련",
+          "en": "The Dragon and the Captain",
+          "ja": "龍と団長の訓練"
+        },
+        "description": {
+          "ko": "인연 포인트 60 이상일 때 추가 힘 능력치 획득 +1",
+          "en": "When Bond Points are at 60 or higher Additional Strength Stat Gain +1",
+          "ja": "絆ポイントが60以上の場合 追加力ステータス獲得 +1"
+        },
+        "unlockLevel": 35
+      },
+      "effects": {
+        "journeyStart": [
+          {
+            "unlockLevel": 25,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "힘",
+              "en": "Strength",
+              "ja": "力"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 6,
+                "display": "6"
+              },
+              "40": {
+                "value": 6,
+                "display": "6"
+              },
+              "45": {
+                "value": 7,
+                "display": "7"
+              },
+              "50": {
+                "value": 7,
+                "display": "7"
+              }
+            }
+          },
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "인연 포인트 증가",
+              "en": "Bond Points Gain",
+              "ja": "絆ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 12,
+                "display": "12"
+              },
+              "40": {
+                "value": 13,
+                "display": "13"
+              },
+              "45": {
+                "value": 14,
+                "display": "14"
+              },
+              "50": {
+                "value": 15,
+                "display": "15"
+              }
+            }
+          }
+        ],
+        "training": [
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "훈련 효과 상승",
+              "en": "Training Effectiveness",
+              "ja": "トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 800,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 1208,
+                "display": "12.08%"
+              },
+              "40": {
+                "value": 1268,
+                "display": "12.68%"
+              },
+              "45": {
+                "value": 1328,
+                "display": "13.28%"
+              },
+              "50": {
+                "value": 1388,
+                "display": "13.88%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 5,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "컨디션 효과 상승",
+              "en": "Condition Effect Increase",
+              "ja": "コンディション効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 510,
+                "display": "5.1%"
+              },
+              "40": {
+                "value": 538,
+                "display": "5.38%"
+              },
+              "45": {
+                "value": 580,
+                "display": "5.8%"
+              },
+              "50": {
+                "value": 608,
+                "display": "6.08%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 35,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "추가 잠재력 포인트 획득",
+              "en": "Additional Potential Points",
+              "ja": "追加潜在力ポイントの獲得"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 2,
+                "display": "2"
+              },
+              "40": {
+                "value": 3,
+                "display": "3"
+              },
+              "45": {
+                "value": 4,
+                "display": "4"
+              },
+              "50": {
+                "value": 5,
+                "display": "5"
+              }
+            }
+          }
+        ],
+        "telepathy": [
+          {
+            "unlockLevel": 25,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "감응 훈련 발생 확률 상승",
+              "en": "Sensory Training Chance",
+              "ja": "感応トレーニングの発生率の上昇"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 275,
+                "display": "275"
+              },
+              "40": {
+                "value": 300,
+                "display": "300"
+              },
+              "45": {
+                "value": 325,
+                "display": "325"
+              },
+              "50": {
+                "value": 350,
+                "display": "350"
+              }
+            }
+          },
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "초감응 훈련 효과 상승",
+              "en": "Super Sensory Training Effectiveness",
+              "ja": "超感応トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 1200,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 1948,
+                "display": "19.48%"
+              },
+              "40": {
+                "value": 2058,
+                "display": "20.58%"
+              },
+              "45": {
+                "value": 2168,
+                "display": "21.68%"
+              },
+              "50": {
+                "value": 2278,
+                "display": "22.78%"
+              }
+            }
+          }
+        ],
+        "supportQuest": []
+      },
+      "events": [
+        {
+          "id": 710640101,
+          "name": {
+            "ko": "동상이몽",
+            "en": "Same Place, Different Worlds",
+            "ja": "同床異夢"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 20001,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "id": 710640102,
+          "name": {
+            "ko": "하고 싶은 이야기",
+            "en": "The Story I Want to Tell",
+            "ja": "書きたい物語"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 5,
+                    "max": 5,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_CONDITION",
+                    "min": 1,
+                    "max": 1
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21007,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "id": 710640103,
+          "name": {
+            "ko": "독자는 언제나 옳다",
+            "en": "The Reader Is Always Right",
+            "ja": "読者は常に正しい"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "시집에 도전해 보자.",
+                "en": "Let's try a poetry collection.",
+                "ja": "詩集に挑戦してみよう。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 20,
+                    "max": 20
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 11064,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            },
+            {
+              "name": {
+                "ko": "내면의 야수를 풀어!",
+                "en": "Unleash your inner beast!",
+                "ja": "内なる獣を解き放て！"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_POWER",
+                    "statName": {
+                      "ko": "힘",
+                      "en": "Strength",
+                      "ja": "力"
+                    },
+                    "icon": "./data/arcana-assets/status/power.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_POTEN_POINT",
+                    "min": 20,
+                    "max": 20
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 11064,
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/arcanas/a-tribute-to-you",
+      "capturedAt": "2026-12-03T03:24:50.551866+00:00"
     }
-  ]
+  ],
+  "lastNewSyncAt": "2026-12-03T03:24:50.551866+00:00"
 }

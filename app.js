@@ -5,6 +5,8 @@
   core.async = false;
 
   core.addEventListener("load", () => {
+    I18N_DATA.subtitles.en["버터플라이 드림"] = "Butterfly Dream";
+    I18N_DATA.subtitles.ja["버터플라이 드림"] = "バタフライ・ドリーム";
     Object.assign(I18N_DATA.ui.en, {
       "※ 프로페서M을 딜러로 편성할 때는 아세라와 함께 사용하지 않는 것을 권장합니다. 협공이 중복되어 아세라의 협공이 발동되지 않아 매우 비효율적입니다.": "※ When using Professor M as a damage dealer, we recommend avoiding Asherah in the same party. Their cooperative attacks overlap, preventing Asherah’s cooperative attack from activating and making the pairing very inefficient.",
       "페이가 회피를 하지 않으면 의미가 없는 조합이기에 사용 시 주의바랍니다.": "Use this composition with caution: it is ineffective if Fei fails to evade.",

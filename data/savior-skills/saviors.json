@@ -50958,7 +50958,783 @@
       "blossomSkills": [],
       "source": "https://ss.espr.gg/ko/database/characters/asherah-order-striker",
       "capturedAt": "2026-11-12T03:20:04.910Z"
+    },
+    {
+      "id": 1064,
+      "rank": "SSR",
+      "name": {
+        "ko": "레이시",
+        "en": "Lacy",
+        "ja": "レイシー"
+      },
+      "title": {
+        "ko": "버터플라이 드림",
+        "en": "Butterfly Dream",
+        "ja": "バタフライ・ドリーム"
+      },
+      "description": {
+        "ko": "동대륙 출신의 용족. 오랜 시간 작가로 활동해 왔으며 큰 성공을 거뒀었지만 최근에는 슬럼프인 듯.",
+        "en": "A Dragon from the Eastern Continent. She has worked as a writer for a long time and achieved great success, but recently seems to be in a slump.",
+        "ja": "東大陸出身の龍族。長年作家として活動し、大きな成功を収めたが、最近はスランプに陥っている様子。"
+      },
+      "resonancePotentials": [
+        {
+          "step": 3,
+          "unlockLevel": 60,
+          "id": 20001,
+          "strId": "POTEN_PASSIVE_0001",
+          "name": {
+            "ko": "공격의 감각",
+            "en": "Sense of Attack",
+            "ja": "攻撃の感覚"
+          },
+          "description": {
+            "ko": "공격력이 일정 비율만큼 소폭 증가합니다.",
+            "en": "Slightly increases self ATK by a certain percentage.",
+            "ja": "攻撃力が一定比率わずかに上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/sense-of-attack.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        },
+        {
+          "step": 6,
+          "unlockLevel": 120,
+          "id": 20005,
+          "strId": "POTEN_PASSIVE_0005",
+          "name": {
+            "ko": "통찰의 감각",
+            "en": "Sense of Insight",
+            "ja": "洞察の感覚"
+          },
+          "description": {
+            "ko": "치명타 확률이 일정 비율만큼 소폭 증가합니다.",
+            "en": "Slightly increases self CRIT Rate by a certain percentage.",
+            "ja": "会心率が一定割合だけわずかに上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/sense-of-insight.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        },
+        {
+          "step": 10,
+          "unlockLevel": 200,
+          "id": 21001,
+          "strId": "POTEN_PASSIVE_1001",
+          "name": {
+            "ko": "공격의 솜씨",
+            "en": "Skill of Attack",
+            "ja": "攻撃の腕前"
+          },
+          "description": {
+            "ko": "공격력이 2% 증가합니다.",
+            "en": "Increases ATK by 2%.",
+            "ja": "攻撃力が2%上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/skill-of-attack.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        }
+      ],
+      "skills": [
+        {
+          "id": 10644,
+          "type": 0,
+          "target": "NSTT_INVALID",
+          "cooltime": 0,
+          "baseCooltime": 0,
+          "break": 0,
+          "nova": 0,
+          "name": {
+            "ko": "포에티카",
+            "en": "Poetica",
+            "ja": "ポエティカ"
+          },
+          "novaDescription": {
+            "ko": "",
+            "en": "",
+            "ja": ""
+          },
+          "icon": "./data/savior-skill-assets/skills/1064_0-espr.webp",
+          "buffs": [
+            {
+              "name": {
+                "ko": "점화",
+                "en": "Ignition",
+                "ja": "点火"
+              },
+              "description": {
+                "ko": "별 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Star Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "星属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "strId": "BI_ADJUSTTYPE_RESOURCE_SUN",
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_SUN.webp"
+            },
+            {
+              "name": {
+                "ko": "카타르시스(해제불가)",
+                "en": "Catharsis (Undispellable)",
+                "ja": "カタルシス(解除不可)"
+              },
+              "description": {
+                "ko": "감정을 풀어낸 레이시가 다음 장을 준비합니다. 최대 3회까지 중첩됩니다.",
+                "en": "Having poured out her emotions, Lacy prepares the next chapter. Stacks up to 3 times.",
+                "ja": "胸の内を解き放ったレイシーが、次の章を綴る支度をする。この効果は最大3回までスタックできる。"
+              },
+              "strId": "BI_DRESS_DRAGON_3",
+              "icon": "./data/savior-skill-assets/buffs/BI_DRESS_DRAGON_3.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "레이시는 <b><color=#DD982C>용과 나비의 꿈</color></b> 사용 후 궁극기 피해량이 <b><color=#2A80D8>10%</color></b>씩 증가하며 최대 <b><color=#2A80D8>30%</color></b>까지 증가합니다. 자신을 제외한 아군이 궁극기 사용 후 자신에게 <b><color=#DD982C>점화</color></b> 스택을 3개 부여합니다. 누군가 턴 시작 시 자신의 <b><color=#DD982C>점화</color></b>가 최대 중첩이면 자신에게 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 1회 발생시키고 <b><color=#DD982C>점화</color></b>를 모두 소거합니다. <b><color=#DD982C>날갯짓</color></b> 사용 후 <b><color=#DD982C>카타르시스(해제불가)</color></b>의 중첩 횟수만큼 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 감소시키고 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 모두 해제합니다.",
+                "en": "After using <b><color=#DD982C>Who Dreams Whom</color></b>, increases self Ultimate Skill DMG by <b><color=#2A80D8>10%</color></b>, up to a maximum of <b><color=#2A80D8>30%</color></b>. After an ally excluding self uses an Ultimate Skill, grants self 3 stacks of <b><color=#DD982C>Ignition</color></b>. At the start of any unit's turn, if self <b><color=#DD982C>Ignition</color></b> is at max stacks, grants self 1 stack of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Ignition</color></b>. After using <b><color=#DD982C>Wingbeats</color></b>, reduces the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b> by the number of stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>.",
+                "ja": "レイシーは<b><color=#DD982C>龍と蝶の夢</color></b>使用後、究極スキルのダメージが<b><color=#2A80D8>10％</color></b>ずつ上がる。ダメージは最大<b><color=#2A80D8>30％</color></b>まで増加する。自身を除く味方が究極スキルを使用した後、自身に<b><color=#DD982C>点火</color></b>スタックを3つ付与する。自身を含むいずれかのターン開始時、自身の<b><color=#DD982C>点火</color></b>が最大スタックの場合、自身に<b><color=#DD982C>カタルシス(解除不可)</color></b>を1つ付与し、<b><color=#DD982C>点火</color></b>スタックをすべて消去する。<b><color=#DD982C>羽ばたき</color></b>使用後、<b><color=#DD982C>カタルシス(解除不可)</color></b>のスタック数につき、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムを減少させ、<b><color=#DD982C>カタルシス(解除不可)</color></b>をすべて解除する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "레이시의 공격력이 <b><color=#2A80D8>5%</color></b> 증가합니다. 레이시는 <b><color=#DD982C>용과 나비의 꿈</color></b> 사용 후 궁극기 피해량이 <b><color=#2A80D8>10%</color></b>씩 증가하며 최대 <b><color=#2A80D8>30%</color></b>까지 증가합니다. 자신을 제외한 아군이 궁극기 사용 후 자신에게 <b><color=#DD982C>점화</color></b> 스택을 3개 부여합니다. 누군가 턴 시작 시 자신의 <b><color=#DD982C>점화</color></b>가 최대 중첩이면 자신에게 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 1회 발생시키고 <b><color=#DD982C>점화</color></b>를 모두 소거합니다. <b><color=#DD982C>날갯짓</color></b> 사용 후 <b><color=#DD982C>카타르시스(해제불가)</color></b>의 중첩 횟수만큼 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 감소시키고 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 모두 해제합니다.",
+                "en": "Increases self ATK by <b><color=#2A80D8>5%</color></b>. After using <b><color=#DD982C>Who Dreams Whom</color></b>, increases self Ultimate Skill DMG by <b><color=#2A80D8>10%</color></b>, up to a maximum of <b><color=#2A80D8>30%</color></b>. After an ally excluding self uses an Ultimate Skill, grants self 3 stacks of <b><color=#DD982C>Ignition</color></b>. At the start of any unit's turn, if self <b><color=#DD982C>Ignition</color></b> is at max stacks, grants self 1 stack of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Ignition</color></b>. After using <b><color=#DD982C>Wingbeats</color></b>, reduces the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b> by the number of stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>.",
+                "ja": "レイシーの攻撃力が<b><color=#2A80D8>5％</color></b>上がる。レイシーは<b><color=#DD982C>龍と蝶の夢</color></b>使用後、究極スキルのダメージが<b><color=#2A80D8>10％</color></b>ずつ上がる。ダメージは最大<b><color=#2A80D8>30％</color></b>まで増加する。自身を除く味方が究極スキルを使用した後、自身に<b><color=#DD982C>点火</color></b>スタックを3つ付与する。自身を含むいずれかのターン開始時、自身の<b><color=#DD982C>点火</color></b>が最大スタックの場合、自身に<b><color=#DD982C>カタルシス(解除不可)</color></b>を1つ付与し、<b><color=#DD982C>点火</color></b>スタックをすべて消去する。<b><color=#DD982C>羽ばたき</color></b>使用後、<b><color=#DD982C>カタルシス(解除不可)</color></b>のスタック数につき、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムを減少させ、<b><color=#DD982C>カタルシス(解除不可)</color></b>をすべて解除する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "atk_rate",
+                  "value": 500
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "레이시의 공격력이 <b><color=#2A80D8>10%</color></b> 증가합니다. 레이시는 <b><color=#DD982C>용과 나비의 꿈</color></b> 사용 후 궁극기 피해량이 <b><color=#2A80D8>20%</color></b>씩 증가하며 최대 <b><color=#2A80D8>60%</color></b>까지 증가합니다. 자신을 제외한 아군이 궁극기 사용 후 자신에게 <b><color=#DD982C>점화</color></b> 스택을 3개 부여합니다. 누군가 턴 시작 시 자신의 <b><color=#DD982C>점화</color></b>가 최대 중첩이면 자신에게 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 1회 발생시키고 <b><color=#DD982C>점화</color></b>를 모두 소거합니다. <b><color=#DD982C>날갯짓</color></b> 사용 후 <b><color=#DD982C>카타르시스(해제불가)</color></b>의 중첩 횟수만큼 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 감소시키고 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 모두 해제합니다.",
+                "en": "Increases self ATK by <b><color=#2A80D8>10%</color></b>. After using <b><color=#DD982C>Who Dreams Whom</color></b>, increases self Ultimate Skill DMG by <b><color=#2A80D8>20%</color></b>, up to a maximum of <b><color=#2A80D8>60%</color></b>. After an ally excluding self uses an Ultimate Skill, grants self 3 stacks of <b><color=#DD982C>Ignition</color></b>. At the start of any unit's turn, if self <b><color=#DD982C>Ignition</color></b> is at max stacks, grants self 1 stack of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Ignition</color></b>. After using <b><color=#DD982C>Wingbeats</color></b>, reduces the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b> by the number of stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>.",
+                "ja": "レイシーの攻撃力が<b><color=#2A80D8>10％</color></b>上がる。レイシーは<b><color=#DD982C>龍と蝶の夢</color></b>使用後、究極スキルのダメージが<b><color=#2A80D8>20％</color></b>ずつ上がる。ダメージは最大<b><color=#2A80D8>60％</color></b>まで増加する。自身を除く味方が究極スキルを使用した後、自身に<b><color=#DD982C>点火</color></b>スタックを3つ付与する。自身を含むいずれかのターン開始時、自身の<b><color=#DD982C>点火</color></b>が最大スタックの場合、自身に<b><color=#DD982C>カタルシス(解除不可)</color></b>を1つ付与し、<b><color=#DD982C>点火</color></b>スタックをすべて消去する。<b><color=#DD982C>羽ばたき</color></b>使用後、<b><color=#DD982C>カタルシス(解除不可)</color></b>のスタック数につき、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムを減少させ、<b><color=#DD982C>カタルシス(解除不可)</color></b>をすべて解除する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "atk_rate",
+                  "value": 1000
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "레이시의 공격력이 <b><color=#2A80D8>15%</color></b> 증가합니다. 레이시는 <b><color=#DD982C>용과 나비의 꿈</color></b> 사용 후 궁극기 피해량이 <b><color=#2A80D8>30%</color></b>씩 증가하며 최대 <b><color=#2A80D8>90%</color></b>까지 증가합니다. 자신을 제외한 아군이 궁극기 사용 후 자신에게 <b><color=#DD982C>점화</color></b> 스택을 3개 부여합니다. 누군가 턴 시작 시 자신의 <b><color=#DD982C>점화</color></b>가 최대 중첩이면 자신에게 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 1회 발생시키고 <b><color=#DD982C>점화</color></b>를 모두 소거합니다. <b><color=#DD982C>날갯짓</color></b> 사용 후 <b><color=#DD982C>카타르시스(해제불가)</color></b>의 중첩 횟수만큼 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 감소시키고 <b><color=#DD982C>카타르시스(해제불가)</color></b>를 모두 해제합니다.",
+                "en": "Increases self ATK by <b><color=#2A80D8>15%</color></b>. After using <b><color=#DD982C>Who Dreams Whom</color></b>, increases self Ultimate Skill DMG by <b><color=#2A80D8>30%</color></b>, up to a maximum of <b><color=#2A80D8>90%</color></b>. After an ally excluding self uses an Ultimate Skill, grants self 3 stacks of <b><color=#DD982C>Ignition</color></b>. At the start of any unit's turn, if self <b><color=#DD982C>Ignition</color></b> is at max stacks, grants self 1 stack of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Ignition</color></b>. After using <b><color=#DD982C>Wingbeats</color></b>, reduces the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b> by the number of stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>, then removes all stacks of <b><color=#DD982C>Catharsis (Undispellable)</color></b>.",
+                "ja": "レイシーの攻撃力が<b><color=#2A80D8>15％</color></b>上がる。レイシーは<b><color=#DD982C>龍と蝶の夢</color></b>使用後、究極スキルのダメージが<b><color=#2A80D8>30％</color></b>ずつ上がる。ダメージは最大<b><color=#2A80D8>90％</color></b>まで増加する。自身を除く味方が究極スキルを使用した後、自身に<b><color=#DD982C>点火</color></b>スタックを3つ付与する。自身を含むいずれかのターン開始時、自身の<b><color=#DD982C>点火</color></b>が最大スタックの場合、自身に<b><color=#DD982C>カタルシス(解除不可)</color></b>を1つ付与し、<b><color=#DD982C>点火</color></b>スタックをすべて消去する。<b><color=#DD982C>羽ばたき</color></b>使用後、<b><color=#DD982C>カタルシス(解除不可)</color></b>のスタック数につき、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムを減少させ、<b><color=#DD982C>カタルシス(解除不可)</color></b>をすべて解除する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "atk_rate",
+                  "value": 1500
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 10641,
+          "type": 1,
+          "target": "NSTT_ENEMY_ONE",
+          "cooltime": 0,
+          "baseCooltime": 0,
+          "break": 0,
+          "nova": 0,
+          "name": {
+            "ko": "날갯짓",
+            "en": "Wingbeats",
+            "ja": "羽ばたき"
+          },
+          "novaDescription": {
+            "ko": "",
+            "en": "",
+            "ja": ""
+          },
+          "icon": "./data/savior-skill-assets/skills/1064_1-espr.webp",
+          "buffs": [
+            {
+              "name": {
+                "ko": "점화",
+                "en": "Ignition",
+                "ja": "点火"
+              },
+              "description": {
+                "ko": "별 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Star Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "星属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "strId": "BI_ADJUSTTYPE_RESOURCE_SUN",
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_SUN.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +1%",
+                "en": "DMG +1%",
+                "ja": "ダメージ +1%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +2%",
+                "en": "DMG +2%",
+                "ja": "ダメージ +2%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +3%",
+                "en": "DMG +3%",
+                "ja": "ダメージ +3%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +4%",
+                "en": "DMG +4%",
+                "ja": "ダメージ +4%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +6%",
+                "en": "DMG +6%",
+                "ja": "ダメージ +6%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +8%",
+                "en": "DMG +8%",
+                "ja": "ダメージ +8%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +10%",
+                "en": "DMG +10%",
+                "ja": "ダメージ +10%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +12%",
+                "en": "DMG +12%",
+                "ja": "ダメージ +12%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "레이시가 물과 불을 교차시켜 적을 공격합니다. 자신에게 <b><color=#DD982C>점화</color></b> 스택을 1개 부여합니다.",
+                "en": "Crosses water and fire to strike the enemy. Grants self 1 stack of <b><color=#DD982C>Ignition</color></b>.",
+                "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +15%",
+                "en": "DMG +15%",
+                "ja": "ダメージ +15%"
+              },
+              "barriers": []
+            }
+          ],
+          "sourceBaseDamage": {
+            "stat": "atk",
+            "percent": 65
+          }
+        },
+        {
+          "id": 10642,
+          "type": 2,
+          "target": "NSTT_MYSELF",
+          "cooltime": 6,
+          "baseCooltime": 6,
+          "break": 0,
+          "nova": 1,
+          "name": {
+            "ko": "엮어가는 꿈결",
+            "en": "Weaving Dream",
+            "ja": "紡ぎ合う夢"
+          },
+          "novaDescription": {
+            "ko": "스킬 사용 후 자신의 강인도를 1 회복합니다.",
+            "en": "Restores 1 of self Toughness after using a Skill.",
+            "ja": "スキル使用後、自身の強靭度を1回復する。"
+          },
+          "icon": "./data/savior-skill-assets/skills/1064_2-espr.webp",
+          "buffs": [
+            {
+              "name": {
+                "ko": "파토스(해제불가)",
+                "en": "Pathos (Undispellable)",
+                "ja": "パトス(解除不可)"
+              },
+              "description": {
+                "ko": "공격력이 15% 증가하고 궁극기 피해량이 10% 증가합니다.",
+                "en": "Increases ATK by 15% and Ultimate Skill DMG by 10%.",
+                "ja": "攻撃力が15％上がり、究極スキルのダメージが10％上がる。"
+              },
+              "strId": "BI_DRESS_DRAGON_1",
+              "icon": "./data/savior-skill-assets/buffs/BI_DRESS_DRAGON_1.webp"
+            },
+            {
+              "name": {
+                "ko": "점화",
+                "en": "Ignition",
+                "ja": "点火"
+              },
+              "description": {
+                "ko": "별 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Star Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "星属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "strId": "BI_ADJUSTTYPE_RESOURCE_SUN",
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_SUN.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>75%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>75%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>75％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>77%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>77%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>77％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 2% 증가",
+                "en": "Ignition chance +2%",
+                "ja": "点火付与確率 2% 増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>79%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>79%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>79％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 2% 증가",
+                "en": "Ignition chance +2%",
+                "ja": "点火付与確率 2% 増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>81%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>81%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>81％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 2% 증가",
+                "en": "Ignition chance +2%",
+                "ja": "点火付与確率 2% 増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>84%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>84%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>84％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 3% 증가",
+                "en": "Ignition chance +3%",
+                "ja": "点火付与確率 3% 増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>84%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>84%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>84％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "쿨타임 1턴 감소",
+                "en": "Cooldown decreases by 1 turn(s)",
+                "ja": "クールタイム1ターン短縮"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>87%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>87%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>87％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 3% 증가",
+                "en": "Ignition chance +3%",
+                "ja": "点火付与確率 3% 増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>90%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>90%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>90％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 3% 증가",
+                "en": "Ignition chance +3%",
+                "ja": "点火付与確率 3% 増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>95%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>95%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>95％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 5% 증가",
+                "en": "Ignition chance +5%",
+                "ja": "点火付与確率 5% 増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "레이시가 무대 위에 서서 춤을 선보입니다. 자신에게 3턴 간 <b><color=#DD982C>파토스(해제불가)</color></b>를 발생시키고 각각 <b><color=#2A80D8>100%</color></b> 확률로 <b><color=#DD982C>점화</color></b> 스택을 2개 부여한 후 <b><color=#DD982C>용과 나비의 꿈</color></b>의 쿨타임을 초기화합니다. 자신에게 추가 턴이 발생합니다.",
+                "en": "Lacy takes the stage and performs a dance. Grants self <b><color=#DD982C>Pathos (Undispellable)</color></b> for 3 turns. Grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>, each with a <b><color=#2A80D8>100%</color></b> chance, then resets the cooldown of <b><color=#DD982C>Who Dreams Whom</color></b>. Grants self an extra turn.",
+                "ja": "レイシーが舞台に立ち、舞を披露する。自身に<b><color=#DD982C>パトス(解除不可)</color></b>を3ターン付与し、それぞれ<b><color=#2A80D8>100％</color></b>の確率で<b><color=#DD982C>点火</color></b>スタックを2つ付与した後、<b><color=#DD982C>龍と蝶の夢</color></b>のクールタイムをリセットさせる。自身に追加ターンが発生する。"
+              },
+              "levelDescription": {
+                "ko": "점화 부여 확률 5% 증가",
+                "en": "Ignition chance +5%",
+                "ja": "点火付与確率 5% 増加"
+              },
+              "barriers": []
+            }
+          ]
+        },
+        {
+          "id": 10643,
+          "type": 3,
+          "target": "NSTT_ENEMY_ONE",
+          "cooltime": 6,
+          "baseCooltime": 6,
+          "break": 2,
+          "nova": 1,
+          "name": {
+            "ko": "용과 나비의 꿈",
+            "en": "Who Dreams Whom",
+            "ja": "龍と蝶の夢"
+          },
+          "novaDescription": {
+            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 피해량이 20% 증가합니다.",
+            "en": "Temporarily deals 1 more Toughness Fixed DMG and 20% more DMG on attack.",
+            "ja": "攻撃時、一時的に自身の強靭度固定ダメージが1上がり、ダメージが20％上がる。"
+          },
+          "icon": "./data/savior-skill-assets/skills/1064_3-espr.webp",
+          "buffs": [
+            {
+              "name": {
+                "ko": "속도 증가",
+                "en": "SPD Up",
+                "ja": "速度アップ"
+              },
+              "description": {
+                "ko": "속도가 20% 증가합니다.",
+                "en": "SPD increases by 20%.",
+                "ja": "速度が20%上がる。"
+              },
+              "strId": "BI_SPEED_INCREASE",
+              "icon": "./data/savior-skill-assets/buffs/BI_SPEED_INCREASE.webp"
+            },
+            {
+              "name": {
+                "ko": "방어력 감소",
+                "en": "DEF Down",
+                "ja": "防御力ダウン"
+              },
+              "description": {
+                "ko": "방어력이 30% 감소합니다.",
+                "en": "Decreases DEF by 30%.",
+                "ja": "防御力が30%減少します。"
+              },
+              "strId": "BI_DEFENSE_DECREASE",
+              "icon": "./data/savior-skill-assets/buffs/BI_DEFENSE_DECREASE.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +1%",
+                "en": "DMG +1%",
+                "ja": "ダメージ +1%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +2%",
+                "en": "DMG +2%",
+                "ja": "ダメージ +2%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +3%",
+                "en": "DMG +3%",
+                "ja": "ダメージ +3%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +5%",
+                "en": "DMG +5%",
+                "ja": "ダメージ +5%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +5%",
+                "en": "DMG +5%",
+                "ja": "ダメージ +5%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +7%",
+                "en": "DMG +7%",
+                "ja": "ダメージ +7%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +9%",
+                "en": "DMG +9%",
+                "ja": "ダメージ +9%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +12%",
+                "en": "DMG +12%",
+                "ja": "ダメージ +12%"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+              },
+              "levelDescription": {
+                "ko": "데미지 +15%",
+                "en": "DMG +15%",
+                "ja": "ダメージ +15%"
+              },
+              "barriers": []
+            }
+          ],
+          "sourceBaseDamage": {
+            "stat": "atk",
+            "percent": 90
+          }
+        }
+      ],
+      "blossomSkills": [],
+      "source": "https://ss.espr.gg/ko/database/characters/lacy-sun-assassin",
+      "capturedAt": "2026-12-03T03:24:50.551866+00:00"
     }
   ],
-  "lastNewSyncAt": "2026-11-12T03:20:04.910Z"
+  "lastNewSyncAt": "2026-12-03T03:24:50.551866+00:00"
 }

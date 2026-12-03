@@ -2475,5 +2475,202 @@
         "image": "./data/savior-detail-assets/1061-charm.webp"
       }
     }
+  },
+  "1064": {
+    "key": "lacy-sun-assassin",
+    "id": 1064,
+    "slug": "lacy-sun-assassin",
+    "file": "./1064.html",
+    "source": "https://ss.espr.gg/ko/database/characters/lacy-sun-assassin",
+    "capturedAt": "2026-12-03T03:24:50.551866+00:00",
+    "profile": {
+      "name": "레이시",
+      "grade": "SSR",
+      "element": "태양",
+      "className": "어쌔신",
+      "attackType": "원소",
+      "description": "동대륙 출신의 용족. 오랜 시간 작가로 활동해 왔으며 큰 성공을 거뒀었지만 최근에는 슬럼프인 듯.",
+      "affiliation": "방랑자",
+      "portrait": "./data/savior-detail-assets/1064-portrait.webp",
+      "illustration": "./data/savior-detail-assets/1064-art-2.webp",
+      "localized": {
+        "ko": {
+          "birthday": "1월 4일",
+          "height": "170cm",
+          "origin": "동대륙",
+          "affiliation": "방랑자",
+          "cvKr": "허예은",
+          "cvJp": "마에다 카오리",
+          "name": "레이시",
+          "description": "동대륙 출신의 용족. 오랜 시간 작가로 활동해 왔으며 큰 성공을 거뒀었지만 최근에는 슬럼프인 듯."
+        },
+        "en": {
+          "birthday": "January 4",
+          "height": "170 cm",
+          "origin": "Eastern Continent",
+          "affiliation": "Wanderer",
+          "cvKr": "Heo Ye-eun",
+          "cvJp": "Kaori Maeda",
+          "name": "Lacy",
+          "description": "A Dragon from the Eastern Continent. She has worked as a writer for a long time and achieved great success, but recently seems to be in a slump."
+        },
+        "ja": {
+          "birthday": "1月4日",
+          "height": "170cm",
+          "origin": "東大陸",
+          "affiliation": "放浪者",
+          "cvKr": "ホ・イェウン",
+          "cvJp": "前田佳織里",
+          "name": "レイシー",
+          "description": "東大陸出身の龍族。長年作家として活動し、大きな成功を収めたが、最近はスランプに陥っている様子。"
+        }
+      },
+      "birthday": "1월 4일",
+      "height": "170cm",
+      "origin": "동대륙",
+      "cvKr": "허예은",
+      "cvJp": "마에다 카오리",
+      "illustrations": [
+        "./data/savior-detail-assets/1064-art-1.webp",
+        "./data/savior-detail-assets/1064-art-2.webp",
+        "./data/savior-detail-assets/1064-art-3.webp",
+        "./data/savior-detail-assets/1064-art-4.webp"
+      ]
+    },
+    "journey": {
+      "source": "https://ss.espr.gg/ko/database/characters/lacy-sun-assassin/journey",
+      "baseStats": {
+        "str": 30,
+        "hp": 20,
+        "end": 20,
+        "focus": 10,
+        "prot": 10
+      },
+      "resonances": [
+        {
+          "step": 1,
+          "unlockLevel": 20,
+          "journeyStat": {
+            "type": "str",
+            "value": 30
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 2,
+          "unlockLevel": 40,
+          "journeyStat": {
+            "type": "focus",
+            "value": 45
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 3,
+          "unlockLevel": 60,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_0001"
+        },
+        {
+          "step": 4,
+          "unlockLevel": 80,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 5,
+          "unlockLevel": 100,
+          "journeyStat": {
+            "type": "focus",
+            "value": 60
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 6,
+          "unlockLevel": 120,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_0005"
+        },
+        {
+          "step": 7,
+          "unlockLevel": 140,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 8,
+          "unlockLevel": 160,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 9,
+          "unlockLevel": 180,
+          "journeyStat": {
+            "type": "focus",
+            "value": 75
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 10,
+          "unlockLevel": 200,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_1001"
+        }
+      ],
+      "potentialCodes": [
+        {
+          "step": 3,
+          "code": "POTEN_PASSIVE_0001"
+        },
+        {
+          "step": 6,
+          "code": "POTEN_PASSIVE_0005"
+        },
+        {
+          "step": 10,
+          "code": "POTEN_PASSIVE_1001"
+        }
+      ],
+      "charm": {
+        "name": {
+          "ko": "야청의 필적",
+          "en": "Indigo Handwriting",
+          "ja": "鴉青の筆跡"
+        },
+        "effect": {
+          "ko": "턴 시작 시 자신에게 <b><color=#DD982C>점화</color></b> 스택을 2개 부여합니다. <b><color=#DD982C>엮어가는 꿈결</color></b> 사용 후 자신에게 2턴 간 <b><color=#DD982C>공격력 증가</color></b>를 발생시킵니다. 적 처치 시 자신의 행동 게이지를 50% 증가시키고 자신을 제외한 아군 전체의 행동 게이지를 15% 증가시킵니다.",
+          "en": "At the start of the turn, grants self 2 stacks of <b><color=#DD982C>Ignition</color></b>. After using <b><color=#DD982C>Weaving Dream</color></b>, grants self <b><color=#DD982C>ATK Up</color></b> for 2 turns. Upon defeating an enemy, increases self's Action Gauge by 50% and the Action Gauge of all allies except self by 15%.",
+          "ja": "ターン開始時、自身に<b><color=#DD982C>点火</color></b>スタックを2つ付与する。<b><color=#DD982C>紡ぎ合う夢</color></b>使用後、自身に<b><color=#DD982C>攻撃力アップ</color></b>を2ターン付与する。敵を倒した時、自身の行動ゲージを50％増やし、自身を除く味方全体の行動ゲージを15％増やす。"
+        },
+        "flavor": {
+          "ko": "드레스에 어울리도록 골라 들인 까마귀 깃펜. 정작 주인은 붓 쥐는 버릇을 버리지 못해, 아직 손에 익지 않은 모양이다.",
+          "en": "A crow quill pen chosen to match the dress. Its owner, however, can't shake the habit of gripping a brush, and the pen still doesn't seem to feel natural in hand.",
+          "ja": "ドレスに合わせて選んだカラスの羽根ペン。持ち主は筆を握る癖が抜けず、まだ手になじんでいないようだ。"
+        },
+        "image": "./data/savior-detail-assets/1064-charm.webp"
+      }
+    }
   }
 }

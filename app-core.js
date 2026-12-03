@@ -782,6 +782,7 @@ const EQUIPMENT_SET_IMAGE_NAMES = new Set([
 ]);
 
 const SAVIOR_DETAIL_IDS = {
+  "lacy-sun-assassin": 1064,
   "asherah-order-striker": 1061,
   "gille": 1020,
   "ceres-sun-supporter": 1059,
@@ -5852,6 +5853,20 @@ const SAVIORS = [
     "image": "./data/savior-detail-assets/1061-portrait.webp",
     "summary": "ESPR 구원자 정보를 반영했습니다. PVE 세팅 정보는 미정입니다.",
     "guideUrl": "https://ss.espr.gg/ko/database/characters/asherah-order-striker"
+  },
+  {
+    "id": "lacy-sun-assassin",
+    "name": "레이시",
+    "subtitle": "버터플라이 드림",
+    "affiliation": "방랑자",
+    "grade": "SSR",
+    "element": "sun",
+    "className": "어쌔신",
+    "role": "어쌔신",
+    "attackType": "원소",
+    "image": "./data/savior-detail-assets/1064-portrait.webp",
+    "summary": "ESPR 구원자 정보를 반영했습니다. PVE 세팅 정보는 미정입니다.",
+    "guideUrl": "https://ss.espr.gg/ko/database/characters/lacy-sun-assassin"
   }
 ];
 
@@ -6206,7 +6221,7 @@ function imageMarkup(savior, large = false) {
 
   return `
     <img class="character-image" src="${escapeHtml(imageSource)}" alt="${escapeHtml(localizedName)}"
-      onerror="this.remove(); this.parentElement.insertAdjacentHTML('beforeend', '${fallback.replaceAll("'", "&#039;")}')">
+      onerror="this.remove(); this.parentElement.insertAdjacentHTML('beforeend', '${escapeHtml(fallback.replaceAll("'", "&#039;"))}')">
   `;
 }
 
