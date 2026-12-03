@@ -221,7 +221,7 @@
 
     const recommendedSlotOverrides = {
       lily: { 4: "불굴의 역작" },
-      lacy: { 3: "끝나지 않는 춤" },
+      lacy: { 2: "그대에게 헌사를", 3: "끝나지 않는 춤" },
       muriel: { 4: "불굴의 역작" },
       dana: { 4: "불굴의 역작" },
       smile: { 1: "불굴의 역작" },
@@ -301,7 +301,7 @@
         3: null,
         4: null
       },
-      lacy: { 3: null, 4: null },
+      lacy: { 3: { name: "종말은 소녀의 얼굴을 하고 있다.", note: "부족한 자리 대체" }, 4: null },
       epindel: {
         1: {
           name: "하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 끝나지 않는 춤 or 완벽한 바니걸",
@@ -779,17 +779,52 @@
       openSimple("reroll");
     });
 
+
+    // 2026-12-04: Butterfly Dream Lacy — exact user-selected build.
+    Object.assign(I18N_DATA.ui.en, {"버터플라이 드림 레이시 추가 및 추천 세팅 반영(12.04)":"Butterfly Dream Lacy added with recommended builds (12.04)","방랑자 레이시 추천 아르카나 변경(12.04)":"Wanderer Lacy recommended Arcana updated (12.04)","여정 선택지 탭 변경(12.04)":"Journey choice tab updated (12.04)","AX1 - 치명타 확률이 95% 이상인 경우":"AX1 - When CRIT Rate is 95% or higher","AX5 - 치명타 확률이 부족한 경우":"AX5 - When CRIT Rate is insufficient","적중(2)는 투지(2)로 대체가능.":"Hit Set (2) can be replaced with Valor Set (2).","PVE 추천 장비 및 아르카나 세팅 반영":"Recommended PVE equipment and Arcana builds applied"});
+    Object.assign(I18N_DATA.ui.ja, {"버터플라이 드림 레이시 추가 및 추천 세팅 반영(12.04)":"バタフライ・ドリーム レイシー追加・おすすめセッティング反映 (12.04)","방랑자 레이시 추천 아르카나 변경(12.04)":"放浪者 レイシー おすすめアルカナ変更 (12.04)","여정 선택지 탭 변경(12.04)":"旅程選択肢タブを更新 (12.04)","AX1 - 치명타 확률이 95% 이상인 경우":"AX1 - 会心率が95%以上の場合","AX5 - 치명타 확률이 부족한 경우":"AX5 - 会心率が不足している場合","적중(2)는 투지(2)로 대체가능.":"命中(2)は闘志(2)に代替可能。","PVE 추천 장비 및 아르카나 세팅 반영":"PVEおすすめ装備・アルカナセッティング反映"});
+    const lacyBuildCards = [{"name":"단점 보완 맞춤 훈련","id":7102501,"image":"./data/arcana-assets/cards/7102501.webp","en":"Customized Training to Cover Weaknesses","ja":"弱点補完カスタム特訓"},{"name":"그대에게 헌사를","id":7106401,"image":"./data/arcana-assets/cards/7106401.webp","en":"A Tribute to You","ja":"其方に献辞を"},{"name":"끝나지 않는 춤","id":7102001,"image":"./data/arcana-assets/cards/7102001.webp","en":"Never Ending Dance","ja":"果てしない舞"},{"name":"불굴의 역작","id":7105701,"image":"./data/arcana-assets/cards/7105701.webp","en":"The Indomitable Masterpiece","ja":"不屈の傑作"},{"name":"귀로 없는 여정","id":7105801,"image":"./data/arcana-assets/cards/7105801.webp","en":"Journey of No Return","ja":"帰路なき旅程"},{"name":"키라만큼 귀여워!","id":7105301,"image":"./data/arcana-assets/cards/7105301.webp","en":"As Cute as Kyra!","ja":"キラくらい可愛い！"},{"name":"꽃들에게 죽음을","id":7100501,"image":"./data/arcana-assets/cards/7100501.webp","en":"Death for the Flowers","ja":"花々に死を"},{"name":"노 페인, 노 게인","id":7104901,"image":"./data/arcana-assets/cards/7104901.webp","en":"No Pain, No Gain","ja":"ノーペイン、ノーゲイン"},{"name":"하얀 달의 온기는 햇빛처럼","id":7101602,"image":"./data/arcana-assets/cards/7101602.webp","en":"A White Moon Shines With the Sun's Warmth","ja":"白い月のぬくもりは陽光のように"},{"name":"어느 한 기사의 맹세","id":7101001,"image":"./data/arcana-assets/cards/7101001.webp","en":"A Knight's Oath","ja":"ある騎士の誓い"},{"name":"빛바랜 꿈","id":7106101,"image":"./data/arcana-assets/cards/7106101.webp","en":"Faded Dream","ja":"色褪せた夢"},{"name":"완벽한 바니걸","id":7104401,"image":"./data/arcana-assets/cards/7104401.webp","en":"The Perfect Bunny Girl","ja":"完璧なバニーガール"},{"name":"메이드 바이 페트라♡","id":7104201,"image":"./data/arcana-assets/cards/7104201.webp","en":"Made by Petra♡","ja":"メイド・バイ・ペトラ♡"},{"name":"별을 보며 꿈을","id":7150801,"image":"./data/arcana-assets/cards/7150801.webp","en":"Dreams Under the Stars","ja":"星を見ながら夢を"},{"name":"종말은 소녀의 얼굴을 하고 있다.","id":7300301,"image":"./data/arcana-assets/cards/7300301.webp","en":"The End Wears the Face of a Girl","ja":"終末は少女の顔をしている"}];
+    for (const card of lacyBuildCards) {
+      ARCANA_DETAIL_IDS[card.name] = card.id;
+      ARCANA_LIBRARY[card.name] = [{ name:card.name, image:card.image, detailId:card.id }];
+      I18N_DATA.arcana.en[card.name] = card.en;
+      I18N_DATA.arcana.ja[card.name] = card.ja;
+    }
+    const butterflyLacy = SAVIORS.find(savior => savior.id === "lacy-sun-assassin");
+    if (butterflyLacy) {
+      butterflyLacy.summary = "PVE 추천 장비 및 아르카나 세팅 반영";
+      butterflyLacy.detail = {
+        ...(butterflyLacy.detail || {}),
+        equipment: {
+          ...(butterflyLacy.detail?.equipment || {}),
+          pve: {"necklace":"속도","ring":"공격력%","sets":["통찰(4) + 적중(2)","파괴(4) + 적중(2)","공격(4) + 적중(2)","정밀(4) + 적중(2)"],"setNotes":["적중(2)는 투지(2)로 대체가능."],"potential":"AX1 - 치명타 확률이 95% 이상인 경우\nAX5 - 치명타 확률이 부족한 경우","note":""}
+        },
+        arcana: {
+          ...(butterflyLacy.detail?.arcana || {}),
+          pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"그대에게 헌사를","note":""},{"name":"끝나지 않는 춤 or 불굴의 역작 or 귀로 없는 여정","note":""},{"name":"키라만큼 귀여워!","note":""},{"name":"꽃들에게 죽음을","note":""}],
+          alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 빛바랜 꿈 or 완벽한 바니걸","note":"부족한 자리 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},null,null]
+        }
+      };
+    }
+    const beforeButterflyAlternatives = buildAlternativeArcana;
+    buildAlternativeArcana = function (savior, pveArcana, existingAlternatives) {
+      if (savior?.id === "lacy-sun-assassin") {
+        return Array.from({length:5}, (_,i) => existingAlternatives?.[i] || null);
+      }
+      return beforeButterflyAlternatives(savior,pveArcana,existingAlternatives);
+    };
+
     const updateNotice = document.querySelector("#savior-update-notice");
     const updateList = updateNotice?.querySelector(".site-update-list");
     if (updateList) {
       updateList.innerHTML = `
+        <li>버터플라이 드림 레이시 추가 및 추천 세팅 반영(12.04)</li>
+        <li>방랑자 레이시 추천 아르카나 변경(12.04)</li>
+        <li>여정 선택지 탭 변경(12.04)</li>
         <li>파티조합 가이드 추가(11.16)</li>
         <li>리세마라 티어표 추가(11.15)</li>
         <li>편애의 마녀, 길레 추가 및 추천 세팅 반영(11.12)</li>
         <li>딜러 및 디버퍼 추천/대체 아르카나 대폭 변경(11.12)</li>
-        <li>궤도 수색대 루그 리워크 반영 및 세팅변경 (10.29)</li>
-        <li>샤프 앤 스위트 세레스 추가 및 추천 세팅 반영 (10.29)</li>
-        <li>일부 서포터 구원자 추천 세팅 변경 (10.29)</li>
       `;
       if (typeof applyLanguageToDOM === "function") applyLanguageToDOM(updateNotice);
     }
@@ -798,7 +833,7 @@
 
     const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
     const activeSaviorId = hash.startsWith("savior/") ? hash.slice("savior/".length) : "";
-    if ((["lydia-moon-caster", "ceres-sun-supporter", "gille", "scarlet", "naru", "petra"].includes(activeSaviorId) || neverEndingDanceAlternativeSlots.has(activeSaviorId) || Object.prototype.hasOwnProperty.call(alternativeSlotOverrides, activeSaviorId)) && typeof openSavior === "function") {
+    if ((["lydia-moon-caster", "ceres-sun-supporter", "gille", "scarlet", "naru", "petra", "lacy", "lacy-sun-assassin"].includes(activeSaviorId) || neverEndingDanceAlternativeSlots.has(activeSaviorId) || Object.prototype.hasOwnProperty.call(alternativeSlotOverrides, activeSaviorId)) && typeof openSavior === "function") {
       openSavior(activeSaviorId, { skipHash: true, keepScroll: true });
     }
   }, { once: true });

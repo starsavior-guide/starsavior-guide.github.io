@@ -1297,6 +1297,7 @@ const JOURNEY_STAT_PRIORITY_EXCEPTIONS = Object.freeze({
   // 어쌔신 예외
   "amora": JOURNEY_STAT_PRIORITY_PATTERNS.focusOffense,
   "sunshine-cat-smile": JOURNEY_STAT_PRIORITY_PATTERNS.focusOffense,
+  "lacy-sun-assassin": [["힘"], ["집중"], ["체력"], ["인내"], ["보호"]],
 
   // 캐스터 예외
   "wedding-epindel": JOURNEY_STAT_PRIORITY_PATTERNS.focusOffense,
