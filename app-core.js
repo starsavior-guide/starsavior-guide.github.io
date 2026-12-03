@@ -11755,7 +11755,7 @@ function latestJourneyDetails(ref,doc,effectOnly=false,inline=false) {
   if(!effectOnly) for(const text of [e.desc,e.description]) if(latestJourneyText(text))lines.push(`<div>${latestJourneyRich(text)}</div>`);
   if(e.turn)lines.push(`<div>${escapeHtml(latestJourneyText(doc._templates?.turn).replace('{0}',e.turn)||String(e.turn))}</div>`);
   if(ref.kind==='RT_JOURNEY_BUFF' && e.value)lines.push(`<div>${escapeHtml(e.type==='JBT_AP_BONUS'?`+${e.value}`:`${e.value/100}%`)}</div>`);
-  if(e.levels?.length)lines.push(`<div>${escapeHtml(w.level)}</div>`+e.levels.map(l=>`<div>Lv.${escapeHtml(String(l.level))} ${latestJourneyRich(l.desc)}</div>`).join(''));
+  if(e.levels?.length > 1)lines.push(`<div>${escapeHtml(w.level)}</div>`+e.levels.map(l=>`<div>Lv.${escapeHtml(String(l.level))} ${latestJourneyRich(l.desc)}</div>`).join(''));
   if(e.stat_type)lines.push(`<div>${escapeHtml(latestJourneyStat({type:e.stat_type,value:e.stat_value},doc))}</div>`);
   if(e.ratio)lines.push(`<div>${escapeHtml(String(e.ratio/100))}%</div>`);
   if(e.stats?.length)lines.push(`<div>${e.stats.map(s=>escapeHtml(latestJourneyStat(s,doc))).join(' · ')}</div>`);
