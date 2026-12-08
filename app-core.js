@@ -9740,7 +9740,72 @@ async function loadJourneyDatabaseLegacy() {
   }
 }
 
+function journeyCompactWords() {
+  return ({ko:{compact:"간편 보기",normal:"일반 보기",filter:"필터",detail:"효과 펼치기",relic:"유물 후보"},en:{compact:"Compact",normal:"Full view",filter:"Filters",detail:"Show effects",relic:"Relic candidates"},ja:{compact:"簡易表示",normal:"通常表示",filter:"絞り込み",detail:"効果を表示",relic:"遺物候補"}})[currentLanguage] || {compact:"간편 보기",normal:"일반 보기",filter:"필터",detail:"효과 펼치기",relic:"유물 후보"};
+}
+function journeyCompactMedia() {
+  return window.matchMedia("(max-width: 500px), (max-height: 560px)");
+}
+function updateJourneyCompactMode(rerender=false) {
+  const page=document.querySelector(".journey-page");
+  if(!page)return;
+  const compact=window.__journeyCompactChoice ?? journeyCompactMedia().matches;
+  const changed=page.dataset.compact!==String(compact);
+  page.dataset.compact=String(compact);
+  const button=page.querySelector("#journey-compact-toggle"), words=journeyCompactWords();
+  if(button){button.textContent=compact?words.normal:words.compact;button.setAttribute("aria-pressed",String(compact));}
+  if(changed && rerender && journeyDatabaseState.data)renderJourneyDatabaseResults();
+}
+function bindJourneyCompactControls() {
+  const page=document.querySelector(".journey-page");
+  if(!page)return;
+  const filter=page.querySelector("#journey-compact-filter");
+  filter?.addEventListener("click",()=>{
+    const open=page.dataset.filters!=="open";
+    page.dataset.filters=open?"open":"closed";
+    filter.setAttribute("aria-expanded",String(open));
+  });
+  page.querySelector("#journey-compact-toggle")?.addEventListener("click",()=>{
+    window.__journeyCompactChoice=page.dataset.compact!=="true";
+    page.dataset.filters="closed";
+    filter?.setAttribute("aria-expanded","false");
+    updateJourneyCompactMode(true);
+    window.scrollTo({top:0,behavior:"instant"});
+  });
+  if(!window.__journeyCompactResizeBound){
+    window.__journeyCompactResizeBound=true;
+    journeyCompactMedia().addEventListener("change",()=>updateJourneyCompactMode(true));
+  }
+  updateJourneyCompactMode();
+}
+function decorateJourneyCompactResults(out) {
+  if(out.closest(".journey-page")?.dataset.compact!=="true")return;
+  const words=journeyCompactWords();
+  const wrap=(nodes,label,cls)=>{
+    if(!nodes.length)return;
+    const details=document.createElement("details");
+    details.className=cls;
+    const summary=document.createElement("summary");
+    summary.textContent=label;
+    details.append(summary);
+    nodes[0].before(details);
+    nodes.forEach(node=>details.append(node));
+  };
+  // Keep reward labels, amounts and original effects; collapse only the long descriptions.
+  out.querySelectorAll(".journey-ui-rich > div").forEach(body=>{
+    const effects=Array.from(body.children).filter(el=>el.matches(".journey-inline-effect,p"));
+    wrap(effects,words.detail,"journey-compact-effect");
+  });
+  out.querySelectorAll(".journey-ui-options").forEach(el=>{el.open=false;});
+  // Training choices show relic identifiers before expanding the complete candidate list.
+  out.querySelectorAll(".journey-arcana-reward-alternative > .journey-relic-support-group").forEach(group=>{
+    const codes=Array.from(group.querySelectorAll(".arcana-reward-title > span")).map(el=>el.textContent.trim().match(/(?:[A-I]X|XX[123])$/)?.[0]).filter(Boolean);
+    wrap([group],words.relic+(codes.length?" · "+codes.join(" / "):""),"journey-compact-relic");
+  });
+}
+
 function bindJourneyDatabaseControls() {
+  bindJourneyCompactControls();
   const search = document.querySelector("#journey-search");
   const clear = document.querySelector("#journey-search-clear");
   const arcana = document.querySelector("#journey-type-arcana");
@@ -9785,7 +9850,7 @@ function bindJourneyDatabaseControls() {
 function createJourneyDatabaseMarkup() {
   const labels = getJourneyLabels();
   return `
-    <div class="journey-page">
+    <div class="journey-page" data-compact="false" data-filters="closed">
       <header class="journey-hero">
         <p class="eyebrow">JOURNEY DATABASE</p>
         <h1 data-i18n-source="여정">${escapeHtml(translateString("여정"))}</h1>
@@ -9803,13 +9868,17 @@ function createJourneyDatabaseMarkup() {
               <input id="journey-search" class="journey-search" type="search" autocomplete="off" placeholder="${escapeHtml(labels.search)}">
               <button id="journey-search-clear" class="journey-search-clear" type="button" aria-label="${escapeHtml(labels.clear)}" hidden>×</button>
             </label>
+            <button type="button" id="journey-compact-filter" class="journey-compact-button" aria-expanded="false" aria-controls="journey-extra-filters">${escapeHtml(journeyCompactWords().filter)}</button>
+            <button type="button" id="journey-compact-toggle" class="journey-compact-button" aria-pressed="false">${escapeHtml(journeyCompactWords().compact)}</button>
           </div>
+          <div id="journey-extra-filters" class="journey-extra-filters">
           <div class="journey-type-row">
             <label><input id="journey-type-arcana" type="checkbox" checked> <span>${escapeHtml(labels.arcana)}</span></label>
             <label><input id="journey-type-events" type="checkbox" checked> <span>${escapeHtml(labels.events)}</span></label>
           </div>
           <div class="journey-category-row">
             ${JOURNEY_CATEGORY_KEYS.map((key) => `<button type="button" data-journey-category="${key}" class="journey-category-button${key === "all" ? " is-active" : ""}">${escapeHtml(labels[key])}</button>`).join("")}
+          </div>
           </div>
           <div class="journey-legend">
             <span><i class="success"></i>${escapeHtml(labels.success)}</span>
@@ -11913,6 +11982,7 @@ function renderLatestJourneyResults() {
   if(s.latestKey!==key){s.latestKey=key;s.latestLimit=20;}
   const limit=s.latestLimit||20;
   out.innerHTML=`<div class="journey-data-row">${escapeHtml(w.count)}: ${cards.length}</div>`+(cards.length?cards.slice(0,limit).map(({a,e})=>a?`<article class="journey-entry-card journey-arcana-card"><div class="journey-data-row is-title">[${escapeHtml(l.arcana)}] ${escapeHtml(latestJourneyText(a.name))}</div><div class="journey-data-row">${escapeHtml(a.rarity||'')} · ${escapeHtml(latestJourneyText(a.char_name))}</div><div class="arcana-section-title-row journey-ui-heading"><h2>${escapeHtml(arcanaUi("events"))}</h2><span>${a.events.filter(latestJourneyEventVisible).length}${escapeHtml(arcanaUi("eventCount"))}</span></div><div class="arcana-event-list">${a.events.filter(latestJourneyEventVisible).map((ev,i)=>latestJourneyEvent(ev,d,i)).join('')}</div></article>`:`<article class="journey-entry-card"><div class="arcana-event-list">${latestJourneyEvent(e,d)}</div></article>`).join(''):`<div class="journey-status">${escapeHtml(l.empty)}</div>`)+(cards.length>limit?`<button type="button" id="journey-latest-more" class="journey-category-button">${escapeHtml(w.more)} (${cards.length-limit})</button>`:'');
+  decorateJourneyCompactResults(out);
   out.querySelector('#journey-latest-more')?.addEventListener('click',()=>{s.latestLimit=limit+20;renderLatestJourneyResults();});
 }
 async function loadLatestJourneyDatabase() {

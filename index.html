@@ -1607,6 +1607,67 @@
 #journey-results .journey-inline-effect p{overflow-wrap:anywhere}
 @media(max-width:620px){#journey-results .journey-entry-card{padding:14px}#journey-results .arcana-choice{padding:12px}#journey-results .arcana-choice-list{padding-left:0}#journey-results .arcana-choice-result{grid-template-columns:minmax(0,1fr)}#journey-results .arcana-reward-item.is-rich>div{min-width:0}}
 </style>
+
+<style id="journey-compact-view">
+.journey-compact-button{font:inherit;font-size:13px;font-weight:850;min-height:40px;padding:0 10px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface-2);color:var(--text);white-space:nowrap;cursor:pointer}
+.journey-page .journey-top-row{grid-template-columns:170px minmax(0,1fr) auto;align-items:center}
+#journey-compact-filter{display:none}
+@media(max-width:620px){.journey-page .journey-top-row{grid-template-columns:minmax(80px,112px) minmax(0,1fr) auto}.journey-compact-button{padding-inline:8px;font-size:12px}}
+body:has(#simple-view:not([hidden]) .journey-page[data-compact="true"]) .topbar{display:none}
+body:has(#simple-view:not([hidden]) .journey-page[data-compact="true"]) #simple-view{padding:0 0 12px;width:calc(100% - 8px);max-width:none;margin-inline:auto}
+body:has(#simple-view:not([hidden]) .journey-page[data-compact="true"]) footer{display:none}
+.journey-page[data-compact="true"]{gap:0}
+.journey-page[data-compact="true"] .journey-hero,.journey-page[data-compact="true"] .journey-legend{display:none}
+.journey-page[data-compact="true"] .journey-database-panel{border:0;border-radius:0;box-shadow:none}
+.journey-page[data-compact="true"] .journey-controls{top:0;padding:5px 4px;border-radius:0;background:var(--surface);backdrop-filter:none}
+.journey-page[data-compact="true"] .journey-top-row{grid-template-columns:minmax(0,1fr) auto auto;gap:5px}
+.journey-page[data-compact="true"] .journey-search-wrap{grid-column:1;grid-row:1}
+.journey-page[data-compact="true"] #journey-compact-filter{display:block;grid-column:2;grid-row:1}
+.journey-page[data-compact="true"] #journey-compact-toggle{grid-column:3;grid-row:1}
+.journey-page[data-compact="true"] .journey-search,.journey-page[data-compact="true"] .journey-compact-button{height:36px;min-height:36px;border-radius:8px;font-size:13px}
+.journey-page[data-compact="true"] .journey-search{padding:0 30px 0 8px}
+.journey-page[data-compact="true"] .journey-search-clear{width:26px;height:30px;right:2px;font-size:20px}
+.journey-page[data-compact="true"] .journey-difficulty,.journey-page[data-compact="true"] .journey-extra-filters{display:none}
+.journey-page[data-compact="true"][data-filters="open"] .journey-difficulty{display:block;grid-column:1/-1;grid-row:2}
+.journey-page[data-compact="true"][data-filters="open"] .journey-extra-filters{display:block}
+.journey-page[data-compact="true"] .journey-difficulty summary{height:32px;border-radius:8px;font-size:13px}
+.journey-page[data-compact="true"] .journey-type-row,.journey-page[data-compact="true"] .journey-category-row{margin-top:5px;gap:4px}
+.journey-page[data-compact="true"] .journey-type-row label{font-size:12px;gap:4px}
+.journey-page[data-compact="true"] .journey-type-row input{width:16px;height:16px}
+.journey-page[data-compact="true"] .journey-category-button{min-height:30px;padding:4px 7px;font-size:12px}
+.journey-page[data-compact="true"] #journey-results{gap:5px;padding:5px 3px}
+.journey-page[data-compact="true"] #journey-results>.journey-data-row{font-size:11px;padding:0;color:var(--muted)}
+.journey-page[data-compact="true"] #journey-results .journey-entry-card{padding:6px 7px;border-radius:7px}
+.journey-page[data-compact="true"] #journey-results .journey-entry-card>.is-title{font-size:14px;line-height:1.35;padding:0 0 2px}
+.journey-page[data-compact="true"] #journey-results .journey-arcana-card>.journey-data-row:not(.is-title){font-size:11px;padding:0}
+.journey-page[data-compact="true"] #journey-results .journey-ui-heading{display:none}
+.journey-page[data-compact="true"] #journey-results .arcana-event-list{margin:0}
+.journey-page[data-compact="true"] #journey-results .arcana-event{padding:4px 0}
+.journey-page[data-compact="true"] #journey-results .arcana-event>h3{font-size:14px;gap:5px;line-height:1.35}
+.journey-page[data-compact="true"] #journey-results .arcana-event>h3>span{width:19px;height:19px;font-size:10px}
+.journey-page[data-compact="true"] #journey-results .arcana-choice-list{gap:4px;margin:4px 0 0;padding:0}
+.journey-page[data-compact="true"] #journey-results .arcana-choice{padding:5px 6px;border-radius:6px}
+.journey-page[data-compact="true"] #journey-results .arcana-choice>h4{font-size:13px;line-height:1.35;gap:5px;align-items:flex-start}
+.journey-page[data-compact="true"] #journey-results .arcana-choice>h4>span{width:17px;height:17px;font-size:10px}
+.journey-page[data-compact="true"] #journey-results .arcana-choice-result{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:5px;margin:4px 0 0;padding:3px 0 2px 5px;border-top:0;border-left-width:3px}
+.journey-page[data-compact="true"] #journey-results .arcana-choice-result>strong{font-size:11px;line-height:1.5;white-space:nowrap}
+.journey-page[data-compact="true"] #journey-results .arcana-choice-result>div{display:flex;min-width:0;flex-wrap:wrap;gap:1px 9px;align-items:center}
+.journey-page[data-compact="true"] #journey-results .arcana-reward-group{min-width:0;max-width:100%;border:0;display:flex;flex-wrap:wrap;align-items:center;gap:3px}
+.journey-page[data-compact="true"] #journey-results .arcana-reward-group:has(.is-rich,.journey-arcana-reward-alternative,.arcana-reward-or){flex:1 1 100%}
+.journey-page[data-compact="true"] #journey-results .arcana-reward-item{min-height:20px;gap:4px;padding:1px 0;min-width:0}
+.journey-page[data-compact="true"] #journey-results .arcana-reward-item>img{width:16px;height:16px}
+.journey-page[data-compact="true"] #journey-results .arcana-reward-item>span,.journey-page[data-compact="true"] #journey-results .arcana-reward-title>span,.journey-page[data-compact="true"] #journey-results .arcana-reward-item>strong,.journey-page[data-compact="true"] #journey-results .arcana-reward-title>strong{font-size:12px;line-height:1.4}
+.journey-page[data-compact="true"] #journey-results .journey-ui-rich{width:100%}
+.journey-page[data-compact="true"] #journey-results .journey-ui-rich>.journey-arcana-reward-icon{flex-basis:24px;width:24px;height:24px;border-radius:4px}
+.journey-page[data-compact="true"] #journey-results .journey-ui-rich>.journey-arcana-reward-icon img{width:24px;height:24px;max-width:24px;max-height:24px}
+.journey-page[data-compact="true"] #journey-results .journey-compact-effect summary,.journey-page[data-compact="true"] #journey-results .journey-compact-relic summary,.journey-page[data-compact="true"] #journey-results .journey-ui-options summary{font-size:11px;font-weight:750;color:var(--muted);cursor:pointer;line-height:1.5}
+.journey-page[data-compact="true"] #journey-results .journey-ui-options{margin-top:2px}
+.journey-page[data-compact="true"] #journey-results .journey-ui-variant+.journey-ui-variant{margin-top:5px;padding-top:4px}
+.journey-page[data-compact="true"] #journey-results .journey-ui-variant-label{font-size:11px;margin-top:3px}
+.journey-page[data-compact="true"] #journey-results .journey-relic-support-group{padding:4px!important;margin:3px 0!important}
+html[data-theme="light"] .journey-page[data-compact="true"] #journey-results .arcana-choice-result.is-success>strong,html[data-theme="light"] .journey-page[data-compact="true"] #journey-results .arcana-reward-item>strong:not(.is-negative),html[data-theme="light"] .journey-page[data-compact="true"] #journey-results .arcana-reward-title>strong:not(.is-negative){color:#167344}
+html[data-theme="light"] .journey-page[data-compact="true"] #journey-results .arcana-choice-result.is-failure>strong,html[data-theme="light"] .journey-page[data-compact="true"] #journey-results .is-negative{color:#b52c3e}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 바로가기</a>
