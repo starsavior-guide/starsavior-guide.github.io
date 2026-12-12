@@ -8066,7 +8066,7 @@ function createDetailMarkup(savior) {
   const hasCommonArcana = (build.arcana.pve || []).some((arcana) =>
     String(arcana?.name || "").includes("공용 아르카나")
   );
-  const basePveArcana = ["scarlet", "naru", "petra"].includes(savior.id)
+  const basePveArcana = ["scarlet", "naru", "petra"].includes(savior.id) && !savior.detail?.arcana?.individualRangerBuild
     ? COMMON_ARCANA_SLOTS.map((slot, index) =>
         index === 3 ? { name: "끝나지 않는 춤", note: "" } : { ...slot }
       )
