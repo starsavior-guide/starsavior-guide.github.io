@@ -882,6 +882,82 @@
       return beforeIndividualCasterAlternativeResolve(savior, pveArcana, existingAlternatives);
     };
 
+    // 스트라이커 개별 지정 세팅: 기존 공용 교체 규칙에서 제외합니다.
+    const individualStrikerArcanaBuilds = {
+      "asherah-voyager": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "charlotte": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "lyn": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "tyria": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "ceres": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "claire": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "tanya": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "bunny-scarlet": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "seira": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"수마의 나들이","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 끝나지 않는 춤 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      },
+      "roberta": {
+        pve: [{"name":"단점 보완 맞춤 훈련 or 끝나지 않는 춤","note":""},{"name":"허수의 개척자 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법 or 본 투 비 와일드 or 언더커버 캅","note":""},{"name":"음독의 각오","note":""},{"name":"서류 더미 위의 책임감","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작","note":"부족한 자리 대체"},null,null]
+      },
+      "gwen": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"불굴의 역작 or 허수의 개척자","note":""},{"name":"자칭 베테랑 탐정의 수사법","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 음독의 각오","note":"부족한 자리 대체"},null,null]
+      },
+      "asherah-order-striker": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"빛바랜 꿈","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"영원 속박의 굴레 or 누각 위, 유리달 맞이","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 불굴의 역작 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
+      }
+    };
+    const hasIndividualStrikerArcanaBuild = (id) => Object.prototype.hasOwnProperty.call(individualStrikerArcanaBuilds, id);
+    for (const [id, build] of Object.entries(individualStrikerArcanaBuilds)) {
+      const savior = SAVIORS.find((item) => item.id === id && item.className === "스트라이커");
+      if (!savior) continue;
+      const detail = savior.detail || (savior.detail = {});
+      const arcana = detail.arcana || (detail.arcana = {});
+      arcana.pve = build.pve.map((slot) => slot ? { ...slot } : null);
+      arcana.alternatives = build.alternatives.map((slot) => slot ? { ...slot } : null);
+      STRIKER_ARCANA_SWAP_IDS.delete(id);
+    }
+    const beforeIndividualStrikerAlternativeBuild = buildAlternativeArcana;
+    buildAlternativeArcana = function (savior, pveArcana, existingAlternatives) {
+      if (hasIndividualStrikerArcanaBuild(savior?.id)) {
+        return Array.from({ length: 5 }, (_, index) => existingAlternatives?.[index] ? { ...existingAlternatives[index] } : null);
+      }
+      return beforeIndividualStrikerAlternativeBuild(savior, pveArcana, existingAlternatives);
+    };
+    const beforeIndividualStrikerAlternativeResolve = addEternalBondAlternativeForWhiteMoon;
+    addEternalBondAlternativeForWhiteMoon = function (savior, pveArcana, existingAlternatives) {
+      if (hasIndividualStrikerArcanaBuild(savior?.id)) {
+        return Array.from({ length: 5 }, (_, index) => existingAlternatives?.[index] ? { ...existingAlternatives[index] } : null);
+      }
+      return beforeIndividualStrikerAlternativeResolve(savior, pveArcana, existingAlternatives);
+    };
+
     // 베로롱 TIP: 캐스터별 아르카나 데이터와 독립된 안내 박스입니다.
     Object.assign(I18N_DATA.ui.en, {"베로롱 TIP.":"Berorong TIP.","부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!":"Let me explain which Arcana can fill open slots, BERO!","는 속도":" increase Speed","를 높여 주기 때문에 대부분의 구원자에게 무난하게 사용할 수 있어.":", making them reliable choices for most Saviors.","은 치명타 확률과 생명력":" increases Crit Rate and HP","을 높여 줘서 공격 능력과 생존력을 함께 챙기기에 좋아.":", helping improve both damage and survivability.","는 공격력":" increase ATK","을 높여 주기 때문에 딜러의 부족한 자리를 채우기에 좋아.":", making them useful for filling open slots in a damage dealer's build.","그 외의 아르카나는 클래스와 구원자의 특성에 따라 효율이 달라질 수 있어. 어떤 아르카나를 사용해야 할지 모르겠다면, 평소 이용하는 커뮤니티에 도움을 구하길 바라BERO!":"Other Arcana may vary in effectiveness depending on the class and Savior. If you're unsure which to use, ask your usual community for advice, BERO!"});
     Object.assign(I18N_DATA.ui.ja, {"베로롱 TIP.":"ベロロン TIP.","부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!":"不足枠を埋める代替アルカナについて説明するねBERO！","는 속도":"は速度","를 높여 주기 때문에 대부분의 구원자에게 무난하게 사용할 수 있어.":"を高めてくれるので、ほとんどの救援者に使いやすいよ。","은 치명타 확률과 생명력":"はクリティカル率と生命力","을 높여 줘서 공격 능력과 생존력을 함께 챙기기에 좋아.":"を高めてくれるので、攻撃性能と生存力を両立しやすいよ。","는 공격력":"は攻撃力","을 높여 주기 때문에 딜러의 부족한 자리를 채우기에 좋아.":"を高めてくれるので、アタッカーの不足枠を埋めるのにおすすめだよ。","그 외의 아르카나는 클래스와 구원자의 특성에 따라 효율이 달라질 수 있어. 어떤 아르카나를 사용해야 할지 모르겠다면, 평소 이용하는 커뮤니티에 도움을 구하길 바라BERO!":"その他のアルカナはクラスや救援者の特性によって効果が変わるよ。どれを使えばいいか分からないときは、普段利用しているコミュニティで相談してみてねBERO！"});
