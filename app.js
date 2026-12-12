@@ -883,24 +883,49 @@
     };
 
     // 베로롱 TIP: 캐스터별 아르카나 데이터와 독립된 안내 박스입니다.
-    Object.assign(I18N_DATA.ui.en, {"베로롱 TIP.":"Berorong TIP.","부족한 자리 대체 아르카나에 대해 설명해 줄게!":"Here’s a quick tip for filling open Arcana slots!","‘하얀 달의 온기는 햇빛처럼’, ‘어느 한 기사의 맹세’는 속도를 챙길 수 있어서 부족한 자리를 메우기에 가장 무난해.":"‘A White Moon Shines With the Sun's Warmth’ and ‘A Knight's Oath’ provide Speed, making them versatile choices for open slots.","‘완벽한 바니걸’은 치명타 확률과 생명력을 함께 챙길 수 있어, 마찬가지로 부담 없이 활용하기 좋은 아르카나야!":"‘The Perfect Bunny Girl’ provides both Critical Rate and HP, making it another versatile choice!"});
-    Object.assign(I18N_DATA.ui.ja, {"베로롱 TIP.":"ベロロン TIP.","부족한 자리 대체 아르카나에 대해 설명해 줄게!":"不足枠を埋める代替アルカナについて説明するね！","‘하얀 달의 온기는 햇빛처럼’, ‘어느 한 기사의 맹세’는 속도를 챙길 수 있어서 부족한 자리를 메우기에 가장 무난해.":"「白い月のぬくもりは陽光のように」と「ある騎士の誓い」は速度を確保できるので、不足枠を埋めるのに使いやすいよ。","‘완벽한 바니걸’은 치명타 확률과 생명력을 함께 챙길 수 있어, 마찬가지로 부담 없이 활용하기 좋은 아르카나야!":"「完璧なバニーガール」はクリティカル率と生命力を両方確保できるので、同じく使いやすいアルカナだよ！"});
+    Object.assign(I18N_DATA.ui.en, {"베로롱 TIP.":"Berorong TIP.","부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!":"Let me explain which Arcana can fill open slots, BERO!","는 속도를 챙길 수 있어서 부족한 자리를 메우기에 가장 무난해.":" provide Speed, making them reliable choices for filling open slots.","은 치명타 확률과 생명력을 함께 챙길 수 있어, 마찬가지로 부담 없이 활용하기 좋은 아르카나야!":" provides both Critical Rate and HP, making it another versatile choice!","그 외에 아르카나는 각 클래스와 구원자 별로 다르기에 본인이 이용하는 커뮤니티에 도움을 구하길 바라!":"Other Arcana choices depend on the class and Savior, so feel free to ask your community for advice!"});
+    Object.assign(I18N_DATA.ui.ja, {"베로롱 TIP.":"ベロロン TIP.","부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!":"不足枠を埋める代替アルカナについて説明するねBERO！","는 속도를 챙길 수 있어서 부족한 자리를 메우기에 가장 무난해.":"は速度を確保できるので、不足枠を埋めるのに使いやすいよ。","은 치명타 확률과 생명력을 함께 챙길 수 있어, 마찬가지로 부담 없이 활용하기 좋은 아르카나야!":"はクリティカル率と生命力を両方確保できるので、同じく使いやすいアルカナだよ！","그 외에 아르카나는 각 클래스와 구원자 별로 다르기에 본인이 이용하는 커뮤니티에 도움을 구하길 바라!":"その他のアルカナはクラスや救援者によって異なるので、普段利用しているコミュニティで相談してみてね！"});
+    const berorongTipCards = ["하얀 달의 온기는 햇빛처럼", "어느 한 기사의 맹세", "완벽한 바니걸"];
+    const berorongTipLink = (name, index) => `‘<button type="button" class="berorong-tip-link" data-berorong-card="${index}" aria-pressed="false" data-i18n-kind="arcana" data-i18n-source="${escapeHtml(name)}">${escapeHtml(name)}</button>’`;
     const beforeBerorongArcanaTip = createSaviorArcanaSettingMarkup;
     createSaviorArcanaSettingMarkup = function (savior, pveArcana, alternativeArcana) {
       const markup = beforeBerorongArcanaTip(savior, pveArcana, alternativeArcana);
       if (!hasIndividualCasterArcanaBuild(savior?.id)) return markup;
       return markup + `
         <aside class="berorong-arcana-tip" aria-label="베로롱 TIP.">
+          <div class="berorong-tip-preview" aria-live="polite" hidden>
+            ${berorongTipCards.map((name, index) => {
+              const choice = resolveArcanaChoices(name)[0];
+              if (!choice?.image) return "";
+              return `<figure data-berorong-card-image="${index}" hidden><img src="${escapeHtml(choice.image)}" alt="" loading="lazy" decoding="async"><figcaption data-i18n-kind="arcana" data-i18n-source="${escapeHtml(name)}">${escapeHtml(name)}</figcaption></figure>`;
+            }).join("")}
+          </div>
           <img class="berorong-tip-mascot" src="./assets/berorong-tip.webp" width="220" height="161" alt="" loading="lazy" decoding="async">
           <h3>베로롱 TIP.</h3>
           <div class="berorong-tip-copy">
-            <p>부족한 자리 대체 아르카나에 대해 설명해 줄게!</p>
-            <p>‘하얀 달의 온기는 햇빛처럼’, ‘어느 한 기사의 맹세’는 속도를 챙길 수 있어서 부족한 자리를 메우기에 가장 무난해.</p>
-            <p>‘완벽한 바니걸’은 치명타 확률과 생명력을 함께 챙길 수 있어, 마찬가지로 부담 없이 활용하기 좋은 아르카나야!</p>
+            <p>부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!</p>
+            <p>${berorongTipLink(berorongTipCards[0], 0)}, ${berorongTipLink(berorongTipCards[1], 1)}<span>는 속도를 챙길 수 있어서 부족한 자리를 메우기에 가장 무난해.</span></p>
+            <p>${berorongTipLink(berorongTipCards[2], 2)}<span>은 치명타 확률과 생명력을 함께 챙길 수 있어, 마찬가지로 부담 없이 활용하기 좋은 아르카나야!</span></p>
+            <p>그 외에 아르카나는 각 클래스와 구원자 별로 다르기에 본인이 이용하는 커뮤니티에 도움을 구하길 바라!</p>
           </div>
         </aside>
       `;
     };
+    // TIP 전용 카드 미리보기: 기존 추천/대체 잠재력 미리보기와 상태를 공유하지 않습니다.
+    detailContent.addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-berorong-card]");
+      const tip = button?.closest(".berorong-arcana-tip");
+      if (!tip) return;
+      const preview = tip.querySelector(".berorong-tip-preview");
+      const id = button.dataset.berorongCard;
+      const active = button.getAttribute("aria-pressed") !== "true" &&
+        !!preview.querySelector(`[data-berorong-card-image="${id}"]`);
+      tip.querySelectorAll("button[data-berorong-card]").forEach((item) =>
+        item.setAttribute("aria-pressed", String(active && item === button)));
+      preview.querySelectorAll("[data-berorong-card-image]").forEach((figure) =>
+        figure.hidden = !(active && figure.dataset.berorongCardImage === id));
+      preview.hidden = !active;
+    });
 
     const updateNotice = document.querySelector("#savior-update-notice");
     const updateList = updateNotice?.querySelector(".site-update-list");

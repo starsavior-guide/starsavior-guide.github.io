@@ -3373,7 +3373,7 @@ html:has(.simple-view:not([hidden]) #reroll-guide),body:has(.simple-view:not([hi
 #detail-view .berorong-arcana-tip {
   display: grid;
   grid-template-columns: 112px minmax(0, 1fr);
-  grid-template-areas: "mascot heading" "mascot copy";
+  grid-template-areas: "preview preview" "mascot heading" "mascot copy";
   align-items: center;
   column-gap: 18px;
   row-gap: 8px;
@@ -3384,19 +3384,28 @@ html:has(.simple-view:not([hidden]) #reroll-guide),body:has(.simple-view:not([hi
   background: var(--surface);
   color: var(--text);
 }
-#detail-view .berorong-tip-mascot { grid-area: mascot; width: 112px; height: auto; object-fit: contain; border-radius: 10px; }
+#detail-view .berorong-tip-mascot { grid-area: mascot; align-self: center; justify-self: center; width: 112px; height: auto; object-fit: contain; border-radius: 10px; }
 #detail-view .berorong-arcana-tip > h3 { grid-area: heading; align-self: end; margin: 0; color: var(--warning); font-size: 18px; font-weight: 950; line-height: 1.35; }
 html[data-theme="light"] #detail-view .berorong-arcana-tip > h3 { color: #99651b; }
 #detail-view .berorong-tip-copy { grid-area: copy; display: grid; align-self: start; min-width: 0; gap: 7px; font-size: 14px; font-weight: 750; line-height: 1.7; overflow-wrap: anywhere; word-break: keep-all; }
 #detail-view .berorong-tip-copy p { margin: 0; color: var(--text); }
+#detail-view .berorong-tip-link { display: inline; padding: 0; border: 0; background: transparent; color: #9ebcff; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; overflow-wrap: anywhere; }
+html[data-theme="light"] #detail-view .berorong-tip-link { color: #285bb0; }
+#detail-view .berorong-tip-link[aria-pressed="true"] { text-decoration-thickness: 2px; }
+#detail-view .berorong-tip-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+#detail-view .berorong-tip-preview { grid-area: preview; padding: 10px 0 14px; border-bottom: 1px solid var(--line); }
+#detail-view .berorong-tip-preview[hidden], #detail-view .berorong-tip-preview figure[hidden] { display: none !important; }
+#detail-view .berorong-tip-preview figure { display: grid; justify-items: center; gap: 8px; margin: 0; }
+#detail-view .berorong-tip-preview img { width: auto; height: 180px; max-width: 100%; object-fit: contain; border-radius: 5px; }
+#detail-view .berorong-tip-preview figcaption { font-size: 13px; font-weight: 750; text-align: center; }
 @media (max-width: 640px) {
   #detail-view .berorong-arcana-tip { grid-template-columns: 76px minmax(0, 1fr); column-gap: 13px; padding: 18px 17px; }
   #detail-view .berorong-tip-mascot { width: 76px; }
   #detail-view .berorong-arcana-tip > h3 { font-size: 17px; }
   #detail-view .berorong-tip-copy { font-size: 13.5px; line-height: 1.65; }
+  #detail-view .berorong-tip-preview img { height: 148px; }
 }
 @media (max-width: 430px) {
-  #detail-view .berorong-arcana-tip { grid-template-columns: 64px minmax(0, 1fr); grid-template-areas: "mascot heading" "copy copy"; padding: 14px; column-gap: 11px; }
+  #detail-view .berorong-arcana-tip { grid-template-columns: 64px minmax(0, 1fr); padding: 14px; column-gap: 11px; }
   #detail-view .berorong-tip-mascot { width: 64px; }
-  #detail-view .berorong-arcana-tip > h3 { align-self: center; }
 }
