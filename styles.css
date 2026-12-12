@@ -3409,3 +3409,27 @@ html[data-theme="light"] #detail-view .berorong-tip-link { color: #285bb0; }
   #detail-view .berorong-arcana-tip { grid-template-columns: 64px minmax(0, 1fr); padding: 14px; column-gap: 11px; }
   #detail-view .berorong-tip-mascot { width: 64px; }
 }
+
+
+/* 필수 아르카나 표시: 라이트·다크 모드 공통 가독성 */
+#detail-view .arcana-slot em.arcana-required {
+  display: inline-flex;
+  align-self: flex-start;
+  width: fit-content;
+  align-items: center;
+  margin-top: 6px;
+  padding: 3px 8px;
+  border: 1px solid #f58c98;
+  border-radius: 6px;
+  background: #35151d;
+  color: #ffb1bb;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+html[data-theme="light"] #detail-view .arcana-slot em.arcana-required {
+  border-color: #c5303c;
+  background: #fff1f2;
+  color: #b91c1c;
+}

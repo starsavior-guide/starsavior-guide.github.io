@@ -8721,7 +8721,7 @@ function createArcanaMode(title, description, slots, color, minSlots = 5) {
               <div class="arcana-card-copy">
                 <small>SLOT ${index + 1}${choices.length > 1 ? " · 선택" : ""}</small>
                 <strong class="arcana-card-name-links">${createArcanaNameLinks(choices)}</strong>
-                ${noteText ? `<em>${escapeHtml(noteText)}</em>` : ""}
+                ${noteText ? `<em${noteText === "필수" ? ' class="arcana-required"' : ""}>${escapeHtml(noteText)}</em>` : ""}
               </div>
             </div>
           `;
