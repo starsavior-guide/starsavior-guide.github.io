@@ -3368,3 +3368,35 @@ html:has(.simple-view:not([hidden]) #reroll-guide),body:has(.simple-view:not([hi
 #list-view .useful-sites-links a{line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
 #list-view .useful-sites-links a::after{content:" →";white-space:nowrap}
 #list-view .useful-sites-links a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* 베로롱 TIP — 캐스터 대체 아르카나 안내 */
+#detail-view .berorong-arcana-tip {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-areas: "mascot heading" "mascot copy";
+  align-items: center;
+  column-gap: 18px;
+  row-gap: 8px;
+  margin-top: 20px;
+  padding: 22px 24px;
+  border: 1px solid color-mix(in srgb, var(--warning) 38%, var(--line));
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+}
+#detail-view .berorong-tip-mascot { grid-area: mascot; width: 112px; height: auto; object-fit: contain; border-radius: 10px; }
+#detail-view .berorong-arcana-tip > h3 { grid-area: heading; align-self: end; margin: 0; color: var(--warning); font-size: 18px; font-weight: 950; line-height: 1.35; }
+html[data-theme="light"] #detail-view .berorong-arcana-tip > h3 { color: #99651b; }
+#detail-view .berorong-tip-copy { grid-area: copy; display: grid; align-self: start; min-width: 0; gap: 7px; font-size: 14px; font-weight: 750; line-height: 1.7; overflow-wrap: anywhere; word-break: keep-all; }
+#detail-view .berorong-tip-copy p { margin: 0; color: var(--text); }
+@media (max-width: 640px) {
+  #detail-view .berorong-arcana-tip { grid-template-columns: 76px minmax(0, 1fr); column-gap: 13px; padding: 18px 17px; }
+  #detail-view .berorong-tip-mascot { width: 76px; }
+  #detail-view .berorong-arcana-tip > h3 { font-size: 17px; }
+  #detail-view .berorong-tip-copy { font-size: 13.5px; line-height: 1.65; }
+}
+@media (max-width: 430px) {
+  #detail-view .berorong-arcana-tip { grid-template-columns: 64px minmax(0, 1fr); grid-template-areas: "mascot heading" "copy copy"; padding: 14px; column-gap: 11px; }
+  #detail-view .berorong-tip-mascot { width: 64px; }
+  #detail-view .berorong-arcana-tip > h3 { align-self: center; }
+}
