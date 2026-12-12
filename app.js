@@ -124,7 +124,7 @@
           ...(readyMadeLydia.detail?.arcana || {}),
           pve: [
             { name: "단점 보완 맞춤 훈련", note: "" },
-            { name: "죽음이 둘을 갈라놓을 때까지", note: "" },
+            { name: "끝나지 않는 춤", note: "" },
             { name: "이게 옷이라고요?", note: "" },
             { name: "불굴의 역작", note: "" },
             { name: "꽃들에게 죽음을", note: "" }
@@ -133,7 +133,7 @@
             { name: "하늘의 심판", note: "불굴의 역작 대체" },
             { name: "노 페인, 노 게인", note: "단점 보완 맞춤 훈련 대체" },
             { name: "메이드 바이 페트라♡ or 별을 보며 꿈을", note: "꽃들에게 죽음을 대체" },
-            { name: "하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세", note: "부족한 자리 대체" },
+            { name: "하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지", note: "부족한 자리 대체" },
             null
           ]
         }
@@ -185,7 +185,7 @@
         "gwen", "ceres", "tyria", "lyn", "claire", "asherah-voyager",
         "charlotte", "seira", "tanya", "bunny-scarlet", "lugh", "lydia"
       ].map((id) => [id, { index: 2, append: true }]),
-      ...["roberta", "lydia-moon-caster"]
+      ...["roberta"]
         .map((id) => [id, { index: 3, append: true }]),
       ...["bell", "omega"]
         .map((id) => [id, { index: 2, append: false }]),
