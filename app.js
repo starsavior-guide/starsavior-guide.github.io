@@ -814,6 +814,74 @@
       return beforeButterflyAlternatives(savior,pveArcana,existingAlternatives);
     };
 
+    // 2026-12-12: 사용자 지정 캐스터별 개별 세팅. 공용 템플릿과 다른 직업은 변경하지 않습니다.
+    const individualCasterArcanaBuilds = {
+      "lydia-moon-caster": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "luna": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "carnelia": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "dana": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "muriel": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "omega": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "lily": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "wedding-epindel": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "bunny-frey": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      },
+      "gille": {
+        pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"하늘의 심판","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
+        alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 죽음이 둘을 갈라놓을 때까지 or 완벽한 바니걸 or 영원 속박의 굴레","note":"부족한 자리 대체"},null,null]
+      }
+    };
+    const hasIndividualCasterArcanaBuild = (id) => Object.prototype.hasOwnProperty.call(individualCasterArcanaBuilds, id);
+    for (const [id, build] of Object.entries(individualCasterArcanaBuilds)) {
+      const savior = SAVIORS.find((item) => item.id === id);
+      if (!savior) continue;
+      const detail = savior.detail || (savior.detail = {});
+      const arcana = detail.arcana || (detail.arcana = {});
+      arcana.pve = build.pve.map((slot) => slot ? { ...slot } : null);
+      arcana.alternatives = build.alternatives.map((slot) => slot ? { ...slot } : null);
+    }
+    // 개별 지정 슬롯을 최종 출력까지 보존하고 기존 자동 추가/교체를 적용하지 않습니다.
+    const beforeIndividualCasterAlternativeBuild = buildAlternativeArcana;
+    buildAlternativeArcana = function (savior, pveArcana, existingAlternatives) {
+      if (hasIndividualCasterArcanaBuild(savior?.id)) {
+        return Array.from({ length: 5 }, (_, index) => existingAlternatives?.[index] ? { ...existingAlternatives[index] } : null);
+      }
+      return beforeIndividualCasterAlternativeBuild(savior, pveArcana, existingAlternatives);
+    };
+    const beforeIndividualCasterAlternativeResolve = addEternalBondAlternativeForWhiteMoon;
+    addEternalBondAlternativeForWhiteMoon = function (savior, pveArcana, existingAlternatives) {
+      if (hasIndividualCasterArcanaBuild(savior?.id)) {
+        return Array.from({ length: 5 }, (_, index) => existingAlternatives?.[index] ? { ...existingAlternatives[index] } : null);
+      }
+      return beforeIndividualCasterAlternativeResolve(savior, pveArcana, existingAlternatives);
+    };
+
     const updateNotice = document.querySelector("#savior-update-notice");
     const updateList = updateNotice?.querySelector(".site-update-list");
     if (updateList) {
@@ -833,7 +901,7 @@
 
     const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
     const activeSaviorId = hash.startsWith("savior/") ? hash.slice("savior/".length) : "";
-    if ((["lydia-moon-caster", "ceres-sun-supporter", "gille", "scarlet", "naru", "petra", "lacy", "lacy-sun-assassin"].includes(activeSaviorId) || neverEndingDanceAlternativeSlots.has(activeSaviorId) || Object.prototype.hasOwnProperty.call(alternativeSlotOverrides, activeSaviorId)) && typeof openSavior === "function") {
+    if ((["lydia-moon-caster", "ceres-sun-supporter", "gille", "scarlet", "naru", "petra", "lacy", "lacy-sun-assassin"].includes(activeSaviorId) || hasIndividualCasterArcanaBuild(activeSaviorId) || neverEndingDanceAlternativeSlots.has(activeSaviorId) || Object.prototype.hasOwnProperty.call(alternativeSlotOverrides, activeSaviorId)) && typeof openSavior === "function") {
       openSavior(activeSaviorId, { skipHash: true, keepScroll: true });
     }
   }, { once: true });
