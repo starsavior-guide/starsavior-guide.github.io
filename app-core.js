@@ -8713,6 +8713,22 @@ function createArcanaMode(title, description, slots, color, minSlots = 5) {
           const rawNoteText = String(arcana.note || "").trim();
           const noteText = /엑셀.*추천/.test(rawNoteText) ? "" : rawNoteText;
 
+          if (document.documentElement.classList.contains("ui-review")) {
+            const required = noteText === "필수";
+            const rows = choices.map(choice => `
+              <div class="review-choice">
+                ${createArcanaImages([choice])}
+                <strong>${createArcanaNameLinks([choice])}</strong>
+              </div>`).join("");
+            return `<div class="review-slot">
+              <div class="review-slot-head"><small>SLOT ${index + 1}</small>
+                ${required ? '<em class="arcana-required">필수</em>' : ''}
+                ${choices.length > 1 ? `<span>${translateString("선택")} · ${choices.length}</span>` : ''}
+              </div>
+              ${noteText && !required ? `<p>${escapeHtml(noteText)}</p>` : ''}
+              <div class="review-choice-list">${rows}</div>
+            </div>`;
+          }
           return `
             <div class="arcana-slot has-arcana-card" style="--slot-color:${color}"
               ${choices.length === 1 && getArcanaDetailUrl(choices[0].name)

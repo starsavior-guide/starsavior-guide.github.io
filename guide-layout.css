@@ -1,0 +1,134 @@
+html[data-theme="light"]{--accent:#345fba;--faint:#56647b;--line:#cbd4e1}
+html:not([data-theme="light"]){--muted:#b1bdd0;--faint:#a2aec1;--line:#344258}
+body :is(button,a,input,select,summary):focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#savior-grid{grid-template-columns:repeat(auto-fill,minmax(min(165px,100%),1fr));gap:clamp(8px,1.3vw,16px)}
+#savior-grid .card-image{aspect-ratio:1.25}
+#savior-grid .card-body{padding:10px 12px}
+#savior-grid :is(.card-name,.card-subtitle){white-space:normal;overflow:visible;overflow-wrap:anywhere;height:auto}
+#savior-grid .card-subtitle{color:var(--muted)}
+#savior-grid .attribute-corner{background:color-mix(in srgb,var(--element) 49%,#101627);color:#fff;font-size:.75rem}
+#savior-grid .card-grade{color:var(--muted)}
+.filter-panel{border-color:var(--line);background:var(--surface)}
+@media(max-width:650px){
+#savior-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.page-wrap .page-heading{margin-bottom:14px}
+.newbie-equipment-notice-actions{flex-wrap:wrap}
+.filter-panel button{min-height:36px}
+}
+@media(max-width:359px){
+#savior-grid{grid-template-columns:1fr}
+#savior-grid .savior-card{display:grid;grid-template-columns:84px minmax(0,1fr);align-items:center}
+#savior-grid .card-image{width:84px;height:100%;min-height:92px;aspect-ratio:auto;border-bottom:0}
+#savior-grid .attribute-corner{top:auto;bottom:2px;left:2px;padding:1px 4px}
+}
+#list-view .guide-disclosures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;align-items:start}
+#list-view .guide-disclosures details{min-width:0;background:var(--surface);border:1px solid var(--line-strong);border-radius:12px;color:var(--text)}
+#list-view .guide-disclosures summary{display:flex;align-items:center;gap:7px;padding:6px 10px;cursor:pointer;list-style:none}
+#list-view .guide-disclosures summary::-webkit-details-marker{display:none}
+#list-view .guide-disclosures summary:after{content:'⌄';margin-left:auto;color:var(--muted)}
+#list-view .guide-disclosures details[open] summary:after{transform:rotate(180deg)}
+#list-view .guide-disclosures summary img{width:44px!important;height:44px!important;object-fit:contain!important;position:static!important;flex:0 0 auto!important;margin:0!important}
+#list-view .guide-disclosures summary strong{font-size:.94rem;color:var(--text)}
+#list-view .guide-disclosure-body{padding:8px 12px 12px;font-size:.9rem;line-height:1.55}
+#list-view .guide-disclosure-body a{color:var(--accent);white-space:normal}
+#list-view .guide-disclosure-body ul{padding-left:18px}
+@media(max-width:800px){#list-view .guide-disclosures{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){#list-view .guide-disclosures summary{padding:5px;gap:4px}#list-view .guide-disclosures summary img{width:33px!important;height:33px!important}#list-view .guide-disclosures summary strong{font-size:.83rem}}
+#list-view .guide-disclosures{grid-template-columns:1fr;gap:5px}
+#list-view .guide-disclosures summary{min-height:44px;padding:4px 12px}
+#list-view .guide-disclosures summary:after{margin-left:1px}
+.click-cue{margin-left:auto;padding:2px 8px;border-radius:5px;background:#ffab56;color:#351b02;font:bold .75rem/1.6 system-ui;letter-spacing:.05em}
+.ui-review .arcana-mode .arcana-slots:has(.review-slot){display:grid!important;grid-template-columns:1fr!important;gap:8px}
+.ui-review .review-slot{display:grid;grid-template-columns:100px minmax(0,1fr);padding:9px;gap:6px 12px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface-2)}
+.review-slot-head{grid-column:1;grid-row:1;display:flex;align-items:center;align-content:center;flex-wrap:wrap;gap:5px;color:var(--muted);font-size:.85rem}.review-slot-head small{font-weight:800}.review-slot-head em{font-style:normal}.review-slot>p{grid-column:1/-1;grid-row:2;margin:0;color:var(--muted);font-size:.85rem}
+.review-choice-list{grid-column:2;grid-row:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:5px}
+.review-choice{display:flex;align-items:center;gap:9px;min-width:0;border-radius:6px;background:var(--surface);padding-right:7px}
+.ui-review .review-choice .arcana-card-images{position:relative;inset:auto;width:64px;height:48px;flex:none;border-radius:5px}
+.review-choice strong{font-size:.94rem;overflow-wrap:anywhere}.review-choice a{color:var(--text)}
+.ui-review .arcana-slots:has(.review-slot)>.empty{min-height:0!important;height:auto!important;padding:4px 10px!important;display:flex;align-items:center;flex-direction:row;gap:8px}
+.ui-review .arcana-slots:has(.review-slot)>.empty:before{display:none}
+@media(max-width:650px){.ui-review .review-slot{grid-template-columns:minmax(0,1fr)}.review-choice-list{grid-row:3;grid-column:1}.review-slot-head{min-height:22px}.review-slot>p{grid-column:1}}
+
+/* Readable guide typography across the four existing disclosures. */
+#list-view .guide-disclosures summary strong{font:700 1rem/1.45 var(--font)}
+#list-view .guide-disclosures .guide-disclosure-body,
+#list-view .guide-disclosures .guide-disclosure-body :is(a,li,span,ul){font-family:var(--font);font-size:1rem!important;line-height:1.6!important;font-weight:450!important;letter-spacing:normal}
+#list-view .guide-disclosures .guide-disclosure-body a{font-weight:600!important}
+#list-view .guide-disclosure-body{padding:4px 14px 14px}
+#list-view .guide-disclosure-body ul{margin-block:0}
+.ui-review .click-cue{background:var(--accent-soft);border:1px solid var(--accent);color:var(--accent)}
+.ui-review .arcana-mode-title{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.ui-review .arcana-mode-title strong{font-size:1.15rem}
+.ui-review .arcana-mode-title span{font-size:1rem;color:var(--text);font-weight:550}
+.ui-review .review-slot-head{color:var(--text)}
+.ui-review .review-slot-head .arcana-required{display:inline-block;padding:3px 9px;border-radius:6px;background:#642737;color:#ffedf0;border:1px solid #d88494;font:bold 1rem/1.35 var(--font)}
+.ui-review[data-theme=light] .review-slot-head .arcana-required{background:#ffe4e8;color:#82243c;border-color:#c47283}
+.ui-review .review-slot-head span,.ui-review .review-slot>p{font-size:1rem;font-weight:650;color:var(--text)}
+.ui-review .review-slot>p{padding:5px 10px;border-inline-start:3px solid var(--accent);background:var(--accent-soft)}
+.ui-review .review-choice strong{font-size:1rem}
+.ui-review #equipment .build-rows,.ui-review .build-card .build-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:clamp(10px,2vw,18px)}
+.ui-review .build-card dl.build-rows>.build-row{display:flex!important;flex-direction:column;align-items:stretch;justify-content:start;gap:4px;min-width:0;margin:0;padding:0;border:0}
+.ui-review .build-card dl.build-rows>.build-row:nth-child(-n+2){background:var(--surface);border-radius:8px;padding:9px 12px}
+.ui-review .build-card dl.build-rows>.build-row:nth-child(n+3){grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+.ui-review .build-card .build-row dt{font-size:.95rem;color:var(--muted);font-weight:650}
+.ui-review .build-card .build-row dd{margin:0;font-size:1rem;line-height:1.55;color:var(--text)}
+.ui-review .build-card .build-row:nth-child(-n+2) dd{font-size:1.12rem;font-weight:750}
+.ui-review #equipment .equipment-set-icon,.ui-review .build-card .equipment-set-icon{width:28px!important;height:28px!important;object-fit:contain}
+.ui-review .build-card .equipment-set-combination{padding:5px 0;min-width:0;flex-wrap:wrap}
+.ui-review .build-card .build-set-note{font-size:.95rem;color:var(--accent);line-height:1.5}
+.ui-review .build-card .build-heading{padding:10px 14px}
+html.ui-review #detail-view .build-card .equipment-set-label,
+html.ui-review #detail-view .build-card .equipment-set-plus,
+html.ui-review #detail-view .build-card .equipment-set-plain{font-size:1.12rem!important;font-weight:750;line-height:1.5}
+html.ui-review #detail-view .build-card .equipment-set-icon{width:34px!important;height:34px!important}
+html.ui-review #detail-view details.berorong-arcana-tip{display:block;padding:0}
+html.ui-review #detail-view .berorong-arcana-tip summary{display:flex;gap:10px;align-items:center;padding:8px 12px;cursor:pointer;list-style:none}
+html.ui-review #detail-view .berorong-arcana-tip summary::-webkit-details-marker{display:none}
+html.ui-review #detail-view .berorong-arcana-tip summary::after{content:'⌄';color:var(--accent)}
+html.ui-review #detail-view .berorong-arcana-tip[open] summary::after{transform:rotate(180deg)}
+html.ui-review #detail-view .berorong-arcana-tip summary img{width:48px;height:auto}
+html.ui-review #detail-view .berorong-arcana-tip summary h3{margin:0}
+html.ui-review #detail-view details .berorong-tip-copy{padding:10px 14px 14px;border-top:1px solid var(--line)}
+
+/* Equipment reads on the same surface as the surrounding section. */
+.ui-review #detail-view #equipment .build-grid:has(> :only-child){grid-template-columns:minmax(0,1fr)}
+.ui-review #detail-view #equipment .build-card{border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+.ui-review #detail-view #equipment .build-heading{border:0;background:transparent;padding:0;margin:0 0 18px}
+.ui-review #detail-view #equipment .build-heading .mode-badge{display:none}
+.ui-review #detail-view #equipment .build-heading>div{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.ui-review #detail-view #equipment .build-heading strong{order:-1;font-size:1.15rem;margin:0}
+.ui-review #detail-view #equipment .build-heading small{color:var(--muted);font-size:1rem}
+.ui-review #detail-view #equipment dl.build-rows{padding:0;margin:0;gap:16px 12px}
+.ui-review #detail-view #equipment dl.build-rows>.build-row:nth-child(-n+2){background:transparent;border:0;padding:0;border-radius:0}
+.ui-review #detail-view #equipment .equipment-set-list{gap:6px}
+.ui-review #detail-view #equipment .equipment-set-combination+.equipment-set-combination{border:0;padding-top:5px}
+
+/* Outline each complete set option, keeping its pieces and condition together. */
+.ui-review #detail-view #equipment .equipment-set-list>.equipment-set-combination,
+.ui-review #detail-view #equipment .equipment-set-list>.equipment-set-plain,
+.ui-review #detail-view #equipment .equipment-set-option-entry{
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  padding:8px 12px;
+  border:1px solid var(--line-strong);
+  border-radius:9px;
+  background:transparent;
+}
+.ui-review #detail-view #equipment .equipment-set-option-entry .equipment-set-combination{padding:0}
+.ui-review #detail-view #equipment .equipment-set-list>.build-set-note{margin:3px 0 0}
+@media(max-width:380px){
+  .ui-review #detail-view #equipment .equipment-set-list>.equipment-set-combination,
+  .ui-review #detail-view #equipment .equipment-set-option-entry{padding:7px 8px}
+}
+
+.ui-review #detail-view #equipment dl.build-rows>.build-row:nth-child(-n+2){
+  box-sizing:border-box;
+  padding:8px 12px;
+  border:1px solid var(--line-strong);
+  border-radius:9px;
+  background:transparent;
+}
+@media(max-width:380px){
+  .ui-review #detail-view #equipment dl.build-rows>.build-row:nth-child(-n+2){padding:7px 8px}
+}

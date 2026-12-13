@@ -1131,8 +1131,12 @@
         return `<p>${cards.map(({ name, index }) => berorongTipLink(name, index)).join(", ")}<strong style="font-weight:950">${label}</strong><span>${description}</span></p>`;
       };
       if (!visibleCards.length) return markup;
+      const foldTip = document.documentElement.classList.contains("ui-review");
+      const tipHeader = `<img class="berorong-tip-mascot" src="./assets/berorong-tip.webp" width="220" height="161" alt="" loading="lazy" decoding="async">
+          <h3>베로롱 TIP.</h3>`;
       return markup + `
-        <aside class="berorong-arcana-tip" aria-label="베로롱 TIP.">
+        <${foldTip ? "details" : "aside"} class="berorong-arcana-tip" aria-label="베로롱 TIP.">
+          ${foldTip ? `<summary>${tipHeader}<span class="click-cue" aria-hidden="true">CLICK</span></summary>` : ""}
           <div class="berorong-tip-preview" aria-live="polite" hidden>
             ${visibleCards.map(({ name, index }) => {
               const choice = resolveArcanaChoices(name)[0];
@@ -1140,8 +1144,7 @@
               return `<figure data-berorong-card-image="${index}" hidden><img src="${escapeHtml(choice.image)}" alt="" loading="lazy" decoding="async"><figcaption data-i18n-kind="arcana" data-i18n-source="${escapeHtml(name)}">${escapeHtml(name)}</figcaption></figure>`;
             }).join("")}
           </div>
-          <img class="berorong-tip-mascot" src="./assets/berorong-tip.webp" width="220" height="161" alt="" loading="lazy" decoding="async">
-          <h3>베로롱 TIP.</h3>
+          ${foldTip ? "" : tipHeader}
           <div class="berorong-tip-copy">
             <p>부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!</p>
             ${renderTipGroup([0, 1], "는 속도", "를 높여 주기 때문에 대부분의 구원자에게 무난하게 사용할 수 있어.")}
@@ -1153,7 +1156,7 @@
             }).join("")}
             <p>그 외의 아르카나는 클래스와 구원자의 특성에 따라 효율이 달라질 수 있어. 어떤 아르카나를 사용해야 할지 모르겠다면, 평소 이용하는 커뮤니티에 도움을 구하길 바라BERO!</p>
           </div>
-        </aside>
+        </${foldTip ? "details" : "aside"}>
       `;
     };
     // TIP 전용 카드 미리보기: 기존 추천/대체 잠재력 미리보기와 상태를 공유하지 않습니다.
