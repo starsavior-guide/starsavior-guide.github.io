@@ -1175,17 +1175,29 @@
       preview.hidden = !active;
     });
 
+    Object.assign(I18N_DATA.ui.en, {
+      "사이트 UI 개선(12.13)": "Guide layout updated (12.13)",
+      "첫 화면의 안내와 베로롱 TIP을 접고 펼칠 수 있어요. 구원자 상세에서는 장비 조합과 아르카나 후보를 한눈에 비교할 수 있어요.": "You can now expand or collapse the guides on the home screen and Berorong’s tips. On each Savior’s page, you can compare equipment combinations and Arcana options at a glance.",
+      "구원자별 추천·대체 아르카나 최신화(12.13)": "Recommended and alternative Arcana updated (12.13)",
+      "서포터와 디펜더를 제외한 모든 구원자의 아르카나 세팅을 정리했어요. 먼저 장착할 카드와 그 카드가 없을 때 대신 쓸 후보를 슬롯별로 확인할 수 있어요.": "Arcana setups have been updated for every Savior except Supporters and Defenders. Each slot shows which card to equip first and which alternatives to use if you don’t have it."
+});
+    Object.assign(I18N_DATA.ui.ja, {
+      "사이트 UI 개선(12.13)": "サイトUIを改善（12.13）",
+      "첫 화면의 안내와 베로롱 TIP을 접고 펼칠 수 있어요. 구원자 상세에서는 장비 조합과 아르카나 후보를 한눈에 비교할 수 있어요.": "トップページの案内とベロロンTIPを開閉できるようになりました。各セイヴァーの詳細画面では、装備セットの組み合わせやアルカナの候補を見比べられます。",
+      "구원자별 추천·대체 아르카나 최신화(12.13)": "セイヴァー別のおすすめ・代替アルカナを更新（12.13）",
+      "서포터와 디펜더를 제외한 모든 구원자의 아르카나 세팅을 정리했어요. 먼저 장착할 카드와 그 카드가 없을 때 대신 쓸 후보를 슬롯별로 확인할 수 있어요.": "サポーターとディフェンダーを除く全セイヴァーのアルカナ編成を更新しました。優先して装備するカードと、未所持の場合に使える候補をスロットごとに確認できます。"
+});
     const updateNotice = document.querySelector("#savior-update-notice");
     const updateList = updateNotice?.querySelector(".site-update-list");
     if (updateList) {
       updateList.innerHTML = `
+        <li><strong>사이트 UI 개선(12.13)</strong><br><span>첫 화면의 안내와 베로롱 TIP을 접고 펼칠 수 있어요. 구원자 상세에서는 장비 조합과 아르카나 후보를 한눈에 비교할 수 있어요.</span></li>
+        <li><strong>구원자별 추천·대체 아르카나 최신화(12.13)</strong><br><span>서포터와 디펜더를 제외한 모든 구원자의 아르카나 세팅을 정리했어요. 먼저 장착할 카드와 그 카드가 없을 때 대신 쓸 후보를 슬롯별로 확인할 수 있어요.</span></li>
         <li>버터플라이 드림 레이시 추가 및 추천 세팅 반영(12.04)</li>
         <li>방랑자 레이시 추천 아르카나 변경(12.04)</li>
         <li>여정 선택지 탭 변경(12.04)</li>
         <li>파티조합 가이드 추가(11.16)</li>
-        <li>리세마라 티어표 추가(11.15)</li>
         <li>편애의 마녀, 길레 추가 및 추천 세팅 반영(11.12)</li>
-        <li>딜러 및 디버퍼 추천/대체 아르카나 대폭 변경(11.12)</li>
       `;
       if (typeof applyLanguageToDOM === "function") applyLanguageToDOM(updateNotice);
     }
