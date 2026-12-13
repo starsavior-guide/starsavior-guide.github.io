@@ -132,3 +132,6 @@ html.ui-review #detail-view details .berorong-tip-copy{padding:10px 14px 14px;bo
 @media(max-width:380px){
   .ui-review #detail-view #equipment dl.build-rows>.build-row:nth-child(-n+2){padding:7px 8px}
 }
+.ui-review .equipment-set-plain:has(.equipment-recommended){display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ui-review .equipment-recommended{margin-inline-start:auto;flex:none;padding:2px 8px;border:1px solid #81afff;border-radius:5px;background:#244a85;color:#fff;font-size:.875rem;font-weight:750;line-height:1.45}
+.ui-review[data-theme=light] .equipment-recommended{background:#e4eeff;color:#204c92;border-color:#80a4dd}

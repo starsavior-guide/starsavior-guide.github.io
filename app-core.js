@@ -3503,9 +3503,10 @@ const SAVIORS = [
           "necklace": "속도",
           "ring": "공격력%",
           "sets": [
-            "통찰(4) + 투지(2)",
-            "파괴(4) + 투지(2)"
+            "통찰(4) + 적중(2)",
+            "파괴(4) + 적중(2)"
           ],
+          "setNotes": ["적중(2)는 투지(2)로 대체가능."],
           "potential": "AX5 - 치명타 확률이 부족한 경우\nAX6 - 치명타 확률이 95% 이상인 경우",
           "note": ""
         },
@@ -5694,13 +5695,11 @@ const SAVIORS = [
           "necklace": "속도",
           "ring": "공격력%",
           "sets": [
-            "통찰(4) + 적중(2)",
-            "파괴(4) + 적중(2)",
-            "정밀(4) + 적중(2)"
+            "통찰(4) + 투지(2)",
+            "파괴(4) + 투지(2)",
+            "정밀(4) + 투지(2)"
           ],
-          "setNotes": [
-            "적중(2)는 투지(2)로 대체가능."
-          ],
+          "setNotes": ["투지(2)는 적중(2)로 대체가능."],
           "potential": "AX5 - 치명타 확률이 부족한 경우\nAX6 - 치명타 확률이 95% 이상인 경우",
           "note": ""
         },
@@ -8309,12 +8308,13 @@ function createEquipmentSetPart(part) {
   `;
 }
 
-function createEquipmentSetMarkup(value) {
+function createEquipmentSetMarkup(value, recommended = false) {
+  const badge = recommended ? `<span class="equipment-recommended">${{ko:"추천", en:"Recommended", ja:"おすすめ"}[currentLanguage] || "추천"}</span>` : "";
   const source = String(value || "").trim();
   const parts = source.split(/\s*\+\s*/).filter(Boolean);
 
   if (!parts.length || parts.some((part) => !parseEquipmentSetPart(part))) {
-    return `<span class="equipment-set-plain">${escapeHtml(source)}</span>`;
+    return `<span class="equipment-set-plain">${escapeHtml(source)}${badge}</span>`;
   }
 
   return `
@@ -8325,7 +8325,7 @@ function createEquipmentSetMarkup(value) {
           ${createEquipmentSetPart(part)}
         </span>
       `).join("")}
-    </span>
+    ${badge}</span>
   `;
 }
 
@@ -8347,13 +8347,29 @@ function createEquipmentOptionListMarkup(options, fallbackValue) {
   `;
 }
 
+const equipmentSetOrder = ["통찰", "파괴", "공격", "정밀", "방어", "생명"];
+
+function orderEquipmentOptions(options) {
+  if (!document.documentElement.classList.contains("ui-review") || options.length < 2) return options;
+  const ranked = options.map(option => {
+    const value = String(option?.value ?? option ?? "");
+    const parts = value.split("+");
+    const name = parseEquipmentSetPart(parts[0])?.name;
+    const rank = equipmentSetOrder.indexOf(name);
+    return { option, attackCombination: name === "공격" && parts.length > 1,
+      rank: rank < 0 ? equipmentSetOrder.length : rank };
+  });
+  if (ranked.some(item => item.attackCombination)) return options;
+  return ranked.sort((a, b) => a.rank - b.rank).map(item => item.option);
+}
+
 function createEquipmentSetOptionsMarkup(data) {
   if (Array.isArray(data.setOptions) && data.setOptions.length) {
     return `
       <div class="equipment-set-option-list" style="display:grid;gap:10px;">
-        ${data.setOptions.map((option) => `
+        ${orderEquipmentOptions(data.setOptions).map((option, index) => `
           <div class="equipment-set-option-entry" style="min-width:0;">
-            ${createEquipmentSetMarkup(option?.value || "")}
+            ${createEquipmentSetMarkup(option?.value || "", document.documentElement.classList.contains("ui-review") && data.setOptions.length > 1 && index < 2)}
             ${option?.note ? `<small class="build-set-note" style="margin-top:4px;">${escapeHtml(option.note)}</small>` : ""}
           </div>
         `).join("")}
@@ -8363,7 +8379,7 @@ function createEquipmentSetOptionsMarkup(data) {
 
   const sets = Array.isArray(data.sets) ? data.sets : [data.sets];
   return `
-    ${sets.map(createEquipmentSetMarkup).join("")}
+    ${orderEquipmentOptions(sets).map((value, index) => createEquipmentSetMarkup(value, document.documentElement.classList.contains("ui-review") && sets.length > 1 && index < 2)).join("")}
     ${Array.isArray(data.setNotes)
       ? data.setNotes.map((note) => `<small class="build-set-note">${escapeHtml(note)}</small>`).join("")
       : data.setNote
