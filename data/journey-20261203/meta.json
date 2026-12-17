@@ -1,16 +1,19 @@
 {
-  "built_at": "2026-12-03T14:10:15Z",
-  "arcanas": 86,
+  "built_at": "2026-12-17T05:21:03.594Z",
+  "arcanas": 87,
   "journeys": 82,
-  "arcana_events": 218,
-  "variants": 610,
-  "referenced_assets": 243,
-  "included_assets": 243,
+  "arcana_events": 221,
+  "variants": 615,
+  "referenced_assets": 245,
+  "included_assets": 245,
   "missing_assets": [],
   "languages": [
     "ko",
     "en",
     "ja"
   ],
-  "source_match_except_image_extensions": true
+  "source_match_except_image_extensions": false,
+  "supplemental_sources": [
+    "https://ss.espr.gg/ko/database/arcanas/dance-of-dawn"
+  ]
 }

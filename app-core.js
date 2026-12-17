@@ -12036,7 +12036,7 @@ async function loadLatestJourneyDatabase() {
   const out=document.querySelector('#journey-results');if(!out)return;
   const s=journeyDatabaseState,l=getJourneyLabels(),token=++s.requestToken;
   s.data=null;out.innerHTML=`<div class="journey-status">${escapeHtml(l.loading)}</div>`;
-  try{const res=await fetch('./data/journey-20261203/journey-choice.json?v=20261203');if(!res.ok)throw Error(`HTTP ${res.status}`);const d=await res.json();if(!Array.isArray(d.arcanas)||!d.journeys)throw Error('Invalid Journey data');if(token!==journeyDatabaseState.requestToken)return;s.data=d;renderLatestJourneyResults();}catch(error){if(token===journeyDatabaseState.requestToken)out.innerHTML=`<div class="journey-status error">${escapeHtml(l.loadError)}<small>${escapeHtml(error.message||'')}</small></div>`;}
+  try{const res=await fetch('./data/journey-20261203/journey-choice.json?v=20261217');if(!res.ok)throw Error(`HTTP ${res.status}`);const d=await res.json();if(!Array.isArray(d.arcanas)||!d.journeys)throw Error('Invalid Journey data');if(token!==journeyDatabaseState.requestToken)return;s.data=d;renderLatestJourneyResults();}catch(error){if(token===journeyDatabaseState.requestToken)out.innerHTML=`<div class="journey-status error">${escapeHtml(l.loadError)}<small>${escapeHtml(error.message||'')}</small></div>`;}
 }
 
 function renderJourneyDatabaseResults() { return renderLatestJourneyResults(); }
