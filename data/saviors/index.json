@@ -344,6 +344,229 @@
       "portrait": "./data/savior-detail-assets/be09a8ef3b907d63657ec01c.webp"
     }
   },
+  "1020": {
+    "key": "gille",
+    "id": 1020,
+    "slug": "gille",
+    "file": "./1020.html",
+    "source": "https://ss.espr.gg/ko/database/characters/gille",
+    "capturedAt": "2026-11-12T03:01:30.181Z",
+    "profile": {
+      "name": "길레",
+      "grade": "SSR",
+      "element": "혼돈",
+      "className": "캐스터",
+      "attackType": "원소",
+      "description": "서쪽 하늘의 주성, 알데바란의 집행자. 디랙의 우물에 있는 플라네타리움에 가두어져 수없이 많은 시간선에 투영되었던 존재이다.",
+      "affiliation": "집행자",
+      "portrait": "./data/savior-detail-assets/1020-portrait.webp",
+      "illustration": "./data/savior-detail-assets/1020-illustration.webp",
+      "localized": {
+        "ko": {
+          "name": "길레",
+          "description": "서쪽 하늘의 주성, 알데바란의 집행자. 디랙의 우물에 있는 플라네타리움에 가두어져 수없이 많은 시간선에 투영되었던 존재이다.",
+          "affiliation": "집행자"
+        },
+        "en": {
+          "name": "Gille",
+          "description": "The Executor of Aldebaran, the Primary Star of the western sky. Imprisoned in the Planetarium within Dirac's Well, this being was projected across countless timelines.",
+          "affiliation": "Executor"
+        },
+        "ja": {
+          "name": "ギーレ",
+          "description": "西空の主星、アルデバランの執行者。ディラックの井戸にあるプラネタリウムに閉じ込められ、数多くの時間線に投影された存在だ。",
+          "affiliation": "執行者"
+        }
+      }
+    },
+    "journey": {
+      "source": "https://ss.espr.gg/ko/database/characters/gille/journey",
+      "baseStats": {
+        "str": 30,
+        "hp": 20,
+        "end": 20,
+        "focus": 10,
+        "prot": 10
+      },
+      "resonances": [
+        {
+          "step": 1,
+          "unlockLevel": 20,
+          "journeyStat": {
+            "type": "str",
+            "value": 30
+          },
+          "stats": [
+            {
+              "type": "atk",
+              "value": 100
+            },
+            {
+              "type": "hp",
+              "value": 720
+            }
+          ],
+          "potential": null
+        },
+        {
+          "step": 2,
+          "unlockLevel": 40,
+          "journeyStat": {
+            "type": "hp",
+            "value": 30
+          },
+          "stats": [
+            {
+              "type": "atk_rate",
+              "value": 0.02
+            }
+          ],
+          "potential": null
+        },
+        {
+          "step": 3,
+          "unlockLevel": 60,
+          "journeyStat": null,
+          "stats": [
+            {
+              "type": "atk",
+              "value": 125
+            },
+            {
+              "type": "def",
+              "value": 50
+            }
+          ],
+          "potential": "POTEN_PASSIVE_0001"
+        },
+        {
+          "step": 4,
+          "unlockLevel": 80,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [
+            {
+              "type": "crit_dmg",
+              "value": 0.06
+            }
+          ],
+          "potential": null
+        },
+        {
+          "step": 5,
+          "unlockLevel": 100,
+          "journeyStat": {
+            "type": "hp",
+            "value": 40
+          },
+          "stats": [
+            {
+              "type": "hp",
+              "value": 900
+            },
+            {
+              "type": "def",
+              "value": 60
+            }
+          ],
+          "potential": null
+        },
+        {
+          "step": 6,
+          "unlockLevel": 120,
+          "journeyStat": null,
+          "stats": [
+            {
+              "type": "atk_rate",
+              "value": 0.04
+            }
+          ],
+          "potential": "POTEN_PASSIVE_0006"
+        },
+        {
+          "step": 7,
+          "unlockLevel": 140,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [
+            {
+              "type": "atk",
+              "value": 175
+            },
+            {
+              "type": "hp",
+              "value": 1080
+            }
+          ],
+          "potential": null
+        },
+        {
+          "step": 8,
+          "unlockLevel": 160,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [
+            {
+              "type": "crit_dmg",
+              "value": 0.12
+            }
+          ],
+          "potential": null
+        },
+        {
+          "step": 9,
+          "unlockLevel": 180,
+          "journeyStat": {
+            "type": "hp",
+            "value": 50
+          },
+          "stats": [
+            {
+              "type": "atk",
+              "value": 200
+            },
+            {
+              "type": "def",
+              "value": 70
+            }
+          ],
+          "potential": null
+        },
+        {
+          "step": 10,
+          "unlockLevel": 200,
+          "journeyStat": null,
+          "stats": [
+            {
+              "type": "atk_rate",
+              "value": 0.06
+            }
+          ],
+          "potential": "POTEN_PASSIVE_1001"
+        }
+      ],
+      "potentialCodes": [
+        {
+          "step": 3,
+          "code": "POTEN_PASSIVE_0001"
+        },
+        {
+          "step": 6,
+          "code": "POTEN_PASSIVE_0006"
+        },
+        {
+          "step": 10,
+          "code": "POTEN_PASSIVE_1001"
+        }
+      ]
+    }
+  },
   "1021": {
     "key": "dana",
     "id": 1021,
@@ -1224,519 +1447,6 @@
       "portrait": "./data/savior-detail-assets/992e1469ab25043bbf447a8a.webp"
     }
   },
-  "1060": {
-    "key": "lydia-moon-caster",
-    "id": 1060,
-    "slug": "lydia-moon-caster",
-    "file": "./1060.html",
-    "source": "https://ss.espr.gg/ko/database/characters/lydia-moon-caster",
-    "capturedAt": "2026-10-15T03:45:28.701Z",
-    "profile": {
-      "name": "리디아",
-      "grade": "SSR",
-      "element": "달",
-      "className": "캐스터",
-      "attackType": "원소",
-      "description": "서부 탈환대의 부대장. 언제나 세레스를 옆에서 보좌하고 있다. 언제나 생글생글 웃고 있지만 그 미소의 안쪽에는 어둠이 도사리고 있다.",
-      "birthday": "6월 18일",
-      "height": "156cm",
-      "origin": "서부 재난 지대",
-      "affiliation": "서부 탈환대",
-      "cvKr": "장미",
-      "cvJp": "아이자와 사야",
-      "illustration": "./data/savior-detail-assets/1060-illustration.webp",
-      "portrait": "./data/savior-detail-assets/1060-portrait.webp"
-    },
-    "journey": {
-      "source": "https://ss.espr.gg/ko/database/characters/lydia-moon-caster/journey",
-      "baseStats": {
-        "str": 30,
-        "hp": 20,
-        "end": 20,
-        "focus": 10,
-        "prot": 10
-      },
-      "resonances": [
-        {
-          "step": 1,
-          "unlockLevel": 20,
-          "journeyStat": {
-            "type": "str",
-            "value": 30
-          },
-          "stats": [
-            {
-              "type": "atk",
-              "value": 100
-            },
-            {
-              "type": "hp",
-              "value": 720
-            }
-          ],
-          "potential": null
-        },
-        {
-          "step": 2,
-          "unlockLevel": 40,
-          "journeyStat": {
-            "type": "hp",
-            "value": 30
-          },
-          "stats": [
-            {
-              "type": "atk_rate",
-              "value": 0.02
-            }
-          ],
-          "potential": null
-        },
-        {
-          "step": 3,
-          "unlockLevel": 60,
-          "journeyStat": null,
-          "stats": [
-            {
-              "type": "atk",
-              "value": 125
-            },
-            {
-              "type": "def",
-              "value": 50
-            }
-          ],
-          "potential": "POTEN_PASSIVE_0001"
-        },
-        {
-          "step": 4,
-          "unlockLevel": 80,
-          "journeyStat": {
-            "type": "str",
-            "value": 40
-          },
-          "stats": [
-            {
-              "type": "crit_rate",
-              "value": 0.03
-            }
-          ],
-          "potential": null
-        },
-        {
-          "step": 5,
-          "unlockLevel": 100,
-          "journeyStat": {
-            "type": "hp",
-            "value": 40
-          },
-          "stats": [
-            {
-              "type": "hp",
-              "value": 900
-            },
-            {
-              "type": "def",
-              "value": 60
-            }
-          ],
-          "potential": null
-        },
-        {
-          "step": 6,
-          "unlockLevel": 120,
-          "journeyStat": null,
-          "stats": [
-            {
-              "type": "hp_rate",
-              "value": 0.04
-            }
-          ],
-          "potential": "POTEN_PASSIVE_0005"
-        },
-        {
-          "step": 7,
-          "unlockLevel": 140,
-          "journeyStat": {
-            "type": "str",
-            "value": 40
-          },
-          "stats": [
-            {
-              "type": "atk",
-              "value": 175
-            },
-            {
-              "type": "hp",
-              "value": 1080
-            }
-          ],
-          "potential": null
-        },
-        {
-          "step": 8,
-          "unlockLevel": 160,
-          "journeyStat": {
-            "type": "str",
-            "value": 40
-          },
-          "stats": [
-            {
-              "type": "crit_rate",
-              "value": 0.06
-            }
-          ],
-          "potential": null
-        },
-        {
-          "step": 9,
-          "unlockLevel": 180,
-          "journeyStat": {
-            "type": "hp",
-            "value": 50
-          },
-          "stats": [
-            {
-              "type": "atk",
-              "value": 200
-            },
-            {
-              "type": "def",
-              "value": 70
-            }
-          ],
-          "potential": null
-        },
-        {
-          "step": 10,
-          "unlockLevel": 200,
-          "journeyStat": null,
-          "stats": [
-            {
-              "type": "atk_rate",
-              "value": 0.06
-            }
-          ],
-          "potential": "POTEN_PASSIVE_1001"
-        }
-      ],
-      "potentialCodes": [
-        {
-          "step": 3,
-          "code": "POTEN_PASSIVE_0001"
-        },
-        {
-          "step": 6,
-          "code": "POTEN_PASSIVE_0005"
-        },
-        {
-          "step": 10,
-          "code": "POTEN_PASSIVE_1001"
-        }
-      ],
-      "charm": {
-        "name": {
-          "ko": "복종의 초커",
-          "en": "Choker of Obedience",
-          "ja": "服従のチョーカー"
-        },
-        "flavor": {
-          "ko": "수상쩍은 경매에서 비싸게 거래되는 초커. 목줄과 강아지 장난감 모양 장식은 구매자의 취향이라고 한다.",
-          "en": "A choker that fetches a hefty price at a shady auction. Rumor has it that the leash and dog-toy-shaped charm reflect the buyer's tastes.",
-          "ja": "怪しげなオークションで高値で取引されるチョーカー。首輪と骨の形をした犬用のおもちゃをかたどった飾りは、購入者の好みだという。"
-        },
-        "effect": {
-          "ko": "턴 시작 시 자신에게 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b>을 3회 발생시킵니다. 타격 시 자신의 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b> 중첩 횟수가 5회 이상이면 타격 후 최대 생명력이 가장 높은 적에게 <b><color=#DD982C>저리 가라고요!</color></b>를 발동하고 자신의 모든 스킬 쿨타임을 1턴 감소시킵니다.",
-          "en": "At the start of the turn, grants self 3 stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>. On attack, if self has 5 or more stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>, uses <b><color=#DD982C>Shoo!</color></b> on the enemy with the highest Max HP after attacking and reduces all self skill cooldowns by 1 turn.",
-          "ja": "ターン開始時、<b><color=#DD982C>退勤催促(解除不可)</color></b>を3つ付与する。攻撃時、自身の<b><color=#DD982C>退勤催促(解除不可)</color></b>スタック数が5つ以上の場合、攻撃後最大HPが最も高い敵に<b><color=#DD982C>来ないでってば！</color></b>を発動し、自身の全スキルのクールタイムを1ターン短縮する。"
-        },
-        "image": "./data/savior-detail-assets/1060-charm.webp"
-      }
-    }
-  },
-  "1501": {
-    "key": "besta",
-    "id": 1501,
-    "file": "./1501.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1501",
-    "capturedAt": "2026-09-03T08:42:42.851Z",
-    "profile": {
-      "name": "베스타",
-      "grade": "SR",
-      "element": "별",
-      "className": "디펜더",
-      "attackType": "충격",
-      "description": "서부 탈환대의 돌격대원. 어떤 상황에서도 불평불만없이 임무를 수행하기에 서부 전사들 사이에서는 귀감으로 여겨진다.",
-      "birthday": "03월 29일",
-      "height": "162cm",
-      "origin": "서부 재난 지대",
-      "affiliation": "서부 탈환대",
-      "cvKr": "박하진",
-      "cvJp": "츠카다 유이",
-      "illustration": "./data/savior-detail-assets/5bac5f77f4de5c791aace704.webp",
-      "portrait": "./data/savior-detail-assets/7b1729121929cb440b54c4e6.webp"
-    }
-  },
-  "1502": {
-    "key": "annah",
-    "id": 1502,
-    "file": "./1502.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1502",
-    "capturedAt": "2026-09-03T08:42:46.363Z",
-    "profile": {
-      "name": "안나",
-      "grade": "SR",
-      "element": "태양",
-      "className": "디펜더",
-      "attackType": "충격",
-      "description": "NOA의 치안을 지키는 타운가드. 잘 웃고 누구에게나 쉽게 다가가 수다를 떠는 성격이지만 타운가드 일에는 언제나 진지하게 임하고 있다.",
-      "birthday": "09월 07일",
-      "height": "157cm",
-      "origin": "NOA",
-      "affiliation": "NOA 타운가드",
-      "cvKr": "여윤미",
-      "cvJp": "하나사키 미유",
-      "illustration": "./data/savior-detail-assets/7ac1e99f206cefff72c2ae2a.webp",
-      "portrait": "./data/savior-detail-assets/b4a461e47c6863e99abfaf59.webp"
-    }
-  },
-  "1506": {
-    "key": "marcille",
-    "id": 1506,
-    "file": "./1506.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1506",
-    "capturedAt": "2026-09-03T08:42:49.811Z",
-    "profile": {
-      "name": "마르실",
-      "grade": "SR",
-      "element": "태양",
-      "className": "어쌔신",
-      "attackType": "충격",
-      "description": "페트라 조합의 현장 반장. 가족과 함께 운영할 당근 농장을 사들이기 위해 매일 열심히 일하고 있다.",
-      "birthday": "09월 19일",
-      "height": "148cm",
-      "origin": "칼라이드",
-      "affiliation": "페트라 조합",
-      "cvKr": "박시윤",
-      "cvJp": "안도 나나코",
-      "illustration": "./data/savior-detail-assets/d049d3d4f9cc2d2b6b570b01.webp",
-      "portrait": "./data/savior-detail-assets/0a42d986f16d8dbae5fca57e.webp"
-    }
-  },
-  "1507": {
-    "key": "vera",
-    "id": 1507,
-    "file": "./1507.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1507",
-    "capturedAt": "2026-09-03T08:42:53.182Z",
-    "profile": {
-      "name": "베라",
-      "grade": "SR",
-      "element": "달",
-      "className": "서포터",
-      "attackType": "원소",
-      "description": "언제나 부지런한 발걸음으로 NOA를 누비는 배달부 소녀. 돈을 많이 벌어 배달부 전용차 - 크루저를 사는 것이 삶의 목표.",
-      "birthday": "02월 26일",
-      "height": "157cm",
-      "origin": "NOA",
-      "affiliation": "배달부 협회",
-      "cvKr": "김가령",
-      "cvJp": "슈토 유키나",
-      "illustration": "./data/savior-detail-assets/014298260d6a584d3583420a.webp",
-      "portrait": "./data/savior-detail-assets/b02ff2aaf031565ac48f33a5.webp"
-    }
-  },
-  "1508": {
-    "key": "naru",
-    "id": 1508,
-    "file": "./1508.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1508",
-    "capturedAt": "2026-09-03T08:42:56.593Z",
-    "profile": {
-      "name": "나루",
-      "grade": "SR",
-      "element": "별",
-      "className": "레인저",
-      "attackType": "원소",
-      "description": "폴라리스 소속 궤도 수색대의 인턴. 스스로 고안해낸 방정식을 통해 완벽한 미래 관측이 가능해지는 미래를 꿈꾸고 있다.",
-      "birthday": "03월 03일",
-      "height": "158cm",
-      "origin": "NOA",
-      "affiliation": "궤도 수색대",
-      "cvKr": "이주은",
-      "cvJp": "후쿠시마 하루나",
-      "illustration": "./data/savior-detail-assets/532f902f797021b2d564c546.webp",
-      "portrait": "./data/savior-detail-assets/6676da4bbd51dd3d19dd7665.webp"
-    }
-  },
-  "1509": {
-    "key": "bunny-claire",
-    "id": 1509,
-    "file": "./1509.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1509",
-    "capturedAt": "2026-09-03T08:43:00.006Z",
-    "profile": {
-      "name": "클레어",
-      "grade": "SR",
-      "element": "달",
-      "className": "어쌔신",
-      "attackType": "참격",
-      "description": "캔들 스퀘어의 최선임 메이드이자 메이드장 대행. 계획과 원칙을 중요시 하는 성격으로 언제나 모든 돌발상황에 대비한 계획을 세워두고 있다.",
-      "birthday": "01월 30일",
-      "height": "162cm",
-      "origin": "NOA",
-      "affiliation": "캔들 스퀘어",
-      "cvKr": "오로아",
-      "cvJp": "소노야마 히카리",
-      "illustration": "./data/savior-detail-assets/86f59a40f7ffb79888eb5233.webp",
-      "portrait": "./data/savior-detail-assets/d1daccda9d84a9ab8e8ba438.webp"
-    }
-  },
-  "1510": {
-    "key": "bunny-scarlet",
-    "id": 1510,
-    "file": "./1510.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1510",
-    "capturedAt": "2026-09-03T08:43:03.480Z",
-    "profile": {
-      "name": "스칼렛",
-      "grade": "SR",
-      "element": "태양",
-      "className": "스트라이커",
-      "attackType": "원소",
-      "description": "대재단사를 꿈꾸는 용족 소녀. 인간 사회의 상식이 부족하기 때문에 사고를 치고 클레어에게 혼나는 일이 잦다.",
-      "birthday": "05월 05일",
-      "height": "155cm",
-      "origin": "용의 계곡",
-      "affiliation": "캔들 스퀘어",
-      "cvKr": "서다혜",
-      "cvJp": "아키야마 미사키",
-      "illustration": "./data/savior-detail-assets/9146871ba35c6d19023d2c5b.webp",
-      "portrait": "./data/savior-detail-assets/135bffc102aaa919b8ba6ec7.webp"
-    }
-  },
-  "1511": {
-    "key": "clarissa",
-    "id": 1511,
-    "file": "./1511.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/1511",
-    "capturedAt": "2026-09-03T08:43:06.873Z",
-    "profile": {
-      "name": "클라리사",
-      "grade": "SR",
-      "element": "별",
-      "className": "레인저",
-      "attackType": "충격",
-      "description": "카노푸스 산맥에서 사냥꾼으로 활동했던 소녀. 초인적인 시력을 타고 났다. 장난을 좋아하는 활기찬 성격이지만 모두와 일정 거리를 두려 한다.",
-      "birthday": "11월 09일",
-      "height": "166cm",
-      "origin": "카노푸스 산맥",
-      "affiliation": "카노푸스 경비대",
-      "cvKr": "원에스더",
-      "cvJp": "카와세 마키",
-      "illustration": "./data/savior-detail-assets/020ecf944a8b3937aca68b67.webp",
-      "portrait": "./data/savior-detail-assets/1af2d494d3f68d23a90bac27.webp"
-    }
-  },
-  "3001": {
-    "key": "hilde",
-    "id": 3001,
-    "file": "./3001.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/3001",
-    "capturedAt": "2026-09-03T08:43:10.286Z",
-    "profile": {
-      "name": "힐데",
-      "grade": "SSR",
-      "element": "태양",
-      "className": "디펜더",
-      "attackType": "충격",
-      "description": "민간군사기업에서 활동해 온 베테랑. 다른 세계에서는 업계인들에게 언제나 정면 돌파를 제시하는 과격한 지휘관으로 악명 높았다.",
-      "birthday": "불명",
-      "height": "150cm",
-      "origin": "카운터사이드",
-      "affiliation": "펜릴 소대",
-      "cvKr": "문선희",
-      "cvJp": "히카사 요코",
-      "illustration": "./data/savior-detail-assets/f4a9eddc956b39955fcfa94f.webp",
-      "portrait": "./data/savior-detail-assets/2cf296915b5df4802f63c7e3.webp"
-    }
-  },
-  "3002": {
-    "key": "yoo-mina",
-    "id": 3002,
-    "file": "./3002.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/3002",
-    "capturedAt": "2026-09-03T08:43:13.779Z",
-    "profile": {
-      "name": "유미나",
-      "grade": "SSR",
-      "element": "별",
-      "className": "레인저",
-      "attackType": "충격",
-      "description": "불의의 사고로 인해 라비스타에 표류하게 된 다른 세계의 용병. 자신이 살던 세계로 돌아가기 위해 단장과 협력하고 있다.",
-      "birthday": "12월 25일",
-      "height": "168cm",
-      "origin": "카운터사이드",
-      "affiliation": "펜릴 소대",
-      "cvKr": "정유정",
-      "cvJp": "미즈키 나나",
-      "illustration": "./data/savior-detail-assets/9e08d7d042f6dae5dd78489f.webp",
-      "portrait": "./data/savior-detail-assets/1bad9de8b1119ec005b40f46.webp"
-    }
-  },
-  "3003": {
-    "key": "rosaria",
-    "id": 3003,
-    "file": "./3003.html",
-    "source": "https://star-savior-arcana-db.pages.dev/savior/3003",
-    "capturedAt": "2026-09-03T08:43:17.180Z",
-    "profile": {
-      "name": "로자리아",
-      "grade": "SSR",
-      "element": "혼돈",
-      "className": "레인저",
-      "attackType": "원소",
-      "description": "운명을 관장하는 클리포트의 마왕 중 한 명으로, 북의 폭군이라 불리우는 자. 단 한 자루의 검으로 수많은 별을 재로 만들었다.",
-      "birthday": "03월 02일",
-      "height": "150cm",
-      "origin": "카운터사이드",
-      "affiliation": "폴른 호크",
-      "cvKr": "이새아",
-      "cvJp": "쿠기미야 리에",
-      "illustration": "./data/savior-detail-assets/580087a8e20d5ad33243bc57.webp",
-      "portrait": "./data/savior-detail-assets/715cedb33c594df198cda104.webp"
-    }
-  },
-  "_meta": {
-    "sourceRoot": "https://star-savior-arcana-db.pages.dev/savior",
-    "generatedAt": "2026-10-02T07:00:45.905Z",
-    "count": 59,
-    "profileCount": 59,
-    "portraitCount": 59,
-    "illustrationCount": 59,
-    "profileFields": [
-      "name",
-      "grade",
-      "element",
-      "className",
-      "attackType",
-      "description",
-      "birthday",
-      "height",
-      "origin",
-      "affiliation",
-      "cvKr",
-      "cvJp",
-      "portrait",
-      "illustration"
-    ],
-    "assetsRoot": "./data/savior-detail-assets",
-    "excludedSnapshotSections": [
-      "일러스트",
-      "아크 포인트"
-    ],
-    "capturedAt": "2026-10-15T03:45:28.701Z",
-    "lastNewSyncAt": "2026-11-12T03:20:04.910Z"
-  },
   "1059": {
     "key": "ceres-sun-supporter",
     "id": 1059,
@@ -1992,43 +1702,31 @@
       }
     }
   },
-  "1020": {
-    "key": "gille",
-    "id": 1020,
-    "slug": "gille",
-    "file": "./1020.html",
-    "source": "https://ss.espr.gg/ko/database/characters/gille",
-    "capturedAt": "2026-11-12T03:01:30.181Z",
+  "1060": {
+    "key": "lydia-moon-caster",
+    "id": 1060,
+    "slug": "lydia-moon-caster",
+    "file": "./1060.html",
+    "source": "https://ss.espr.gg/ko/database/characters/lydia-moon-caster",
+    "capturedAt": "2026-10-15T03:45:28.701Z",
     "profile": {
-      "name": "길레",
+      "name": "리디아",
       "grade": "SSR",
-      "element": "혼돈",
+      "element": "달",
       "className": "캐스터",
       "attackType": "원소",
-      "description": "서쪽 하늘의 주성, 알데바란의 집행자. 디랙의 우물에 있는 플라네타리움에 가두어져 수없이 많은 시간선에 투영되었던 존재이다.",
-      "affiliation": "집행자",
-      "portrait": "./data/savior-detail-assets/1020-portrait.webp",
-      "illustration": "./data/savior-detail-assets/1020-illustration.webp",
-      "localized": {
-        "ko": {
-          "name": "길레",
-          "description": "서쪽 하늘의 주성, 알데바란의 집행자. 디랙의 우물에 있는 플라네타리움에 가두어져 수없이 많은 시간선에 투영되었던 존재이다.",
-          "affiliation": "집행자"
-        },
-        "en": {
-          "name": "Gille",
-          "description": "The Executor of Aldebaran, the Primary Star of the western sky. Imprisoned in the Planetarium within Dirac's Well, this being was projected across countless timelines.",
-          "affiliation": "Executor"
-        },
-        "ja": {
-          "name": "ギーレ",
-          "description": "西空の主星、アルデバランの執行者。ディラックの井戸にあるプラネタリウムに閉じ込められ、数多くの時間線に投影された存在だ。",
-          "affiliation": "執行者"
-        }
-      }
+      "description": "서부 탈환대의 부대장. 언제나 세레스를 옆에서 보좌하고 있다. 언제나 생글생글 웃고 있지만 그 미소의 안쪽에는 어둠이 도사리고 있다.",
+      "birthday": "6월 18일",
+      "height": "156cm",
+      "origin": "서부 재난 지대",
+      "affiliation": "서부 탈환대",
+      "cvKr": "장미",
+      "cvJp": "아이자와 사야",
+      "illustration": "./data/savior-detail-assets/1060-illustration.webp",
+      "portrait": "./data/savior-detail-assets/1060-portrait.webp"
     },
     "journey": {
-      "source": "https://ss.espr.gg/ko/database/characters/gille/journey",
+      "source": "https://ss.espr.gg/ko/database/characters/lydia-moon-caster/journey",
       "baseStats": {
         "str": 30,
         "hp": 20,
@@ -2096,8 +1794,8 @@
           },
           "stats": [
             {
-              "type": "crit_dmg",
-              "value": 0.06
+              "type": "crit_rate",
+              "value": 0.03
             }
           ],
           "potential": null
@@ -2127,11 +1825,11 @@
           "journeyStat": null,
           "stats": [
             {
-              "type": "atk_rate",
+              "type": "hp_rate",
               "value": 0.04
             }
           ],
-          "potential": "POTEN_PASSIVE_0006"
+          "potential": "POTEN_PASSIVE_0005"
         },
         {
           "step": 7,
@@ -2161,8 +1859,8 @@
           },
           "stats": [
             {
-              "type": "crit_dmg",
-              "value": 0.12
+              "type": "crit_rate",
+              "value": 0.06
             }
           ],
           "potential": null
@@ -2206,13 +1904,31 @@
         },
         {
           "step": 6,
-          "code": "POTEN_PASSIVE_0006"
+          "code": "POTEN_PASSIVE_0005"
         },
         {
           "step": 10,
           "code": "POTEN_PASSIVE_1001"
         }
-      ]
+      ],
+      "charm": {
+        "name": {
+          "ko": "복종의 초커",
+          "en": "Choker of Obedience",
+          "ja": "服従のチョーカー"
+        },
+        "flavor": {
+          "ko": "수상쩍은 경매에서 비싸게 거래되는 초커. 목줄과 강아지 장난감 모양 장식은 구매자의 취향이라고 한다.",
+          "en": "A choker that fetches a hefty price at a shady auction. Rumor has it that the leash and dog-toy-shaped charm reflect the buyer's tastes.",
+          "ja": "怪しげなオークションで高値で取引されるチョーカー。首輪と骨の形をした犬用のおもちゃをかたどった飾りは、購入者の好みだという。"
+        },
+        "effect": {
+          "ko": "턴 시작 시 자신에게 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b>을 3회 발생시킵니다. 타격 시 자신의 <b><color=#DD982C>퇴근 재촉(해제불가)</color></b> 중첩 횟수가 5회 이상이면 타격 후 최대 생명력이 가장 높은 적에게 <b><color=#DD982C>저리 가라고요!</color></b>를 발동하고 자신의 모든 스킬 쿨타임을 1턴 감소시킵니다.",
+          "en": "At the start of the turn, grants self 3 stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>. On attack, if self has 5 or more stacks of <b><color=#DD982C>Clocking Out (Undispellable)</color></b>, uses <b><color=#DD982C>Shoo!</color></b> on the enemy with the highest Max HP after attacking and reduces all self skill cooldowns by 1 turn.",
+          "ja": "ターン開始時、<b><color=#DD982C>退勤催促(解除不可)</color></b>を3つ付与する。攻撃時、自身の<b><color=#DD982C>退勤催促(解除不可)</color></b>スタック数が5つ以上の場合、攻撃後最大HPが最も高い敵に<b><color=#DD982C>来ないでってば！</color></b>を発動し、自身の全スキルのクールタイムを1ターン短縮する。"
+        },
+        "image": "./data/savior-detail-assets/1060-charm.webp"
+      }
     }
   },
   "1061": {
@@ -2672,5 +2388,487 @@
         "image": "./data/savior-detail-assets/1064-charm.webp"
       }
     }
+  },
+  "1065": {
+    "key": "carnelia-moon-striker",
+    "id": 1065,
+    "slug": "carnelia-moon-striker",
+    "file": "./1065.html",
+    "source": "https://ss.espr.gg/ko/database/characters/carnelia-moon-striker",
+    "capturedAt": "2026-12-17T04:24:41.322Z",
+    "profile": {
+      "birthday": "12월 31일",
+      "height": "166cm",
+      "origin": "NOA",
+      "affiliation": "방랑자",
+      "cvKr": "장예나",
+      "cvJp": "시모지 시노",
+      "name": "카넬리아",
+      "description": "캔들 스퀘어의 전임 메이드장이자 리스 가문의 장녀. 불사의 저주를 풀기 위해 NOA로 돌아왔다.",
+      "grade": "SSR",
+      "element": "달",
+      "className": "스트라이커",
+      "attackType": "정신",
+      "portrait": "./data/savior-detail-assets/1065-portrait.webp",
+      "illustration": "./data/savior-detail-assets/1065-art-2.webp",
+      "illustrations": [
+        "./data/savior-detail-assets/1065-art-1.webp",
+        "./data/savior-detail-assets/1065-art-2.webp",
+        "./data/savior-detail-assets/1065-art-3.webp",
+        "./data/savior-detail-assets/1065-art-4.webp",
+        "./data/savior-detail-assets/1065-art-5.webp"
+      ],
+      "localized": {
+        "ko": {
+          "birthday": "12월 31일",
+          "height": "166cm",
+          "origin": "NOA",
+          "affiliation": "방랑자",
+          "cvKr": "장예나",
+          "cvJp": "시모지 시노",
+          "name": "카넬리아",
+          "description": "캔들 스퀘어의 전임 메이드장이자 리스 가문의 장녀. 불사의 저주를 풀기 위해 NOA로 돌아왔다."
+        },
+        "en": {
+          "birthday": "December 31",
+          "height": "166 cm",
+          "origin": "NOA",
+          "affiliation": "Wanderer",
+          "cvKr": "Jang Ye-na",
+          "cvJp": "Shino Shimoji",
+          "name": "Carnelia",
+          "description": "Former head maid of Candle Square and eldest daughter of House Rhys. She returned to NOA seeking to break her curse of immortality."
+        },
+        "ja": {
+          "birthday": "12月31日",
+          "height": "166cm",
+          "origin": "NOA",
+          "affiliation": "放浪者",
+          "cvKr": "チャン・イェナ",
+          "cvJp": "下地紫野",
+          "name": "カネリア",
+          "description": "キャンドル・スクエアの前任メイド長でリース家の長女。不死の呪いを解くためNOAに戻ってきた。"
+        }
+      }
+    },
+    "journey": {
+      "source": "https://ss.espr.gg/ko/database/characters/carnelia-moon-striker/journey",
+      "baseStats": {
+        "str": 30,
+        "hp": 20,
+        "end": 20,
+        "focus": 10,
+        "prot": 10
+      },
+      "resonances": [
+        {
+          "step": 1,
+          "unlockLevel": 20,
+          "journeyStat": {
+            "type": "str",
+            "value": 30
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 2,
+          "unlockLevel": 40,
+          "journeyStat": {
+            "type": "hp",
+            "value": 30
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 3,
+          "unlockLevel": 60,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_0001"
+        },
+        {
+          "step": 4,
+          "unlockLevel": 80,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 5,
+          "unlockLevel": 100,
+          "journeyStat": {
+            "type": "hp",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 6,
+          "unlockLevel": 120,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_0006"
+        },
+        {
+          "step": 7,
+          "unlockLevel": 140,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 8,
+          "unlockLevel": 160,
+          "journeyStat": {
+            "type": "str",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 9,
+          "unlockLevel": 180,
+          "journeyStat": {
+            "type": "hp",
+            "value": 50
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 10,
+          "unlockLevel": 200,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_1001"
+        }
+      ],
+      "potentialCodes": [
+        {
+          "step": 3,
+          "code": "POTEN_PASSIVE_0001"
+        },
+        {
+          "step": 6,
+          "code": "POTEN_PASSIVE_0006"
+        },
+        {
+          "step": 10,
+          "code": "POTEN_PASSIVE_1001"
+        }
+      ],
+      "charm": {
+        "name": {
+          "ko": "여명의 불꽃",
+          "en": "Flame of Dawn",
+          "ja": "暁の炎"
+        },
+        "effect": {
+          "ko": "전투 또는 턴 시작 시 멜로디(해제불가) 1스택. 여명과 함께 춤을 사용 시 피해량의 50%만큼 회복, 사용 후 여로에 오르리 쿨타임 초기화(4턴에 1회).",
+          "en": "At battle or turn start, gain 1 Melody (Undispellable). Dance with the Dawn heals for 50% of damage dealt and resets I Shall Set Forth after use (once per 4 turns).",
+          "ja": "戦闘・ターン開始時にメロディー(解除不可)1つ。暁と踊る使用時にダメージの50%分回復し、使用後に旅に立とうのクールタイムをリセット（4ターンに1回）。"
+        },
+        "flavor": {
+          "ko": "푸른 장미가 감긴 등불로, 여명의 빛과 같은 뿌리를 지녔다고 전해진다.",
+          "en": "A locked lantern wreathed in blue roses, said to share the origin of the Light of Dawn.",
+          "ja": "青い薔薇が絡む、暁の光と同じ源を持つと伝わる灯り。"
+        },
+        "image": "./data/savior-detail-assets/1065-charm.webp"
+      }
+    }
+  },
+  "1501": {
+    "key": "besta",
+    "id": 1501,
+    "file": "./1501.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1501",
+    "capturedAt": "2026-09-03T08:42:42.851Z",
+    "profile": {
+      "name": "베스타",
+      "grade": "SR",
+      "element": "별",
+      "className": "디펜더",
+      "attackType": "충격",
+      "description": "서부 탈환대의 돌격대원. 어떤 상황에서도 불평불만없이 임무를 수행하기에 서부 전사들 사이에서는 귀감으로 여겨진다.",
+      "birthday": "03월 29일",
+      "height": "162cm",
+      "origin": "서부 재난 지대",
+      "affiliation": "서부 탈환대",
+      "cvKr": "박하진",
+      "cvJp": "츠카다 유이",
+      "illustration": "./data/savior-detail-assets/5bac5f77f4de5c791aace704.webp",
+      "portrait": "./data/savior-detail-assets/7b1729121929cb440b54c4e6.webp"
+    }
+  },
+  "1502": {
+    "key": "annah",
+    "id": 1502,
+    "file": "./1502.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1502",
+    "capturedAt": "2026-09-03T08:42:46.363Z",
+    "profile": {
+      "name": "안나",
+      "grade": "SR",
+      "element": "태양",
+      "className": "디펜더",
+      "attackType": "충격",
+      "description": "NOA의 치안을 지키는 타운가드. 잘 웃고 누구에게나 쉽게 다가가 수다를 떠는 성격이지만 타운가드 일에는 언제나 진지하게 임하고 있다.",
+      "birthday": "09월 07일",
+      "height": "157cm",
+      "origin": "NOA",
+      "affiliation": "NOA 타운가드",
+      "cvKr": "여윤미",
+      "cvJp": "하나사키 미유",
+      "illustration": "./data/savior-detail-assets/7ac1e99f206cefff72c2ae2a.webp",
+      "portrait": "./data/savior-detail-assets/b4a461e47c6863e99abfaf59.webp"
+    }
+  },
+  "1506": {
+    "key": "marcille",
+    "id": 1506,
+    "file": "./1506.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1506",
+    "capturedAt": "2026-09-03T08:42:49.811Z",
+    "profile": {
+      "name": "마르실",
+      "grade": "SR",
+      "element": "태양",
+      "className": "어쌔신",
+      "attackType": "충격",
+      "description": "페트라 조합의 현장 반장. 가족과 함께 운영할 당근 농장을 사들이기 위해 매일 열심히 일하고 있다.",
+      "birthday": "09월 19일",
+      "height": "148cm",
+      "origin": "칼라이드",
+      "affiliation": "페트라 조합",
+      "cvKr": "박시윤",
+      "cvJp": "안도 나나코",
+      "illustration": "./data/savior-detail-assets/d049d3d4f9cc2d2b6b570b01.webp",
+      "portrait": "./data/savior-detail-assets/0a42d986f16d8dbae5fca57e.webp"
+    }
+  },
+  "1507": {
+    "key": "vera",
+    "id": 1507,
+    "file": "./1507.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1507",
+    "capturedAt": "2026-09-03T08:42:53.182Z",
+    "profile": {
+      "name": "베라",
+      "grade": "SR",
+      "element": "달",
+      "className": "서포터",
+      "attackType": "원소",
+      "description": "언제나 부지런한 발걸음으로 NOA를 누비는 배달부 소녀. 돈을 많이 벌어 배달부 전용차 - 크루저를 사는 것이 삶의 목표.",
+      "birthday": "02월 26일",
+      "height": "157cm",
+      "origin": "NOA",
+      "affiliation": "배달부 협회",
+      "cvKr": "김가령",
+      "cvJp": "슈토 유키나",
+      "illustration": "./data/savior-detail-assets/014298260d6a584d3583420a.webp",
+      "portrait": "./data/savior-detail-assets/b02ff2aaf031565ac48f33a5.webp"
+    }
+  },
+  "1508": {
+    "key": "naru",
+    "id": 1508,
+    "file": "./1508.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1508",
+    "capturedAt": "2026-09-03T08:42:56.593Z",
+    "profile": {
+      "name": "나루",
+      "grade": "SR",
+      "element": "별",
+      "className": "레인저",
+      "attackType": "원소",
+      "description": "폴라리스 소속 궤도 수색대의 인턴. 스스로 고안해낸 방정식을 통해 완벽한 미래 관측이 가능해지는 미래를 꿈꾸고 있다.",
+      "birthday": "03월 03일",
+      "height": "158cm",
+      "origin": "NOA",
+      "affiliation": "궤도 수색대",
+      "cvKr": "이주은",
+      "cvJp": "후쿠시마 하루나",
+      "illustration": "./data/savior-detail-assets/532f902f797021b2d564c546.webp",
+      "portrait": "./data/savior-detail-assets/6676da4bbd51dd3d19dd7665.webp"
+    }
+  },
+  "1509": {
+    "key": "bunny-claire",
+    "id": 1509,
+    "file": "./1509.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1509",
+    "capturedAt": "2026-09-03T08:43:00.006Z",
+    "profile": {
+      "name": "클레어",
+      "grade": "SR",
+      "element": "달",
+      "className": "어쌔신",
+      "attackType": "참격",
+      "description": "캔들 스퀘어의 최선임 메이드이자 메이드장 대행. 계획과 원칙을 중요시 하는 성격으로 언제나 모든 돌발상황에 대비한 계획을 세워두고 있다.",
+      "birthday": "01월 30일",
+      "height": "162cm",
+      "origin": "NOA",
+      "affiliation": "캔들 스퀘어",
+      "cvKr": "오로아",
+      "cvJp": "소노야마 히카리",
+      "illustration": "./data/savior-detail-assets/86f59a40f7ffb79888eb5233.webp",
+      "portrait": "./data/savior-detail-assets/d1daccda9d84a9ab8e8ba438.webp"
+    }
+  },
+  "1510": {
+    "key": "bunny-scarlet",
+    "id": 1510,
+    "file": "./1510.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1510",
+    "capturedAt": "2026-09-03T08:43:03.480Z",
+    "profile": {
+      "name": "스칼렛",
+      "grade": "SR",
+      "element": "태양",
+      "className": "스트라이커",
+      "attackType": "원소",
+      "description": "대재단사를 꿈꾸는 용족 소녀. 인간 사회의 상식이 부족하기 때문에 사고를 치고 클레어에게 혼나는 일이 잦다.",
+      "birthday": "05월 05일",
+      "height": "155cm",
+      "origin": "용의 계곡",
+      "affiliation": "캔들 스퀘어",
+      "cvKr": "서다혜",
+      "cvJp": "아키야마 미사키",
+      "illustration": "./data/savior-detail-assets/9146871ba35c6d19023d2c5b.webp",
+      "portrait": "./data/savior-detail-assets/135bffc102aaa919b8ba6ec7.webp"
+    }
+  },
+  "1511": {
+    "key": "clarissa",
+    "id": 1511,
+    "file": "./1511.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/1511",
+    "capturedAt": "2026-09-03T08:43:06.873Z",
+    "profile": {
+      "name": "클라리사",
+      "grade": "SR",
+      "element": "별",
+      "className": "레인저",
+      "attackType": "충격",
+      "description": "카노푸스 산맥에서 사냥꾼으로 활동했던 소녀. 초인적인 시력을 타고 났다. 장난을 좋아하는 활기찬 성격이지만 모두와 일정 거리를 두려 한다.",
+      "birthday": "11월 09일",
+      "height": "166cm",
+      "origin": "카노푸스 산맥",
+      "affiliation": "카노푸스 경비대",
+      "cvKr": "원에스더",
+      "cvJp": "카와세 마키",
+      "illustration": "./data/savior-detail-assets/020ecf944a8b3937aca68b67.webp",
+      "portrait": "./data/savior-detail-assets/1af2d494d3f68d23a90bac27.webp"
+    }
+  },
+  "3001": {
+    "key": "hilde",
+    "id": 3001,
+    "file": "./3001.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/3001",
+    "capturedAt": "2026-09-03T08:43:10.286Z",
+    "profile": {
+      "name": "힐데",
+      "grade": "SSR",
+      "element": "태양",
+      "className": "디펜더",
+      "attackType": "충격",
+      "description": "민간군사기업에서 활동해 온 베테랑. 다른 세계에서는 업계인들에게 언제나 정면 돌파를 제시하는 과격한 지휘관으로 악명 높았다.",
+      "birthday": "불명",
+      "height": "150cm",
+      "origin": "카운터사이드",
+      "affiliation": "펜릴 소대",
+      "cvKr": "문선희",
+      "cvJp": "히카사 요코",
+      "illustration": "./data/savior-detail-assets/f4a9eddc956b39955fcfa94f.webp",
+      "portrait": "./data/savior-detail-assets/2cf296915b5df4802f63c7e3.webp"
+    }
+  },
+  "3002": {
+    "key": "yoo-mina",
+    "id": 3002,
+    "file": "./3002.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/3002",
+    "capturedAt": "2026-09-03T08:43:13.779Z",
+    "profile": {
+      "name": "유미나",
+      "grade": "SSR",
+      "element": "별",
+      "className": "레인저",
+      "attackType": "충격",
+      "description": "불의의 사고로 인해 라비스타에 표류하게 된 다른 세계의 용병. 자신이 살던 세계로 돌아가기 위해 단장과 협력하고 있다.",
+      "birthday": "12월 25일",
+      "height": "168cm",
+      "origin": "카운터사이드",
+      "affiliation": "펜릴 소대",
+      "cvKr": "정유정",
+      "cvJp": "미즈키 나나",
+      "illustration": "./data/savior-detail-assets/9e08d7d042f6dae5dd78489f.webp",
+      "portrait": "./data/savior-detail-assets/1bad9de8b1119ec005b40f46.webp"
+    }
+  },
+  "3003": {
+    "key": "rosaria",
+    "id": 3003,
+    "file": "./3003.html",
+    "source": "https://star-savior-arcana-db.pages.dev/savior/3003",
+    "capturedAt": "2026-09-03T08:43:17.180Z",
+    "profile": {
+      "name": "로자리아",
+      "grade": "SSR",
+      "element": "혼돈",
+      "className": "레인저",
+      "attackType": "원소",
+      "description": "운명을 관장하는 클리포트의 마왕 중 한 명으로, 북의 폭군이라 불리우는 자. 단 한 자루의 검으로 수많은 별을 재로 만들었다.",
+      "birthday": "03월 02일",
+      "height": "150cm",
+      "origin": "카운터사이드",
+      "affiliation": "폴른 호크",
+      "cvKr": "이새아",
+      "cvJp": "쿠기미야 리에",
+      "illustration": "./data/savior-detail-assets/580087a8e20d5ad33243bc57.webp",
+      "portrait": "./data/savior-detail-assets/715cedb33c594df198cda104.webp"
+    }
+  },
+  "_meta": {
+    "sourceRoot": "https://star-savior-arcana-db.pages.dev/savior",
+    "generatedAt": "2026-10-02T07:00:45.905Z",
+    "count": 59,
+    "profileCount": 59,
+    "portraitCount": 59,
+    "illustrationCount": 59,
+    "profileFields": [
+      "name",
+      "grade",
+      "element",
+      "className",
+      "attackType",
+      "description",
+      "birthday",
+      "height",
+      "origin",
+      "affiliation",
+      "cvKr",
+      "cvJp",
+      "portrait",
+      "illustration"
+    ],
+    "assetsRoot": "./data/savior-detail-assets",
+    "excludedSnapshotSections": [
+      "일러스트",
+      "아크 포인트"
+    ],
+    "capturedAt": "2026-10-15T03:45:28.701Z",
+    "lastNewSyncAt": "2026-11-12T03:20:04.910Z"
   }
 }

@@ -51208,9 +51208,9 @@
             "ja": "羽ばたき"
           },
           "novaDescription": {
-            "ko": "",
-            "en": "",
-            "ja": ""
+            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
+            "en": "On hit, temporarily increases own fixed Toughness damage by 1.",
+            "ja": "攻撃時、一時的に自身の強靭度固定ダメージが1増加する。"
           },
           "icon": "./data/savior-skill-assets/skills/1064_1-espr.webp",
           "buffs": [
@@ -51252,9 +51252,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +1%",
+                "ko": "피해량 1% 증가",
                 "en": "DMG +1%",
-                "ja": "ダメージ +1%"
+                "ja": "与ダメージ1%上昇"
               },
               "barriers": []
             },
@@ -51266,9 +51266,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +2%",
-                "en": "DMG +2%",
-                "ja": "ダメージ +2%"
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
               },
               "barriers": []
             },
@@ -51280,9 +51280,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +3%",
-                "en": "DMG +3%",
-                "ja": "ダメージ +3%"
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
               },
               "barriers": []
             },
@@ -51294,9 +51294,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +4%",
-                "en": "DMG +4%",
-                "ja": "ダメージ +4%"
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
               },
               "barriers": []
             },
@@ -51308,9 +51308,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +6%",
-                "en": "DMG +6%",
-                "ja": "ダメージ +6%"
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
               },
               "barriers": []
             },
@@ -51322,9 +51322,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +8%",
-                "en": "DMG +8%",
-                "ja": "ダメージ +8%"
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
               },
               "barriers": []
             },
@@ -51336,9 +51336,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +10%",
-                "en": "DMG +10%",
-                "ja": "ダメージ +10%"
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
               },
               "barriers": []
             },
@@ -51350,9 +51350,9 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +12%",
-                "en": "DMG +12%",
-                "ja": "ダメージ +12%"
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
               },
               "barriers": []
             },
@@ -51364,23 +51364,19 @@
                 "ja": "レイシーが水と火を交差させて敵を攻撃する。自身に<b><color=#DD982C>点火</color></b>スタックを1つ付与する。"
               },
               "levelDescription": {
-                "ko": "데미지 +15%",
-                "en": "DMG +15%",
-                "ja": "ダメージ +15%"
+                "ko": "피해량 3% 증가",
+                "en": "DMG +3%",
+                "ja": "与ダメージ3%上昇"
               },
               "barriers": []
             }
-          ],
-          "sourceBaseDamage": {
-            "stat": "atk",
-            "percent": 65
-          }
+          ]
         },
         {
           "id": 10642,
           "type": 2,
           "target": "NSTT_MYSELF",
-          "cooltime": 6,
+          "cooltime": 5,
           "baseCooltime": 6,
           "break": 0,
           "nova": 1,
@@ -51572,7 +51568,7 @@
           "id": 10643,
           "type": 3,
           "target": "NSTT_ENEMY_ONE",
-          "cooltime": 6,
+          "cooltime": 5,
           "baseCooltime": 6,
           "break": 2,
           "nova": 1,
@@ -51582,9 +51578,9 @@
             "ja": "龍と蝶の夢"
           },
           "novaDescription": {
-            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 피해량이 20% 증가합니다.",
-            "en": "Temporarily deals 1 more Toughness Fixed DMG and 20% more DMG on attack.",
-            "ja": "攻撃時、一時的に自身の強靭度固定ダメージが1上がり、ダメージが20％上がる。"
+            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 자신에게 1턴 간 <b><color=#DD982C>상급 공격력 증가</color></b>를 발생시킵니다.",
+            "en": "On hit, temporarily increases own fixed Toughness damage by 1 and grants self <b><color=#DD982C>Greater ATK Up</color></b> for 1 turn.",
+            "ja": "攻撃時、一時的に自身の強靭度固定ダメージが1増加し、自身に<b><color=#DD982C>上級攻撃力アップ</color></b>を1ターン付与する。"
           },
           "icon": "./data/savior-skill-assets/skills/1064_3-espr.webp",
           "buffs": [
@@ -51601,6 +51597,21 @@
               },
               "strId": "BI_SPEED_INCREASE",
               "icon": "./data/savior-skill-assets/buffs/BI_SPEED_INCREASE.webp"
+            },
+            {
+              "id": 1002,
+              "strId": "BI_ATTACK_AMPLIFICATION",
+              "name": {
+                "ko": "상급 공격력 증가",
+                "en": "Greater ATK Up",
+                "ja": "上級攻撃力アップ"
+              },
+              "description": {
+                "ko": "공격력이 50% 증가합니다.",
+                "en": "Increases ATK by 50%.",
+                "ja": "攻撃力が50%上がる。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ATTACK_AMPLIFICATION.webp"
             },
             {
               "name": {
@@ -51621,9 +51632,9 @@
             {
               "level": 1,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "기본 효과",
@@ -51635,139 +51646,926 @@
             {
               "level": 2,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +1%",
+                "ko": "피해량 1% 증가",
                 "en": "DMG +1%",
-                "ja": "ダメージ +1%"
+                "ja": "与ダメージ1%上昇"
               },
               "barriers": []
             },
             {
               "level": 3,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +2%",
-                "en": "DMG +2%",
-                "ja": "ダメージ +2%"
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
               },
               "barriers": []
             },
             {
               "level": 4,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +3%",
-                "en": "DMG +3%",
-                "ja": "ダメージ +3%"
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
               },
               "barriers": []
             },
             {
               "level": 5,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +5%",
-                "en": "DMG +5%",
-                "ja": "ダメージ +5%"
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
               },
               "barriers": []
             },
             {
               "level": 6,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +5%",
-                "en": "DMG +5%",
-                "ja": "ダメージ +5%"
+                "ko": "쿨타임 1턴 감소",
+                "en": "Cooldown decreases by 1 turn(s)",
+                "ja": "クールタイム1ターン短縮"
               },
               "barriers": []
             },
             {
               "level": 7,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +7%",
-                "en": "DMG +7%",
-                "ja": "ダメージ +7%"
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
               },
               "barriers": []
             },
             {
               "level": 8,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +9%",
-                "en": "DMG +9%",
-                "ja": "ダメージ +9%"
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
               },
               "barriers": []
             },
             {
               "level": 9,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +12%",
-                "en": "DMG +12%",
-                "ja": "ダメージ +12%"
+                "ko": "피해량 3% 증가",
+                "en": "DMG +3%",
+                "ja": "与ダメージ3%上昇"
               },
               "barriers": []
             },
             {
               "level": 10,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +15%",
-                "en": "DMG +15%",
-                "ja": "ダメージ +15%"
+                "ko": "피해량 3% 증가",
+                "en": "DMG +3%",
+                "ja": "与ダメージ3%上昇"
               },
               "barriers": []
             }
-          ],
-          "sourceBaseDamage": {
-            "stat": "atk",
-            "percent": 90
-          }
+          ]
         }
       ],
       "blossomSkills": [],
       "source": "https://ss.espr.gg/ko/database/characters/lacy-sun-assassin",
-      "capturedAt": "2026-12-03T03:24:50.551866+00:00"
+      "capturedAt": "2026-12-17T05:35:21.601176+00:00"
+    },
+    {
+      "id": 1065,
+      "rank": "SSR",
+      "name": {
+        "ko": "카넬리아",
+        "en": "Carnelia",
+        "ja": "カネリア"
+      },
+      "title": {
+        "ko": "나이트폴 이브",
+        "en": "Nightfall's Eve",
+        "ja": "ナイトフォール・イブ"
+      },
+      "description": {
+        "ko": "캔들 스퀘어의 전임 메이드장이자 리스 가문의 장녀. 불사의 저주를 풀기 위해 NOA로 돌아왔다.",
+        "en": "Former head maid of Candle Square and eldest daughter of House Rhys. She returned to NOA seeking to break her curse of immortality.",
+        "ja": "キャンドル・スクエアの前任メイド長でリース家の長女。不死の呪いを解くためNOAに戻ってきた。"
+      },
+      "resonancePotentials": [
+        {
+          "step": 3,
+          "unlockLevel": 60,
+          "id": 20001,
+          "strId": "POTEN_PASSIVE_0001",
+          "name": {
+            "ko": "공격의 감각",
+            "en": "Sense of Attack",
+            "ja": "攻撃の感覚"
+          },
+          "description": {
+            "ko": "공격력이 일정 비율만큼 소폭 증가합니다.",
+            "en": "Slightly increases self ATK by a certain percentage.",
+            "ja": "攻撃力が一定比率わずかに上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/sense-of-attack.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        },
+        {
+          "step": 6,
+          "unlockLevel": 120,
+          "id": 20006,
+          "strId": "POTEN_PASSIVE_0006",
+          "name": {
+            "ko": "파괴의 감각",
+            "en": "Sense of Destruction",
+            "ja": "破壊の感覚"
+          },
+          "description": {
+            "ko": "치명타 피해가 일정 비율만큼 소폭 증가합니다.",
+            "en": "Slightly increases self CRIT DMG by a certain percentage.",
+            "ja": "会心ダメージが一定割合だけわずかに上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/sense-of-destruction.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        },
+        {
+          "step": 10,
+          "unlockLevel": 200,
+          "id": 21001,
+          "strId": "POTEN_PASSIVE_1001",
+          "name": {
+            "ko": "공격의 솜씨",
+            "en": "Skill of Attack",
+            "ja": "攻撃の腕前"
+          },
+          "description": {
+            "ko": "공격력이 2% 증가합니다.",
+            "en": "Increases ATK by 2%.",
+            "ja": "攻撃力が2%上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/skill-of-attack.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        }
+      ],
+      "skills": [
+        {
+          "id": 10654,
+          "type": 0,
+          "target": "NSTT_INVALID",
+          "cooltime": 0,
+          "baseCooltime": 0,
+          "break": 0,
+          "nova": 0,
+          "name": {
+            "ko": "페르마타",
+            "en": "Fermata",
+            "ja": "フェルマータ"
+          },
+          "novaDescription": {
+            "ko": "",
+            "en": "",
+            "ja": ""
+          },
+          "icon": "./data/savior-skill-assets/skills/1065_0-espr.webp",
+          "buffs": [
+            {
+              "strId": "BI_DRESS_LANTERN_1",
+              "name": {
+                "ko": "멜로디(해제불가)",
+                "en": "Melody (Undispellable)",
+                "ja": "メロディー(解除不可)"
+              },
+              "description": {
+                "ko": "최대 10회 중첩됩니다.",
+                "en": "Stacks up to 10 times.",
+                "ja": "最大10回スタック。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_DRESS_LANTERN_1.webp"
+            },
+            {
+              "id": 10002,
+              "strId": "BI_ADJUSTTYPE_RESOURCE_MOON",
+              "name": {
+                "ko": "냉각",
+                "en": "Chill",
+                "ja": "冷却"
+              },
+              "description": {
+                "ko": "태양 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Sun Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "太陽属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_MOON.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "전투 시작 시 여명과 함께 춤을의 쿨타임이 최대 상태. 타격 시 냉각 1스택당 치명타 피해 3% 증가(최대 5스택). 자신을 포함한 아군의 궁극기 타격 후 멜로디(해제불가) 1스택, 단일 궁극기는 추가 1스택. 턴 시작 시 멜로디 5스택 이상이면 5스택을 소모해 여명과 함께 춤을 쿨타임 초기화.",
+                "en": "Starts battle with Dance with the Dawn at max cooldown. On attack, CRIT DMG +3% per Chill stack (up to 5). Each allied Ultimate hit, including self, grants 1 Melody (Undispellable); single-target Ultimates grant one extra. At turn start, consume 5 Melody stacks if available to reset Dance with the Dawn.",
+                "ja": "戦闘開始時、暁と踊るのクールタイムは最大。攻撃時、冷却1スタックにつき会心ダメージ+3%（最大5）。自身を含む味方の究極スキル攻撃後、メロディー(解除不可)を1つ、単体なら追加1つ付与。ターン開始時に5スタック以上なら5つ消費し暁と踊るのクールタイムをリセット。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "공격력 5% 증가. 전투 시작 시 여명과 함께 춤을의 쿨타임이 최대 상태. 타격 시 냉각 1스택당 치명타 피해 3% 증가(최대 5스택). 자신을 포함한 아군의 궁극기 타격 후 멜로디(해제불가) 1스택, 단일 궁극기는 추가 1스택. 턴 시작 시 멜로디 5스택 이상이면 5스택을 소모해 여명과 함께 춤을 쿨타임 초기화.",
+                "en": "Self ATK +5%. Starts battle with Dance with the Dawn at max cooldown. On attack, CRIT DMG +3% per Chill stack (up to 5). Each allied Ultimate hit, including self, grants 1 Melody (Undispellable); single-target Ultimates grant one extra. At turn start, consume 5 Melody stacks if available to reset Dance with the Dawn.",
+                "ja": "攻撃力+5%。戦闘開始時、暁と踊るのクールタイムは最大。攻撃時、冷却1スタックにつき会心ダメージ+3%（最大5）。自身を含む味方の究極スキル攻撃後、メロディー(解除不可)を1つ、単体なら追加1つ付与。ターン開始時に5スタック以上なら5つ消費し暁と踊るのクールタイムをリセット。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "atk_rate",
+                  "value": 500
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "공격력 10% 증가. 전투 시작 시 여명과 함께 춤을의 쿨타임이 최대 상태. 타격 시 냉각 1스택당 치명타 피해 6% 증가(최대 5스택). 자신을 포함한 아군의 궁극기 타격 후 멜로디(해제불가) 1스택, 단일 궁극기는 추가 1스택. 턴 시작 시 멜로디 5스택 이상이면 5스택을 소모해 여명과 함께 춤을 쿨타임 초기화.",
+                "en": "Self ATK +10%. Starts battle with Dance with the Dawn at max cooldown. On attack, CRIT DMG +6% per Chill stack (up to 5). Each allied Ultimate hit, including self, grants 1 Melody (Undispellable); single-target Ultimates grant one extra. At turn start, consume 5 Melody stacks if available to reset Dance with the Dawn.",
+                "ja": "攻撃力+10%。戦闘開始時、暁と踊るのクールタイムは最大。攻撃時、冷却1スタックにつき会心ダメージ+6%（最大5）。自身を含む味方の究極スキル攻撃後、メロディー(解除不可)を1つ、単体なら追加1つ付与。ターン開始時に5スタック以上なら5つ消費し暁と踊るのクールタイムをリセット。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "atk_rate",
+                  "value": 1000
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "공격력 15% 증가. 전투 시작 시 여명과 함께 춤을의 쿨타임이 최대 상태. 타격 시 냉각 1스택당 치명타 피해 9% 증가(최대 5스택). 자신을 포함한 아군의 궁극기 타격 후 멜로디(해제불가) 1스택, 단일 궁극기는 추가 1스택. 턴 시작 시 멜로디 5스택 이상이면 5스택을 소모해 여명과 함께 춤을 쿨타임 초기화.",
+                "en": "Self ATK +15%. Starts battle with Dance with the Dawn at max cooldown. On attack, CRIT DMG +9% per Chill stack (up to 5). Each allied Ultimate hit, including self, grants 1 Melody (Undispellable); single-target Ultimates grant one extra. At turn start, consume 5 Melody stacks if available to reset Dance with the Dawn.",
+                "ja": "攻撃力+15%。戦闘開始時、暁と踊るのクールタイムは最大。攻撃時、冷却1スタックにつき会心ダメージ+9%（最大5）。自身を含む味方の究極スキル攻撃後、メロディー(解除不可)を1つ、単体なら追加1つ付与。ターン開始時に5スタック以上なら5つ消費し暁と踊るのクールタイムをリセット。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "atk_rate",
+                  "value": 1500
+                }
+              ]
+            }
+          ],
+          "levelSummaries": [
+            {
+              "level": 1,
+              "description": {
+                "ko": "냉각 1스택당 치명타 피해 +3%",
+                "en": "ATK +0% · CRIT DMG +3% per Chill stack",
+                "ja": "攻撃力+0%・冷却1つにつき会心ダメージ+3%"
+              }
+            },
+            {
+              "level": 2,
+              "description": {
+                "ko": "공격력 +5% · 냉각 1스택당 치명타 피해 +3%",
+                "en": "ATK +5% · CRIT DMG +3% per Chill stack",
+                "ja": "攻撃力+5%・冷却1つにつき会心ダメージ+3%"
+              }
+            },
+            {
+              "level": 3,
+              "description": {
+                "ko": "공격력 +10% · 냉각 1스택당 치명타 피해 +6%",
+                "en": "ATK +10% · CRIT DMG +6% per Chill stack",
+                "ja": "攻撃力+10%・冷却1つにつき会心ダメージ+6%"
+              }
+            },
+            {
+              "level": 4,
+              "description": {
+                "ko": "공격력 +15% · 냉각 1스택당 치명타 피해 +9%",
+                "en": "ATK +15% · CRIT DMG +9% per Chill stack",
+                "ja": "攻撃力+15%・冷却1つにつき会心ダメージ+9%"
+              }
+            }
+          ]
+        },
+        {
+          "id": 10651,
+          "type": 1,
+          "target": "NSTT_ENEMY_ONE",
+          "cooltime": 0,
+          "baseCooltime": 0,
+          "break": 0,
+          "nova": 0,
+          "name": {
+            "ko": "달의 전령",
+            "en": "Herald of the Moon",
+            "ja": "月の伝令"
+          },
+          "novaDescription": {
+            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
+            "en": "On attack, temporarily deals 1 additional fixed Toughness damage.",
+            "ja": "攻撃時、一時的に強靭度固定ダメージ+1。"
+          },
+          "icon": "./data/savior-skill-assets/skills/1065_1-espr.webp",
+          "buffs": [
+            {
+              "id": 10002,
+              "strId": "BI_ADJUSTTYPE_RESOURCE_MOON",
+              "name": {
+                "ko": "냉각",
+                "en": "Chill",
+                "ja": "冷却"
+              },
+              "description": {
+                "ko": "태양 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Sun Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "太陽属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_MOON.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택을 부여합니다.",
+                "en": "Attacks an enemy and grants self 1 Chill stack.",
+                "ja": "敵を攻撃し、自身に冷却を1つ付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "DMG +3%",
+                "ja": "与ダメージ3%上昇"
+              },
+              "barriers": []
+            }
+          ]
+        },
+        {
+          "id": 10652,
+          "type": 2,
+          "target": "NSTT_ENEMY_ONE",
+          "cooltime": 5,
+          "baseCooltime": 6,
+          "break": 1,
+          "nova": 1,
+          "name": {
+            "ko": "여로에 오르리",
+            "en": "I Shall Set Forth",
+            "ja": "旅に立とう"
+          },
+          "novaDescription": {
+            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
+            "en": "On attack, temporarily deals 1 additional fixed Toughness damage.",
+            "ja": "攻撃時、一時的に強靭度固定ダメージ+1。"
+          },
+          "icon": "./data/savior-skill-assets/skills/1065_2-espr.webp",
+          "buffs": [
+            {
+              "strId": "BI_DRESS_LANTERN_1",
+              "name": {
+                "ko": "멜로디(해제불가)",
+                "en": "Melody (Undispellable)",
+                "ja": "メロディー(解除不可)"
+              },
+              "description": {
+                "ko": "최대 10회 중첩됩니다.",
+                "en": "Stacks up to 10 times.",
+                "ja": "最大10回スタック。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_DRESS_LANTERN_1.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "쿨타임 1턴 감소",
+                "en": "Cooldown decreases by 1 turn(s)",
+                "ja": "クールタイム1ターン短縮"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "DMG +3%",
+                "ja": "与ダメージ3%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 멜로디(해제불가) 3스택을 부여하며 행동 게이지를 30% 증가시킵니다.",
+                "en": "Attacks an enemy, grants self 3 Melody (Undispellable) stacks and increases self Action Gauge by 30%.",
+                "ja": "敵を攻撃し、自身にメロディー(解除不可)を3つ付与、行動ゲージ+30%。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "DMG +3%",
+                "ja": "与ダメージ3%上昇"
+              },
+              "barriers": []
+            }
+          ]
+        },
+        {
+          "id": 10653,
+          "type": 3,
+          "target": "NSTT_ENEMY_ONE",
+          "cooltime": 8,
+          "baseCooltime": 8,
+          "break": 2,
+          "nova": 1,
+          "name": {
+            "ko": "여명과 함께 춤을",
+            "en": "Dance with the Dawn",
+            "ja": "暁と踊る"
+          },
+          "novaDescription": {
+            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 방어력을 20% 관통합니다.",
+            "en": "On attack, temporarily deals 1 additional fixed Toughness damage and penetrates 20% DEF.",
+            "ja": "攻撃時、一時的に強靭度固定ダメージ+1、防御力20%貫通。"
+          },
+          "icon": "./data/savior-skill-assets/skills/1065_3-espr.webp",
+          "buffs": [
+            {
+              "id": 10002,
+              "strId": "BI_ADJUSTTYPE_RESOURCE_MOON",
+              "name": {
+                "ko": "냉각",
+                "en": "Chill",
+                "ja": "冷却"
+              },
+              "description": {
+                "ko": "태양 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Sun Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "太陽属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_MOON.webp"
+            },
+            {
+              "strId": "BI_DRESS_LANTERN_2",
+              "name": {
+                "ko": "녹턴",
+                "en": "Nocturne",
+                "ja": "ノクターン"
+              },
+              "description": {
+                "ko": "치명타 피해 +30%. 타격 후 해제.",
+                "en": "CRIT DMG +30%. Removed after attacking.",
+                "ja": "会心ダメージ+30%。攻撃後に解除。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_DRESS_LANTERN_2.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "DMG +1%",
+                "ja": "与ダメージ1%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "DMG +2%",
+                "ja": "与ダメージ2%上昇"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "적을 공격하고 자신에게 냉각 1스택과 녹턴을 부여합니다.",
+                "en": "Attacks an enemy, granting self 1 Chill stack and Nocturne.",
+                "ja": "敵を攻撃し、自身に冷却1つとノクターンを付与。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "DMG +3%",
+                "ja": "与ダメージ3%上昇"
+              },
+              "barriers": []
+            }
+          ]
+        }
+      ],
+      "blossomSkills": [],
+      "source": "https://ss.espr.gg/ko/database/characters/carnelia-moon-striker",
+      "capturedAt": "2026-12-17T04:24:41.322Z"
     }
   ],
   "lastNewSyncAt": "2026-12-03T03:24:50.551866+00:00"

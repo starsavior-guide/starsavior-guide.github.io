@@ -782,6 +782,7 @@ const EQUIPMENT_SET_IMAGE_NAMES = new Set([
 ]);
 
 const SAVIOR_DETAIL_IDS = {
+  "carnelia-moon-striker": 1065,
   "lacy-sun-assassin": 1064,
   "asherah-order-striker": 1061,
   "gille": 1020,
@@ -5868,6 +5869,20 @@ const SAVIORS = [
     "summary": "ESPR 구원자 정보를 반영했습니다. PVE 세팅 정보는 미정입니다.",
     "guideUrl": "https://ss.espr.gg/ko/database/characters/lacy-sun-assassin"
   }
+  ,{
+  "id": "carnelia-moon-striker",
+  "name": "카넬리아",
+  "subtitle": "나이트폴 이브",
+  "affiliation": "방랑자",
+  "grade": "SSR",
+  "element": "moon",
+  "className": "스트라이커",
+  "role": "스트라이커",
+  "attackType": "정신",
+  "image": "./data/savior-detail-assets/1065-portrait.webp",
+  "summary": "ESPR 구원자 정보를 반영했습니다. PVE 세팅 정보는 미정입니다.",
+  "guideUrl": "https://ss.espr.gg/ko/database/characters/carnelia-moon-striker"
+}
 ];
 
 // 레인저 3명의 추천 슬롯 4를 기본 데이터에 직접 고정합니다.
@@ -9983,7 +9998,7 @@ const ARCANA_RARITY_ORDER = { SSR: 0, SR: 1, R: 2 };
 // ESPR 한국어 아르카나 목록에서 새 항목 위치 확인 (2026-11-12). 기존 항목 간 순서는 유지합니다.
 // ID 크기나 이름으로 출시 순서를 추정하지 않는다.
 const ARCANA_RELEASE_ORDER = new Map([
-  7106401, 7106101, 7102001, 7105901, 7101401, 7106001, 7104001, 7103901, 7105801, 7101701, 7104601, 7104501, 7100301, 7103302,
+  7106501, 7106401, 7106101, 7102001, 7105901, 7101401, 7106001, 7104001, 7103901, 7105801, 7101701, 7104601, 7104501, 7100301, 7103302,
   7100501, 7105601, 7105501, 7102501, 7102901, 7101602, 7300301,
   7300201, 7300101, 7102601, 7105701, 7103201, 7100901, 7100801,
   7105401, 7103101, 7104301, 7104401, 7101001, 7150101, 7102101,
@@ -11854,10 +11869,16 @@ function latestJourneyStat(s,doc) { return `${latestJourneyText(doc._labels?.[s.
 function latestJourneyDetails(ref,doc,effectOnly=false,inline=false) {
   const e=latestJourneyEntity(ref,doc); if(!e)return '';
   const w=latestJourneyWords(); const lines=[];
-  if(!effectOnly) for(const text of [e.desc,e.description]) if(latestJourneyText(text))lines.push(`<div>${latestJourneyRich(text)}</div>`);
+  const regularPotential=(ref.kind==='RT_SE_POTEN' || ref.kind==='RT_STAT_POTEN') && e.type==='일반 잠재력';
+  const rich=text=>{
+    const html=latestJourneyRich(text);
+    if(!regularPotential)return html;
+    return html.split(/(<[^>]+>)/g).map(part=>part.startsWith('<')?part:part.replace(/[+-]?\d+(?:[.,]\d+)?\s*[%％]/g,value=>`<span class="journey-potential-percent">${value}</span>`)).join('');
+  };
+  if(!effectOnly) for(const text of [e.desc,e.description]) if(latestJourneyText(text))lines.push(`<div>${rich(text)}</div>`);
   if(e.turn)lines.push(`<div>${escapeHtml(latestJourneyText(doc._templates?.turn).replace('{0}',e.turn)||String(e.turn))}</div>`);
   if(ref.kind==='RT_JOURNEY_BUFF' && e.value)lines.push(`<div>${escapeHtml(e.type==='JBT_AP_BONUS'?`+${e.value}`:`${e.value/100}%`)}</div>`);
-  if(e.levels?.length > 1)lines.push(`<div>${escapeHtml(w.level)}</div>`+e.levels.map(l=>`<div>Lv.${escapeHtml(String(l.level))} ${latestJourneyRich(l.desc)}</div>`).join(''));
+  if(e.levels?.length > 1)lines.push(`<div>${escapeHtml(w.level)}</div>`,...e.levels.map(l=>`<div>Lv.${escapeHtml(String(l.level))} ${rich(l.desc)}</div>`));
   if(e.stat_type)lines.push(`<div>${escapeHtml(latestJourneyStat({type:e.stat_type,value:e.stat_value},doc))}</div>`);
   if(e.ratio)lines.push(`<div>${escapeHtml(String(e.ratio/100))}%</div>`);
   if(e.stats?.length)lines.push(`<div>${e.stats.map(s=>escapeHtml(latestJourneyStat(s,doc))).join(' · ')}</div>`);
@@ -11866,7 +11887,10 @@ function latestJourneyDetails(ref,doc,effectOnly=false,inline=false) {
   if(e.req_coin)lines.push(`<div>${escapeHtml(latestJourneyText(doc._labels?.RT_COIN))} ${escapeHtml(String(e.req_coin))}</div>`);
   if(!effectOnly && e.events?.length)lines.push(`<div>${escapeHtml(w.source)}: ${e.events.map(t=>escapeHtml(latestJourneyText(t))).join(' · ')}</div>`);
   if(!lines.length)return '';
-  if(inline) return `<div class="journey-inline-effect">${lines.map(line=>`<p>${line.replace(/^<div>|<\/div>$/g,"")}</p>`).join("")}</div>`;
+  if(inline) {
+    const content=`<div class="journey-inline-effect">${lines.map(line=>`<p>${line.replace(/^<div>|<\/div>$/g,"")}</p>`).join("")}</div>`;
+    return regularPotential?`<details class="journey-compact-effect journey-potential-effect"><summary>${escapeHtml(journeyCompactWords().detail)}</summary>${content}</details>`:content;
+  }
   return `<details class="journey-arcana-reward-description"><summary>${escapeHtml(w.detail)}</summary>${lines.join('')}</details>`;
 }
 
@@ -12021,7 +12045,7 @@ async function loadLatestJourneyDatabase() {
   const out=document.querySelector('#journey-results');if(!out)return;
   const s=journeyDatabaseState,l=getJourneyLabels(),token=++s.requestToken;
   s.data=null;out.innerHTML=`<div class="journey-status">${escapeHtml(l.loading)}</div>`;
-  try{const res=await fetch('./data/journey-20261203/journey-choice.json?v=20261203');if(!res.ok)throw Error(`HTTP ${res.status}`);const d=await res.json();if(!Array.isArray(d.arcanas)||!d.journeys)throw Error('Invalid Journey data');if(token!==journeyDatabaseState.requestToken)return;s.data=d;renderLatestJourneyResults();}catch(error){if(token===journeyDatabaseState.requestToken)out.innerHTML=`<div class="journey-status error">${escapeHtml(l.loadError)}<small>${escapeHtml(error.message||'')}</small></div>`;}
+  try{const res=await fetch('./data/journey-20261203/journey-choice.json?v=20261217');if(!res.ok)throw Error(`HTTP ${res.status}`);const d=await res.json();if(!Array.isArray(d.arcanas)||!d.journeys)throw Error('Invalid Journey data');if(token!==journeyDatabaseState.requestToken)return;s.data=d;renderLatestJourneyResults();}catch(error){if(token===journeyDatabaseState.requestToken)out.innerHTML=`<div class="journey-status error">${escapeHtml(l.loadError)}<small>${escapeHtml(error.message||'')}</small></div>`;}
 }
 
 function renderJourneyDatabaseResults() { return renderLatestJourneyResults(); }
