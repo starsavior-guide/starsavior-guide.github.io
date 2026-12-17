@@ -51208,9 +51208,9 @@
             "ja": "羽ばたき"
           },
           "novaDescription": {
-            "ko": "",
-            "en": "",
-            "ja": ""
+            "ko": "공격 시 이번 타격의 강인도 고정 피해가 1 증가합니다.",
+            "en": "On hit, temporarily increases own fixed Toughness damage by 1.",
+            "ja": "攻撃時、一時的に自身の強靭度固定ダメージが1増加する。"
           },
           "icon": "./data/savior-skill-assets/skills/1064_1-espr.webp",
           "buffs": [
@@ -51380,7 +51380,7 @@
           "id": 10642,
           "type": 2,
           "target": "NSTT_MYSELF",
-          "cooltime": 6,
+          "cooltime": 5,
           "baseCooltime": 6,
           "break": 0,
           "nova": 1,
@@ -51572,7 +51572,7 @@
           "id": 10643,
           "type": 3,
           "target": "NSTT_ENEMY_ONE",
-          "cooltime": 6,
+          "cooltime": 5,
           "baseCooltime": 6,
           "break": 2,
           "nova": 1,
@@ -51582,9 +51582,9 @@
             "ja": "龍と蝶の夢"
           },
           "novaDescription": {
-            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가하고 피해량이 20% 증가합니다.",
-            "en": "Temporarily deals 1 more Toughness Fixed DMG and 20% more DMG on attack.",
-            "ja": "攻撃時、一時的に自身の強靭度固定ダメージが1上がり、ダメージが20％上がる。"
+            "ko": "공격 시 이번 타격의 강인도 고정 피해가 1 증가하고 자신에게 1턴 동안 <b><color=#DD982C>상급 공격력 증가</color></b>를 부여합니다.",
+            "en": "On hit, temporarily increases own fixed Toughness damage by 1 and grants self <b><color=#DD982C>Greater ATK Up</color></b> for 1 turn.",
+            "ja": "攻撃時、一時的に自身の強靭度固定ダメージが1増加し、自身に<b><color=#DD982C>上級攻撃力アップ</color></b>を1ターン付与する。"
           },
           "icon": "./data/savior-skill-assets/skills/1064_3-espr.webp",
           "buffs": [
@@ -51601,6 +51601,21 @@
               },
               "strId": "BI_SPEED_INCREASE",
               "icon": "./data/savior-skill-assets/buffs/BI_SPEED_INCREASE.webp"
+            },
+            {
+              "id": 1002,
+              "strId": "BI_ATTACK_AMPLIFICATION",
+              "name": {
+                "ko": "상급 공격력 증가",
+                "en": "Greater ATK Up",
+                "ja": "上級攻撃力アップ"
+              },
+              "description": {
+                "ko": "공격력이 50% 증가합니다.",
+                "en": "Increases ATK by 50%.",
+                "ja": "攻撃力が50%上がる。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ATTACK_AMPLIFICATION.webp"
             },
             {
               "name": {
@@ -51621,9 +51636,9 @@
             {
               "level": 1,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "기본 효과",
@@ -51635,9 +51650,9 @@
             {
               "level": 2,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +1%",
@@ -51649,9 +51664,9 @@
             {
               "level": 3,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +2%",
@@ -51663,9 +51678,9 @@
             {
               "level": 4,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +3%",
@@ -51677,9 +51692,9 @@
             {
               "level": 5,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +5%",
@@ -51691,23 +51706,23 @@
             {
               "level": 6,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
-                "ko": "데미지 +5%",
-                "en": "DMG +5%",
-                "ja": "ダメージ +5%"
+                "ko": "데미지 +5% · 쿨타임 1턴 감소",
+                "en": "DMG +5% · Cooldown -1 turn",
+                "ja": "ダメージ +5%・クールタイム1ターン短縮"
               },
               "barriers": []
             },
             {
               "level": 7,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +7%",
@@ -51719,9 +51734,9 @@
             {
               "level": 8,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +9%",
@@ -51733,9 +51748,9 @@
             {
               "level": 9,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +12%",
@@ -51747,9 +51762,9 @@
             {
               "level": 10,
               "skillDescription": {
-                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 1턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
-                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 1 turn and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
-                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を1ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
+                "ko": "레이시가 물과 불의 검을 나비처럼 휘둘러 적을 공격합니다. 아군 전체에게 2턴 간 <b><color=#DD982C>속도 증가</color></b>를 발생시키고 현재 생명력 비율이 가장 낮은 아군의 생명력을 회복시킵니다. 적에게 100% 확률로 2턴 간 <b><color=#DD982C>방어력 감소</color></b>를 발생시키고 자신이 <b><color=#DD982C>파토스(해제불가)</color></b> 상태이면 효과 저항을 무시합니다. 회복량은 자신의 공격력에 비례하여 증가합니다.",
+                "en": "Swings swords of water and fire like a butterfly to attack the enemy. Grants all allies <b><color=#DD982C>SPD Up</color></b> for 2 turns and restores HP of the ally with the lowest current HP percentage. 100% chance to inflict <b><color=#DD982C>DEF Down</color></b> on the enemy for 2 turns, ignoring Effect RES if self has <b><color=#DD982C>Pathos (Undispellable)</color></b>. Recovery is proportional to self ATK.",
+                "ja": "レイシーが水と火の剣を蝶のように振り、敵を攻撃する。味方全体に<b><color=#DD982C>速度アップ</color></b>を2ターン付与し、現在HP割合が最も低い味方のHPを回復する。敵に100％の確率で<b><color=#DD982C>防御力ダウン</color></b>を2ターン付与し、自身が<b><color=#DD982C>パトス(解除不可)</color></b>状態の場合、効果耐性を無視する。回復量は自身の攻撃力に比例して上がる。"
               },
               "levelDescription": {
                 "ko": "데미지 +15%",
@@ -51761,13 +51776,13 @@
           ],
           "sourceBaseDamage": {
             "stat": "atk",
-            "percent": 90
+            "percent": 115
           }
         }
       ],
       "blossomSkills": [],
       "source": "https://ss.espr.gg/ko/database/characters/lacy-sun-assassin",
-      "capturedAt": "2026-12-03T03:24:50.551866+00:00"
+      "capturedAt": "2026-12-17T05:35:21.601176+00:00"
     },
     {
       "id": 1065,
