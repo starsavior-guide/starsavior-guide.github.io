@@ -5,6 +5,10 @@
   core.async = false;
 
   core.addEventListener("load", () => {
+    I18N_DATA.subtitles.en["나이트폴 이브"] = "Nightfall's Eve";
+    I18N_DATA.subtitles.ja["나이트폴 이브"] = "ナイトフォール・イブ";
+    I18N_DATA.arcana.en["여명의 무도"] = "Dance of Dawn";
+    I18N_DATA.arcana.ja["여명의 무도"] = "暁の舞踏";
     I18N_DATA.subtitles.en["버터플라이 드림"] = "Butterfly Dream";
     I18N_DATA.subtitles.ja["버터플라이 드림"] = "バタフライ・ドリーム";
     Object.assign(I18N_DATA.ui.en, {
