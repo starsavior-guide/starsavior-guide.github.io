@@ -6585,10 +6585,6 @@ function createArchivedSaviorSkills(archivedSavior, options = {}) {
       if (target) metas.push(target);
     }
     if (Number(skill.nova) > 0) metas.push(`${labels.nova} ${skill.nova}`);
-    if (Number(archivedSavior.id) === 1064 && skill.sourceBaseDamage?.stat === "atk" && Number.isFinite(skill.sourceBaseDamage.percent)) {
-      const scaleLabel = ({ko:"공격력 계수",en:"ATK scaling",ja:"攻撃力倍率"})[language] || "공격력 계수";
-      metas.push(`${scaleLabel} ${skill.sourceBaseDamage.percent}%`);
-    }
 
     const maxLevel = skill.levels?.at(-1);
     const passiveSummaries = typeCode === 0 && Array.isArray(skill.levelSummaries)
