@@ -11869,10 +11869,16 @@ function latestJourneyStat(s,doc) { return `${latestJourneyText(doc._labels?.[s.
 function latestJourneyDetails(ref,doc,effectOnly=false,inline=false) {
   const e=latestJourneyEntity(ref,doc); if(!e)return '';
   const w=latestJourneyWords(); const lines=[];
-  if(!effectOnly) for(const text of [e.desc,e.description]) if(latestJourneyText(text))lines.push(`<div>${latestJourneyRich(text)}</div>`);
+  const regularPotential=(ref.kind==='RT_SE_POTEN' || ref.kind==='RT_STAT_POTEN') && e.type==='일반 잠재력';
+  const rich=text=>{
+    const html=latestJourneyRich(text);
+    if(!regularPotential)return html;
+    return html.split(/(<[^>]+>)/g).map(part=>part.startsWith('<')?part:part.replace(/[+-]?\d+(?:[.,]\d+)?\s*[%％]/g,value=>`<span class="journey-potential-percent">${value}</span>`)).join('');
+  };
+  if(!effectOnly) for(const text of [e.desc,e.description]) if(latestJourneyText(text))lines.push(`<div>${rich(text)}</div>`);
   if(e.turn)lines.push(`<div>${escapeHtml(latestJourneyText(doc._templates?.turn).replace('{0}',e.turn)||String(e.turn))}</div>`);
   if(ref.kind==='RT_JOURNEY_BUFF' && e.value)lines.push(`<div>${escapeHtml(e.type==='JBT_AP_BONUS'?`+${e.value}`:`${e.value/100}%`)}</div>`);
-  if(e.levels?.length > 1)lines.push(`<div>${escapeHtml(w.level)}</div>`+e.levels.map(l=>`<div>Lv.${escapeHtml(String(l.level))} ${latestJourneyRich(l.desc)}</div>`).join(''));
+  if(e.levels?.length > 1)lines.push(`<div>${escapeHtml(w.level)}</div>`,...e.levels.map(l=>`<div>Lv.${escapeHtml(String(l.level))} ${rich(l.desc)}</div>`));
   if(e.stat_type)lines.push(`<div>${escapeHtml(latestJourneyStat({type:e.stat_type,value:e.stat_value},doc))}</div>`);
   if(e.ratio)lines.push(`<div>${escapeHtml(String(e.ratio/100))}%</div>`);
   if(e.stats?.length)lines.push(`<div>${e.stats.map(s=>escapeHtml(latestJourneyStat(s,doc))).join(' · ')}</div>`);
@@ -11881,7 +11887,10 @@ function latestJourneyDetails(ref,doc,effectOnly=false,inline=false) {
   if(e.req_coin)lines.push(`<div>${escapeHtml(latestJourneyText(doc._labels?.RT_COIN))} ${escapeHtml(String(e.req_coin))}</div>`);
   if(!effectOnly && e.events?.length)lines.push(`<div>${escapeHtml(w.source)}: ${e.events.map(t=>escapeHtml(latestJourneyText(t))).join(' · ')}</div>`);
   if(!lines.length)return '';
-  if(inline) return `<div class="journey-inline-effect">${lines.map(line=>`<p>${line.replace(/^<div>|<\/div>$/g,"")}</p>`).join("")}</div>`;
+  if(inline) {
+    const content=`<div class="journey-inline-effect">${lines.map(line=>`<p>${line.replace(/^<div>|<\/div>$/g,"")}</p>`).join("")}</div>`;
+    return regularPotential?`<details class="journey-compact-effect journey-potential-effect"><summary>${escapeHtml(journeyCompactWords().detail)}</summary>${content}</details>`:content;
+  }
   return `<details class="journey-arcana-reward-description"><summary>${escapeHtml(w.detail)}</summary>${lines.join('')}</details>`;
 }
 
