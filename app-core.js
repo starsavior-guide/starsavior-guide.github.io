@@ -8384,7 +8384,7 @@ function createEquipmentSetOptionsMarkup(data) {
       <div class="equipment-set-option-list" style="display:grid;gap:10px;">
         ${orderEquipmentOptions(data.setOptions).map((option, index) => `
           <div class="equipment-set-option-entry" style="min-width:0;">
-            ${createEquipmentSetMarkup(option?.value || "", document.documentElement.classList.contains("ui-review") && data.setOptions.length > 1 && index < 2)}
+            ${createEquipmentSetMarkup(option?.value || "", document.documentElement.classList.contains("ui-review") && data.setOptions.length > 1 && index < (data.recommendedSetCount ?? 2))}
             ${option?.note ? `<small class="build-set-note" style="margin-top:4px;">${escapeHtml(option.note)}</small>` : ""}
           </div>
         `).join("")}
@@ -8394,7 +8394,7 @@ function createEquipmentSetOptionsMarkup(data) {
 
   const sets = Array.isArray(data.sets) ? data.sets : [data.sets];
   return `
-    ${orderEquipmentOptions(sets).map((value, index) => createEquipmentSetMarkup(value, document.documentElement.classList.contains("ui-review") && sets.length > 1 && index < 2)).join("")}
+    ${orderEquipmentOptions(sets).map((value, index) => createEquipmentSetMarkup(value, document.documentElement.classList.contains("ui-review") && sets.length > 1 && index < (data.recommendedSetCount ?? 2))).join("")}
     ${Array.isArray(data.setNotes)
       ? data.setNotes.map((note) => `<small class="build-set-note">${escapeHtml(note)}</small>`).join("")
       : data.setNote

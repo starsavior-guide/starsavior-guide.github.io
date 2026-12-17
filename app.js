@@ -887,7 +887,50 @@
     };
 
     // 스트라이커 개별 지정 세팅: 기존 공용 교체 규칙에서 제외합니다.
+    // Nightfall's Eve Carnelia: keep the individually specified equipment and Arcana setup.
+    const nightfallCarnelia = SAVIORS.find(savior => savior.id === "carnelia-moon-striker");
+    if (nightfallCarnelia) {
+      nightfallCarnelia.summary = "PVE 추천 장비 및 아르카나 세팅 반영";
+      const detail = nightfallCarnelia.detail || (nightfallCarnelia.detail = {});
+      detail.equipment = {
+        ...(detail.equipment || {}),
+        pve: {
+          necklace: "속도",
+          ring: "공격력%",
+          sets: ["통찰(4) + 투지(2)", "파괴(4) + 투지(2)"],
+          recommendedSetCount: 1,
+          potential: "AX5 - 치명타 확률이 부족한 경우",
+          note: ""
+        }
+      };
+    }
+    ARCANA_DETAIL_IDS["여명의 무도"] = 7106501;
+    ARCANA_LIBRARY["여명의 무도"] = [{ name: "여명의 무도", image: "./data/arcana-assets/cards/7106501.webp", detailId: 7106501 }];
+
+    const carneliaTipParts = [
+      { ko: "나이트폴 이브 카넬리아의 전용 아르카나인", en: "Nightfall's Eve Carnelia cannot equip her exclusive Arcana", ja: "ナイトフォール・イブ カネリアの専用アルカナ" },
+      { ko: "와", en: " together with", ja: "と" },
+      { ko: "은 동시에 장착할 수 없어. 카넬리아는 딜러이므로", en: " at the same time. As a damage dealer, Carnelia should prioritize", ja: "は同時に装着できないよ。カネリアはアタッカーなので、" },
+      { ko: "를 필수로 채용하는 것을 권장해. 치명타 확률이 크게 부족하지 않다면 통찰 세트로 치명타 확률을 확보하고, 속도나 피해량을 높여 주는 카드를 채용하는 것을 권장해.", en: " as a required Arcana. Unless her CRIT Rate is severely lacking, use the Insight set to secure CRIT Rate and equip Arcana that improve Speed or damage.", ja: "を必須で編成することをおすすめするよ。会心率が大幅に不足していなければ、洞察セットで会心率を確保し、速度やダメージを高めるアルカナを編成することをおすすめするよ。" }
+    ];
+
     const individualStrikerArcanaBuilds = {
+      "carnelia-moon-striker": {
+        pve: [
+          { name: "단점 보완 맞춤 훈련", note: "" },
+          { name: "끝나지 않는 춤 or 불굴의 역작", note: "" },
+          { name: "음독의 각오", note: "" },
+          { name: "여명의 무도", note: "필수" },
+          { name: "하얀 달의 온기는 햇빛처럼", note: "" }
+        ],
+        alternatives: [
+          { name: "노 페인, 노 게인", note: "단점 보완 맞춤 훈련 대체" },
+          { name: "메이드 바이 페트라♡ or 별을 보며 꿈을 or 어느 한 기사의 맹세", note: "하얀 달의 온기는 햇빛처럼 대체" },
+          { name: "완벽한 바니걸 or 자칭 베테랑 탐정의 수사법", note: "부족한 자리 대체" },
+          null,
+          null
+        ]
+      },
       "asherah-voyager": {
         pve: [{"name":"단점 보완 맞춤 훈련","note":""},{"name":"끝나지 않는 춤","note":""},{"name":"음독의 각오","note":""},{"name":"불굴의 역작","note":""},{"name":"꽃들에게 죽음을","note":""}],
         alternatives: [{"name":"노 페인, 노 게인","note":"단점 보완 맞춤 훈련 대체"},{"name":"메이드 바이 페트라♡ or 별을 보며 꿈을","note":"꽃들에게 죽음을 대체"},{"name":"하얀 달의 온기는 햇빛처럼 or 어느 한 기사의 맹세 or 완벽한 바니걸 or 영원 속박의 굴레 or 누각 위, 유리달 맞이 or 자칭 베테랑 탐정의 수사법","note":"부족한 자리 대체"},null,null]
@@ -1120,6 +1163,21 @@
     const berorongTipExtraNotes = [{"name":"불굴의 역작","description":"은 치명타 피해를 높여 주고, 많은 잠재력 포인트를 획득할 수 있게 해 줘. 덕분에 여정을 보다 쉽고 편하게 진행할 수 있어!"},{"name":"자칭 베테랑 탐정의 수사법","description":"은 특정 조건을 충족하면 피해량을 높여 주는 아르카나야. 다만, 해당 조건을 충족하기 어려운 구원자에게는 사용을 권장하지 않아."},{"name":"귀로 없는 여정","description":"은 어쌔신에게 매우 좋은 아르카나야. 추천 아르카나 중 보유하지 않은 것이 있다면 가장 먼저 대체 후보로 고려하면 돼!"},{"name":"죽음이 둘을 갈라놓을 때까지","description":"는 캐스터에게 매우 좋은 아르카나야. 하지만 발동 조건이 있기 때문에, 구원자에 따라 효율이 크게 달라질 수 있으니 사용에 주의해야 해."},{"name":"끝나지 않는 춤","description":"은 모든 딜러가 사용할 수 있는 최고의 아르카나 중 하나야. 추천 아르카나 중 보유하지 않은 것이 있어 빈자리를 채워야 한다면, 가장 먼저 사용을 고려하면 돼!"}];
     const berorongTipCards = ["하얀 달의 온기는 햇빛처럼", "어느 한 기사의 맹세", "완벽한 바니걸", "영원 속박의 굴레", "누각 위, 유리달 맞이", ...berorongTipExtraNotes.map((item) => item.name)];
     const berorongTipLink = (name, index) => `‘<button type="button" class="berorong-tip-link" data-berorong-card="${index}" aria-pressed="false" data-i18n-kind="arcana" data-i18n-source="${escapeHtml(name)}">${escapeHtml(name)}</button>’`;
+    const carneliaTipCards = ["여명의 무도", "꽃들에게 죽음을"].map((name, offset) => ({ name, index: berorongTipCards.length + offset }));
+    const carneliaTipMarkup = () => {
+      const [dawn, flowers] = carneliaTipCards;
+      const part = index => `<span data-carnelia-tip-part="${index}">${escapeHtml(carneliaTipParts[index][currentLanguage] || carneliaTipParts[index].ko)}</span>`;
+      return `<p>${part(0)} ${berorongTipLink(dawn.name, dawn.index)}${part(1)} ${berorongTipLink(flowers.name, flowers.index)}${part(2)} ${berorongTipLink(dawn.name, dawn.index)}${part(3)}</p>`;
+    };
+    // Keep the four prose fragments localized without adding short global translation keys.
+    const beforeCarneliaTipLanguage = applyLanguageToDOM;
+    applyLanguageToDOM = function(root = document.body) {
+      beforeCarneliaTipLanguage(root);
+      root?.querySelectorAll?.("[data-carnelia-tip-part]").forEach(node => {
+        const part = carneliaTipParts[Number(node.dataset.carneliaTipPart)];
+        if (part) node.textContent = part[currentLanguage] || part.ko;
+      });
+    };
     const beforeBerorongArcanaTip = createSaviorArcanaSettingMarkup;
     createSaviorArcanaSettingMarkup = function (savior, pveArcana, alternativeArcana) {
       const markup = beforeBerorongArcanaTip(savior, pveArcana, alternativeArcana);
@@ -1128,13 +1186,15 @@
       const recommended = namesFromSlots(pveArcana);
       const alternatives = namesFromSlots(alternativeArcana);
       const visibleCards = berorongTipCards.map((name, index) => ({ name, index })).filter(({ name }) => !recommended.has(name) && alternatives.has(name));
+      const isNightfallCarnelia = savior?.id === "carnelia-moon-striker";
+      const previewCards = isNightfallCarnelia ? [...visibleCards, ...carneliaTipCards] : visibleCards;
       const renderTipGroup = (indices, stat, description) => {
         const cards = visibleCards.filter(({ index }) => indices.includes(index));
         if (!cards.length) return "";
         const label = indices[0] === 0 && cards.length === 1 && cards[0].index === 0 ? "은 속도" : stat;
         return `<p>${cards.map(({ name, index }) => berorongTipLink(name, index)).join(", ")}<strong style="font-weight:950">${label}</strong><span>${description}</span></p>`;
       };
-      if (!visibleCards.length) return markup;
+      if (!previewCards.length) return markup;
       const foldTip = document.documentElement.classList.contains("ui-review");
       const tipHeader = `<img class="berorong-tip-mascot" src="./assets/berorong-tip.webp" width="220" height="161" alt="" loading="lazy" decoding="async">
           <h3>베로롱 TIP.</h3>`;
@@ -1142,7 +1202,7 @@
         <${foldTip ? "details" : "aside"} class="berorong-arcana-tip" aria-label="베로롱 TIP.">
           ${foldTip ? `<summary>${tipHeader}<span class="click-cue" aria-hidden="true">CLICK</span></summary>` : ""}
           <div class="berorong-tip-preview" aria-live="polite" hidden>
-            ${visibleCards.map(({ name, index }) => {
+            ${previewCards.map(({ name, index }) => {
               const choice = resolveArcanaChoices(name)[0];
               if (!choice?.image) return "";
               return `<figure data-berorong-card-image="${index}" hidden><img src="${escapeHtml(choice.image)}" alt="" loading="lazy" decoding="async"><figcaption data-i18n-kind="arcana" data-i18n-source="${escapeHtml(name)}">${escapeHtml(name)}</figcaption></figure>`;
@@ -1158,6 +1218,7 @@
               const card = visibleCards.find((item) => item.name === name);
               return card ? `<p>${berorongTipLink(name, card.index)}<span>${escapeHtml(description)}</span></p>` : "";
             }).join("")}
+            ${isNightfallCarnelia ? carneliaTipMarkup() : ""}
             <p>그 외의 아르카나는 클래스와 구원자의 특성에 따라 효율이 달라질 수 있어. 어떤 아르카나를 사용해야 할지 모르겠다면, 평소 이용하는 커뮤니티에 도움을 구하길 바라BERO!</p>
           </div>
         </${foldTip ? "details" : "aside"}>
@@ -1173,30 +1234,40 @@
       const active = button.getAttribute("aria-pressed") !== "true" &&
         !!preview.querySelector(`[data-berorong-card-image="${id}"]`);
       tip.querySelectorAll("button[data-berorong-card]").forEach((item) =>
-        item.setAttribute("aria-pressed", String(active && item === button)));
+        item.setAttribute("aria-pressed", String(active && item.dataset.berorongCard === id)));
       preview.querySelectorAll("[data-berorong-card-image]").forEach((figure) =>
         figure.hidden = !(active && figure.dataset.berorongCardImage === id));
       preview.hidden = !active;
     });
 
     Object.assign(I18N_DATA.ui.en, {
-      "사이트 UI 개선(12.13)": "Guide layout updated (12.13)",
-      "첫 화면의 안내와 베로롱 TIP을 접고 펼칠 수 있어요. 구원자 상세에서는 장비 조합과 아르카나 후보를 한눈에 비교할 수 있어요.": "You can now expand or collapse the guides on the home screen and Berorong’s tips. On each Savior’s page, you can compare equipment combinations and Arcana options at a glance.",
+      "나이트폴 이브 카넬리아 추가 및 추천 세팅 반영(12.17)": "Nightfall's Eve Carnelia added with recommended builds (12.17)",
+      "신규 구원자와 전용 아르카나 ‘여명의 무도’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.": "Added the new Savior and her exclusive Arcana, Dance of Dawn. Recommended equipment and Arcana builds and Journey choices have also been updated.",
+      "버터플라이 드림 레이시 밸런스 패치 반영(12.17)": "Butterfly Dream Lacy balance patch applied (12.17)",
+      "밸런스 패치에 맞춰 스킬 설명과 레벨별 강화 정보를 갱신했습니다.": "Updated skill descriptions and level-by-level upgrade information to reflect the balance patch.",
+      "사이트 UI 개선(12.13)": "Site UI improvements (12.13)",
+      "첫 화면의 안내와 베로롱 TIP에 접기·펼치기 기능을 추가하고, 장비 및 아르카나 세팅을 한눈에 비교할 수 있도록 개선했습니다.": "Added collapsible guides and Berorong TIP sections, and improved the layout for easy comparison of equipment and Arcana builds.",
       "구원자별 추천·대체 아르카나 최신화(12.13)": "Recommended and alternative Arcana updated (12.13)",
-      "서포터와 디펜더를 제외한 모든 구원자의 아르카나 세팅을 정리했어요. 먼저 장착할 카드와 그 카드가 없을 때 대신 쓸 후보를 슬롯별로 확인할 수 있어요.": "Arcana setups have been updated for every Savior except Supporters and Defenders. Each slot shows which card to equip first and which alternatives to use if you don’t have it."
-});
+      "서포터와 디펜더를 제외한 모든 구원자의 추천·대체 아르카나를 정리하고, 슬롯별로 확인할 수 있도록 개선했습니다.": "Updated the recommended and alternative Arcana for every Savior except Supporters and Defenders, with options organized by slot."
+    });
     Object.assign(I18N_DATA.ui.ja, {
-      "사이트 UI 개선(12.13)": "サイトUIを改善（12.13）",
-      "첫 화면의 안내와 베로롱 TIP을 접고 펼칠 수 있어요. 구원자 상세에서는 장비 조합과 아르카나 후보를 한눈에 비교할 수 있어요.": "トップページの案内とベロロンTIPを開閉できるようになりました。各セイヴァーの詳細画面では、装備セットの組み合わせやアルカナの候補を見比べられます。",
-      "구원자별 추천·대체 아르카나 최신화(12.13)": "セイヴァー別のおすすめ・代替アルカナを更新（12.13）",
-      "서포터와 디펜더를 제외한 모든 구원자의 아르카나 세팅을 정리했어요. 먼저 장착할 카드와 그 카드가 없을 때 대신 쓸 후보를 슬롯별로 확인할 수 있어요.": "サポーターとディフェンダーを除く全セイヴァーのアルカナ編成を更新しました。優先して装備するカードと、未所持の場合に使える候補をスロットごとに確認できます。"
-});
+      "나이트폴 이브 카넬리아 추가 및 추천 세팅 반영(12.17)": "ナイトフォール・イブ カネリア追加・おすすめセッティング反映 (12.17)",
+      "신규 구원자와 전용 아르카나 ‘여명의 무도’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.": "新セイヴァーと専用アルカナ「暁の舞踏」を追加しました。おすすめ装備・アルカナ編成と旅程選択肢にも反映しました。",
+      "버터플라이 드림 레이시 밸런스 패치 반영(12.17)": "バタフライ・ドリーム レイシーのバランス調整反映 (12.17)",
+      "밸런스 패치에 맞춰 스킬 설명과 레벨별 강화 정보를 갱신했습니다.": "バランス調整に合わせて、スキル説明とレベル別強化情報を更新しました。",
+      "사이트 UI 개선(12.13)": "サイトUIを改善 (12.13)",
+      "첫 화면의 안내와 베로롱 TIP에 접기·펼치기 기능을 추가하고, 장비 및 아르카나 세팅을 한눈에 비교할 수 있도록 개선했습니다.": "トップページの案内とベロロンTIPに開閉機能を追加し、装備・アルカナ編成をひと目で比較できるように改善しました。",
+      "구원자별 추천·대체 아르카나 최신화(12.13)": "セイヴァー別のおすすめ・代替アルカナを更新 (12.13)",
+      "서포터와 디펜더를 제외한 모든 구원자의 추천·대체 아르카나를 정리하고, 슬롯별로 확인할 수 있도록 개선했습니다.": "サポーターとディフェンダーを除く全セイヴァーのおすすめ・代替アルカナを整理し、スロットごとに確認できるように改善しました。"
+    });
     const updateNotice = document.querySelector("#savior-update-notice");
     const updateList = updateNotice?.querySelector(".site-update-list");
     if (updateList) {
       updateList.innerHTML = `
-        <li><strong>사이트 UI 개선(12.13)</strong><br><span>첫 화면의 안내와 베로롱 TIP을 접고 펼칠 수 있어요. 구원자 상세에서는 장비 조합과 아르카나 후보를 한눈에 비교할 수 있어요.</span></li>
-        <li><strong>구원자별 추천·대체 아르카나 최신화(12.13)</strong><br><span>서포터와 디펜더를 제외한 모든 구원자의 아르카나 세팅을 정리했어요. 먼저 장착할 카드와 그 카드가 없을 때 대신 쓸 후보를 슬롯별로 확인할 수 있어요.</span></li>
+        <li><strong>나이트폴 이브 카넬리아 추가 및 추천 세팅 반영(12.17)</strong><br><span>신규 구원자와 전용 아르카나 ‘여명의 무도’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.</span></li>
+        <li><strong>버터플라이 드림 레이시 밸런스 패치 반영(12.17)</strong><br><span>밸런스 패치에 맞춰 스킬 설명과 레벨별 강화 정보를 갱신했습니다.</span></li>
+        <li><strong>사이트 UI 개선(12.13)</strong><br><span>첫 화면의 안내와 베로롱 TIP에 접기·펼치기 기능을 추가하고, 장비 및 아르카나 세팅을 한눈에 비교할 수 있도록 개선했습니다.</span></li>
+        <li><strong>구원자별 추천·대체 아르카나 최신화(12.13)</strong><br><span>서포터와 디펜더를 제외한 모든 구원자의 추천·대체 아르카나를 정리하고, 슬롯별로 확인할 수 있도록 개선했습니다.</span></li>
         <li>버터플라이 드림 레이시 추가 및 추천 세팅 반영(12.04)</li>
         <li>방랑자 레이시 추천 아르카나 변경(12.04)</li>
         <li>여정 선택지 탭 변경(12.04)</li>
