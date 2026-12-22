@@ -16,6 +16,13 @@ function createSurveyNotice() {
    <div class="survey-interim" style="border:1px solid var(--line-strong);border-radius:8px;padding:12px;margin:6px 0 12px;background:var(--surface)">
     <div class="survey-result-date" style="margin-bottom:4px;color:var(--muted)"></div>
     <a class="survey-result-link" href="./survey/interim-2026-12-22.html" style="display:block;padding:6px 0;text-decoration:underline"></a>
+    <div class="survey-result-languages" style="display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center">
+     <a href="./survey/interim-2026-12-22.html" lang="ko" hreflang="ko">한국어</a>
+     <a href="./survey/interim-2026-12-22-en.html" lang="en" hreflang="en">English</a>
+     <a href="./survey/interim-2026-12-22-ja.html" lang="ja" hreflang="ja">日本語</a>
+     <a href="./survey/interim-2026-12-22-zh-cn.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+     <a href="./survey/interim-2026-12-22-zh-tw.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+    </div>
    </div>
    <div class="survey-files"></div>
    <div style="display:flex;flex-wrap:wrap;gap:0 16px">
@@ -42,7 +49,7 @@ function createSurveyNotice() {
    'Open the survey in Korean on Google Forms ↗',
    'Download translated questions and answer choices (TXT)',
    'As of December 22, 21:17:17 KST · 82 responses',
-   'View interim survey results (Korean)'
+   'View first interim survey results'
   ],
   ja: [
    'アンケートのご案内',
@@ -51,12 +58,15 @@ function createSurveyNotice() {
    'Googleフォームで回答する（韓国語）↗',
    '質問と選択肢の翻訳をダウンロード（TXT）',
    '12月22日21:17:17時点・82件の回答（日本時間）',
-   '第1回中間集計結果を見る（韓国語）'
+   '第1回中間集計結果を見る'
   ]
  };
  const select = document.getElementById('language-select');
  function renderSurvey() {
-  const copy = messages[select?.value] || messages[document.documentElement.lang] || messages.ko;
+  const language = select?.value || document.documentElement.lang || 'ko';
+  const copy = messages[language] || messages.ko;
+  const resultFiles = {ko:'interim-2026-12-22.html',en:'interim-2026-12-22-en.html',ja:'interim-2026-12-22-ja.html'};
+  notice.querySelector('.survey-result-link').href = './survey/' + (resultFiles[language] || resultFiles.ko);
   ['strong','.survey-intro','.survey-info','.survey-form','.survey-files','.survey-result-date','.survey-result-link'].forEach((selector, i) => {
    notice.querySelector(selector).textContent = copy[i];
   });
