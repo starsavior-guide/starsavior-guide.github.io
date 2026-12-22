@@ -1,0 +1,425 @@
+StarSavior Community Survey • Player Satisfaction and Suggestions
+
+This unofficial survey is run by the StarSavior community on Arca Live. We welcome current and former players. Please answer based on the last 30 days or, if you’ve stopped playing, your last 30 days of play. Results and anonymized comments may be published on the channel and shared with StudioBside. Please leave out nicknames, UIDs and other personal information.
+
+* Required · All other questions are optional. For grids, select one answer per row.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+1. Player profile and play habits
+
+Q1 *  When did you start playing StarSavior?
+  ○ Early days of the Korean server
+  ○ Global launch and first Invasion Trace event (CounterSide crossover)
+  ○ May Bride Showdown (half-anniversary, bridal Carmen)
+  ○ Lost in Summer! (swimsuit Luna and Smile)
+  ○ The Witch’s Veil (Amora)
+  ○ Korean server’s first anniversary (Witch of Favor and Gille)
+  ○ Memoirs Awaiting the New Year (Lacy and Carnelia in formal dresses)
+  ○ Other (please specify) __________
+
+Q2 *  What is your account level?
+  ○ 300+
+  ○ 250–299
+  ○ 200–249
+  ○ 150–199
+  ○ 100–149
+  ○ <100
+
+Q3 *  Which game or genre have you played the longest? Choose the closest genre or enter the game or genre under Other.
+  ○ Character collection RPG
+  ○ Turn-based RPG
+  ○ Action RPG
+  ○ MMORPG
+  ○ Open-world RPG
+  ○ Raising sim
+  ○ Strategy or tactics sim
+  ○ MOBA / AOS
+  ○ FPS / TPS
+  ○ Roguelike or roguelite
+  ○ Rhythm
+  ○ Card or deck-building
+  ○ Casual or puzzle
+  ○ Other (please specify) __________
+
+Q4 *  How often do you play StarSavior now?
+  ○ Every day
+  ○ 4–6 days a week
+  ○ 1–3 days a week
+  ○ Irregularly
+  ○ I no longer play
+
+Q5 *  Which platform have you used most often?
+  ○ Android phone or tablet
+  ○ iPhone or iPad
+  ○ PC client
+  ○ Emulator on PC
+  ○ Other (please specify) __________
+
+Q6 *  On days you played, how much time did you spend playing on average?
+  ○ Under 10 min
+  ○ 10–30 min
+  ○ 30–60 min
+  ○ 1–2 hours
+  ○ 2 hours or more
+  ○ Not sure
+
+Q7 *  What are your main reasons for playing StarSavior? Choose up to two.
+  □ Appealing characters
+  □ Character progression
+  □ Combat
+  □ Story and worldbuilding
+  □ Competition
+  □ Collecting
+  □ Guild and community
+  □ Other (please specify) __________
+
+Q8 *  Have you ever stopped playing StarSavior?
+  ○ Yes → Q9
+  ○ No → Q11
+
+Q9 *  What led you to stop playing?
+
+Q10 *  What was the single deciding factor the last time you stopped playing?
+  ○ Too little content
+  ○ Repetitive tasks such as dailies
+  ○ Progression through Journey felt demanding
+  ○ Gear farming and upgrades felt demanding
+  ○ Pressure from Observation and spending
+  ○ Power gaps between Saviors
+  ○ Direction of updates
+  ○ Game management and communication
+  ○ Performance issues or bugs
+  ○ Lost interest
+  ○ Switched to another game
+  ○ Personal circumstances
+  ○ Other (please specify) __________
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+2. Overall satisfaction
+
+Q11 *  How satisfied are you with StarSavior overall right now?
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied
+
+Q12 *  How has your satisfaction changed since you first started playing?
+  ○ Much lower
+  ○ Lower
+  ○ Unchanged
+  ○ Higher
+  ○ Much higher
+
+Q13  What makes you satisfied or dissatisfied overall, or what has changed how you feel since you started?
+
+Q14 *  How likely are you to keep playing StarSavior?
+  ○ 1–5 (1 = Very unlikely, 5 = Very likely)
+
+Q15 *  How likely are you to recommend StarSavior to others?
+  ○ 0–10 (0 = Not at all likely, 10 = Extremely likely)
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+3. Game content
+
+Q16 *  How satisfied are you with each type of content?
+  • Main story
+  • Journey
+  • Cosmo Gate
+  • Guild Defense
+  • Events
+  • Operation (Normal)
+  • Operation (Hard)
+  • Overload Cube
+  • Gauntlet
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q17 *  How much of a burden is the number of sectors you need to clear in Operation?
+  ○ None
+  ○ Slight
+  ○ Moderate
+  ○ Heavy
+  ○ Very heavy
+  ○ Not interested / Not sure
+
+Q18 *  How difficult did you find each Operation mode?
+  • Operation (Normal)
+  • Operation (Hard)
+  ○ Very easy
+  ○ Easy
+  ○ Just right
+  ○ Hard
+  ○ Very hard
+  ○ Not interested / Not sure
+
+Q19 *  Which content are you most satisfied with? Choose up to two.
+  □ Main story
+  □ Journey
+  □ Cosmo Gate
+  □ Guild Defense
+  □ Events
+  □ Operation (Normal)
+  □ Operation (Hard)
+  □ Overload Cube
+  □ Gauntlet
+  □ None
+  □ Other (please specify) __________
+
+Q20  What do you like about your selections? Name each one and explain why.
+
+Q21 *  Which content most needs improvement? Choose up to two.
+  □ Main story
+  □ Journey
+  □ Cosmo Gate
+  □ Guild Defense
+  □ Events
+  □ Operation (Normal)
+  □ Operation (Hard)
+  □ Overload Cube
+  □ Gauntlet
+  □ None
+  □ Other (please specify) __________
+
+Q22 *  Why do your selections need urgent improvement? Give each name and reason. If none, write “None.”
+
+Q23 *  Is there enough content in the game right now?
+  1 Far from enough   /   2 Not enough   /   3 Adequate   /   4 Enough   /   5 More than enough
+
+Q24  What changes would you like to see in the game’s content?
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+4. Progression and resources
+
+Q25 *  How satisfied are you with each aspect of progression?
+  • Obtaining Saviors
+  • Leveling up and limit breaking Saviors
+  • Obtaining Arcana
+  • Leveling up and limit breaking Arcana
+  • Progression through Journey
+  • Gear farming
+  • Gear enhancement
+  • Time per Journey run
+  • Ease of repeating Journey
+  • Training success and failure rates
+  • Randomness of Journey events
+  • Difficulty of reaching your target stats in Journey
+  • Difficulty of obtaining gear sets
+  • Difficulty of getting the main stat you want
+  • How gear substats are enhanced
+  • Ease of organizing and dismantling gear
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q26  Which aspects of progression are you satisfied or dissatisfied with? Name each aspect and explain why.
+
+Q27 *  How satisfied are you with the current Special Potentials in Journey?
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q28  If you chose Dissatisfied or Very dissatisfied, what disappointed you? Feel free to give examples by name or effect.
+
+Q29 *  How satisfied are you with the variety of gear sets available?
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q30 *  How necessary are new gear sets?
+  ○ Completely unnecessary
+  ○ Unnecessary
+  ○ Neutral
+  ○ Necessary
+  ○ Very necessary
+  ○ Not interested / Not sure
+
+Q31  If you want new gear sets, what effects would you like? Mention any Saviors or situations you have in mind.
+
+Q32  Are there gear sets you don’t use? Name them, explain why and share any ideas for improving them.
+
+Q33 *  Do you get enough of each resource?
+  • Free Observation tickets
+  • Stamina
+  • Gold
+  • Savior level-up resources
+  • Other Savior upgrade materials (excluding level-up resources)
+  • Arcana upgrade materials
+  • Gear enhancement materials
+  1 Far from enough   /   2 Not enough   /   3 Adequate   /   4 Enough   /   5 More than enough
+
+Q34 *  How do you feel about the time and effort needed to build characters?
+  ○ Far too much
+  ○ Too much
+  ○ Just right
+  ○ Too little
+  ○ Far too little
+
+Q35  Why do you feel the resource supply is sufficient or insufficient, or the time and effort needed are appropriate or inappropriate? Name each item and explain.
+
+Q36 *  How much did you spend on StarSavior per month on average over the past three months? If you started more recently, use the time since you started. (KRW)
+  ○ ₩0
+  ○ ₩1–9,999
+  ○ ₩10,000–49,999
+  ○ ₩50,000–99,999
+  ○ ₩100,000–299,999
+  ○ ₩300,000–499,999
+  ○ ₩500,000–999,999
+  ○ ₩1,000,000+
+  ○ Prefer not to answer
+
+Q37 *  How do you plan to spend over the next three months compared with the past three?
+  ○ Spend more
+  ○ Spend about the same
+  ○ Spend less
+  ○ Stop spending
+  ○ Continue playing for free
+  ○ Undecided
+  ○ Prefer not to answer
+
+Q38 *  How satisfied are you with each aspect of Observation and paid offers?
+  • Savior Observation rates
+  • Arcana Observation rates
+  • Observations needed for a guaranteed Savior
+  • Observations needed for guaranteed Arcana
+  • Time between limited Observations
+  • Frequency of Savior reruns
+  • Frequency of Arcana reruns
+  • Cost of getting both a Savior and their signature Arcana
+  • Value of bundles for the price
+  • Monthly subscription benefits
+  • Pass rewards
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q39 *  How satisfied are you with the game’s current monetization model?
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied
+  Ratings 4–5 → Q40, 1–2 → Q41, 3 → Q42. After Q40 or Q41, continue to Q42.
+
+Q40  What specifically do you like about the current monetization model?
+
+Q41  What specifically do you dislike about the current monetization model?
+
+Q42  What most needs improvement in progression and resources?
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+5. Saviors and Arcana
+
+Q43 *  How satisfied are you with each of the following?
+  • Savior illustrations
+  • In-game models
+  • Combat and skill animations
+  • Character backgrounds and stories
+  • Voice acting
+  • Balance between Saviors
+  • Balance between Arcana
+  • Skin designs
+  • Frequency of skin releases
+  • Skin prices
+  • Variety of characters receiving skins
+  • Savior balance in PvE
+  • Savior balance in Gauntlet
+  • Usefulness of older Saviors
+  • Variety of viable team compositions
+  • How well Saviors work without their signature Arcana
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q44  Which aspects of Saviors and Arcana are you satisfied or dissatisfied with, and why?
+
+Q45 *  How do you feel about the pace of new Savior releases?
+  ○ Much too fast
+  ○ Too fast
+  ○ Just right
+  ○ Too slow
+  ○ Much too slow
+
+Q46 *  Are balance adjustments for existing Saviors sufficient?
+  1 Far from enough   /   2 Not enough   /   3 Adequate   /   4 Enough   /   5 More than enough
+
+Q47  What would you like to see improved about Saviors and Arcana?
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+6. Game management and communication
+
+Q48 *  How satisfied are you with each aspect of game management?
+  • Update frequency
+  • Amount of content per update
+  • Event design
+  • Event rewards
+  • Anniversary and special broadcasts
+  • Announcements and information sharing
+  • Communication between developers and players
+  • Handling of bugs and errors
+  • How player suggestions are acted on
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q49 *  Which aspects of game management and communication are you satisfied or dissatisfied with, and why?
+
+Q50 *  How much do you trust the direction the developers are taking the game?
+  ○ 1–5 (1 = Not at all, 5 = Completely)
+
+Q51 *  How much are you looking forward to future updates?
+  ○ 1–5 (1 = Not at all, 5 = Very much)
+
+Q52  What would you like to see improved in game management and communication?
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+7. Ease of use and technical performance
+
+Q53 *  How satisfied are you with each of the following?
+  • Interface and user experience
+  • Ease of accessing menus
+  • Time needed for daily tasks
+  • Ease of repeating content
+  • Loading speed
+  • Game optimization
+  • Stability
+  • Information available in-game
+  • Early tutorials on game systems
+  • Progression support for new players
+  • Progression support for returning players
+  • Opportunities to catch up with longtime players
+  • Ease of using gear presets
+  • Ease of using auto-battle
+  1 Very dissatisfied   /   2 Dissatisfied   /   3 Neutral   /   4 Satisfied   /   5 Very satisfied   /   Not interested / Not sure
+
+Q54  Which aspects of usability and performance are you satisfied or dissatisfied with, and why?
+
+Q55 *  How often do you run into inconveniences while playing?
+  ○ Very often
+  ○ Often
+  ○ Sometimes
+  ○ Rarely
+  ○ Never
+
+Q56  What convenience features or improvements would you like to see?
+
+━━━━━━━━━━━━━━━━━━━━━━━━
+8. Priorities and feedback
+
+Q57 *  Which areas of StarSavior should be improved first? Choose up to three.
+  □ Adding new content
+  □ Existing content (Operation, Gauntlet, Cosmo Gate, etc.)
+  □ Main story and worldbuilding
+  □ Savior and Arcana balance
+  □ Journey system
+  □ Gear farming and enhancement
+  □ Resource supply and progression demands
+  □ Observation and monetization
+  □ Skins and character content
+  □ Ease of use and repetitive gameplay
+  □ Optimization and bugs
+  □ Game management and communication
+  □ Other (please specify) __________
+
+Q58 *  Why should these areas come first? Name each one and explain why.
+
+Q59 *  What one thing are you most looking forward to in future updates?
+  ○ More main story
+  ○ Individual Savior stories and interactions
+  ○ New Journey scenarios
+  ○ Challenging PvE
+  ○ Content using multiple teams
+  ○ Cooperative guild content
+  ○ PvP
+  ○ Casual noncompetitive content
+  ○ Reruns and permanent access to past events
+  ○ Crossovers with other titles
+  ○ Improvements to existing content
+  ○ New Saviors and Arcana
+  ○ New skins
+  ○ Nothing in particular
+  ○ Other (please specify) __________
+
+Q60  What are you most satisfied with in StarSavior, or what would you like to keep as it is? Please explain why.
+
+Q61  Is there anything else you’d like to tell the StarSavior development team?
