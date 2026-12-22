@@ -13,6 +13,10 @@ function createSurveyNotice() {
    <div class="survey-intro" style="white-space:pre-line;word-break:normal;overflow-wrap:anywhere"></div>
    <div class="survey-info" style="margin-top:8px"></div>
    <a class="survey-form" style="display:inline-block;padding:10px 0;text-decoration:underline" href="https://forms.gle/YkUsiXQGw8DBKVZJ7" target="_blank" rel="noopener noreferrer"></a>
+   <div class="survey-interim" style="border:1px solid var(--line-strong);border-radius:8px;padding:12px;margin:6px 0 12px;background:var(--surface)">
+    <div class="survey-result-date" style="margin-bottom:4px;color:var(--muted)"></div>
+    <a class="survey-result-link" href="./survey/interim-2026-12-22.html" style="display:block;padding:6px 0;text-decoration:underline"></a>
+   </div>
    <div class="survey-files"></div>
    <div style="display:flex;flex-wrap:wrap;gap:0 16px">
     <a href="./survey/StarSavior_EN.txt" download lang="en" style="padding:8px 0">English</a>
@@ -27,27 +31,33 @@ function createSurveyNotice() {
    "이번 비공식 설문조사는 아카라이브 스타세이비어 채널에서 한국 커뮤니티 유저분들을 대상으로 시작했습니다. 설문을 진행하는 과정에서 해외 유저분들도 참여해 주셨습니다. 이를 계기로 더 많은 지역의 유저분들께서 어떤 점을 즐기고 계신지, 어떤 부분이 아쉬웠는지 폭넓게 듣고자 합니다.\n\n현재 게임을 즐기고 계신 분은 물론, 잠시 쉬고 계시거나 이미 게임을 그만두신 분도 환영합니다. 좋았던 점과 개선되었으면 하는 점을 부담 없이 들려주세요.\n\n설문 결과는 집계 후 아카라이브 스타세이비어 채널(한국 커뮤니티)과 이 가이드 사이트 두 곳에 공개할 예정입니다. 가능하면 주관식 의견도 원문을 최대한 살려 스튜디오비사이드에 전달하겠습니다. 참여 보상은 없으며, 개발사의 답변이나 개선 사항 반영은 보장되지 않습니다.\n\n설문은 익명이며 이메일 주소를 수집하지 않습니다. Google 로그인은 중복 응답 방지용입니다. 닉네임이나 UID 등 개인을 식별할 수 있는 정보는 적지 말아 주세요. 게임에 대한 비판은 자유롭게 작성하시되, 특정인을 향한 인신공격은 삼가 주세요.",
    '12월 31일 23시 59분까지 (한국 시간) · 총 8개 분야, 61문항 중 응답에 따라 일부 생략',
    '구글폼에서 설문 참여하기 ↗',
-   '문항 및 선택지 번역본 다운로드 (TXT)'
+   '문항 및 선택지 번역본 다운로드 (TXT)',
+   '12월 22일 21:17:17 기준 · 82명 응답 (한국 시간)',
+   '1차 중간 집계 결과 보기 (설문 요약 · 만족도 상세 · 주관식 종합)'
   ],
   en: [
    'Community survey',
    "We started this unofficial survey for the Korean StarSavior community on Arca Live. Some players from outside Korea have already joined in, and we’d love to hear from players in even more regions about what they enjoy and what could be better.\n\nWhether you’re still playing, taking a break or have moved on, we welcome your feedback.\n\nWe’ll publish the survey results both on the Korean StarSavior community channel on Arca Live and on this guide site so everyone can see what other players think. If possible, we’ll also share your comments with StudioBside, keeping your original wording wherever we can. There’s no participation reward, and we can’t guarantee a reply or changes to the game.\n\nThe survey is anonymous. We don’t collect email addresses. Google sign-in helps prevent duplicate responses. Please leave out nicknames, UIDs and other identifying details. Feel free to criticize the game, but please avoid personal attacks.",
    'Closes December 31 at 11:59 PM KST · 61 questions in 8 sections. Some are skipped based on your answers.',
    'Open the survey in Korean on Google Forms ↗',
-   'Download translated questions and answer choices (TXT)'
+   'Download translated questions and answer choices (TXT)',
+   'As of December 22, 21:17:17 KST · 82 responses',
+   'View interim survey results (Korean)'
   ],
   ja: [
    'アンケートのご案内',
    "この非公式アンケートは、当初、韓国のスターセイヴァーコミュニティの皆さんを対象に、Arca Liveのスターセイヴァーチャンネルで始めました。韓国以外の方からもご回答をいただいたことをきっかけに、より多くの地域の皆さんに、ゲームの好きなところや改善してほしい点を伺いたいと考えています。\n\n現在プレイ中の方も、しばらくお休みの方も、すでにプレイをやめた方も、ぜひ率直なご意見をお聞かせください。\n\nほかのプレイヤーの皆さんのご意見もご覧いただけるよう、アンケートの集計結果は韓国のコミュニティ「Arca Live」のスターセイヴァーチャンネルと当ガイドサイトの両方で公開します。可能であれば、自由記述の回答もできるだけ原文のままStudioBsideにお届けします。参加報酬はありません。また、開発元からの回答やゲームへの反映はお約束できません。\n\n回答は匿名で、メールアドレスは収集しません。Googleへのログインは重複回答を防ぐために必要です。ニックネームやUIDなど、個人を特定できる情報は記入しないでください。ゲームへの批判はご自由にお書きいただけますが、個人への攻撃はお控えください。",
    '12月31日23時59分まで（日本時間）・全8分野、61問。回答に応じて一部の質問は省略されます。',
    'Googleフォームで回答する（韓国語）↗',
-   '質問と選択肢の翻訳をダウンロード（TXT）'
+   '質問と選択肢の翻訳をダウンロード（TXT）',
+   '12月22日21:17:17時点・82件の回答（日本時間）',
+   '第1回中間集計結果を見る（韓国語）'
   ]
  };
  const select = document.getElementById('language-select');
  function renderSurvey() {
   const copy = messages[select?.value] || messages[document.documentElement.lang] || messages.ko;
-  ['strong','.survey-intro','.survey-info','.survey-form','.survey-files'].forEach((selector, i) => {
+  ['strong','.survey-intro','.survey-info','.survey-form','.survey-files','.survey-result-date','.survey-result-link'].forEach((selector, i) => {
    notice.querySelector(selector).textContent = copy[i];
   });
  }
