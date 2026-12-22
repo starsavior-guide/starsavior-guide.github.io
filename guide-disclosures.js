@@ -1,6 +1,9 @@
 function createSurveyNotice() {
  const notice = document.createElement('details');
  notice.id = 'community-survey';
+ notice.open = true;
+ notice.style.border = '3px solid #ef3038';
+ notice.style.boxShadow = '0 0 0 3px rgba(239, 48, 56, 0.16)';
  notice.innerHTML = `
   <summary>
    <img src="./images/guide-mascot.webp?v=20260915t1" alt="">
