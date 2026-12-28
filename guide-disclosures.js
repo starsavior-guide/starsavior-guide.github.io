@@ -39,7 +39,7 @@ function createSurveyNotice() {
    '12월 31일 23시 59분까지 (한국 시간) · 총 8개 분야, 61문항 중 응답에 따라 일부 생략',
    '구글폼에서 설문 참여하기 ↗',
    '문항 및 선택지 번역본 다운로드 (TXT)',
-   '12월 27일 02:17:49 기준 · 152명 응답 (한국 시간)',
+   '12월 28일 19:54:58 기준 · 159명 응답 (한국 시간)',
    '중간 집계 결과 보기 (전체 문항 응답 통계)'
   ],
   en: [
@@ -48,7 +48,7 @@ function createSurveyNotice() {
    'Closes December 31 at 11:59 PM KST · 61 questions in 8 sections. Some are skipped based on your answers.',
    'Open the survey in Korean on Google Forms ↗',
    'Download translated questions and answer choices (TXT)',
-   'As of December 27, 02:17:49 KST · 152 responses',
+   'As of December 28, 19:54:58 KST · 159 responses',
    'View interim results (all questions)'
   ],
   ja: [
@@ -57,7 +57,7 @@ function createSurveyNotice() {
    '12月31日23時59分まで（日本時間）・全8分野、61問。回答に応じて一部の質問は省略されます。',
    'Googleフォームで回答する（韓国語）↗',
    '質問と選択肢の翻訳をダウンロード（TXT）',
-   '12月27日02:17:49時点・152件の回答（日本時間）',
+   '12月28日19:54:58時点・159件の回答（日本時間）',
    '中間集計結果を見る（全設問）'
   ]
  };
