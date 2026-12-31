@@ -1247,6 +1247,10 @@
     });
 
     Object.assign(I18N_DATA.ui.en, {
+      "디펜더 추천 아르카나 갱신(12.31)": "Defender Arcana recommendations updated (12.31)",
+      "디펜더 루나를 제외한 모든 디펜더의 추천 장비·잠재력·아르카나 세팅을 갱신했습니다. 활용도가 낮아진 공격형 디펜더 세팅은 제외했습니다.": "Updated recommended equipment, Potential and Arcana builds for all Defenders except Luna. Removed offensive Defender builds due to their reduced usefulness.",
+      "카페 스트레가 세라 추가 및 추천 세팅 반영(12.31)": "Cafe Strega Sera added with recommended builds (12.31)",
+      "신규 구원자와 전용 아르카나 ‘아아… 실수해 버렸네?’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.": "Added the new Savior and her exclusive Arcana, Aah... My Mistake? Recommended equipment and Arcana builds and Journey choices have also been updated.",
       "나이트폴 이브 카넬리아 추가 및 추천 세팅 반영(12.17)": "Nightfall's Eve Carnelia added with recommended builds (12.17)",
       "신규 구원자와 전용 아르카나 ‘여명의 무도’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.": "Added the new Savior and her exclusive Arcana, Dance of Dawn. Recommended equipment and Arcana builds and Journey choices have also been updated.",
       "버터플라이 드림 레이시 밸런스 패치 반영(12.17)": "Butterfly Dream Lacy balance patch applied (12.17)",
@@ -1257,6 +1261,10 @@
       "서포터와 디펜더를 제외한 모든 구원자의 추천·대체 아르카나를 정리하고, 슬롯별로 확인할 수 있도록 개선했습니다.": "Updated the recommended and alternative Arcana for every Savior except Supporters and Defenders, with options organized by slot."
     });
     Object.assign(I18N_DATA.ui.ja, {
+      "디펜더 추천 아르카나 갱신(12.31)": "ディフェンダーのおすすめアルカナを更新 (12.31)",
+      "디펜더 루나를 제외한 모든 디펜더의 추천 장비·잠재력·아르카나 세팅을 갱신했습니다. 활용도가 낮아진 공격형 디펜더 세팅은 제외했습니다.": "ルナを除く全ディフェンダーのおすすめ装備・潜在力・アルカナ編成を更新しました。活用機会が減った攻撃型ディフェンダーの編成は削除しました。",
+      "카페 스트레가 세라 추가 및 추천 세팅 반영(12.31)": "カフェ・ストレガ セラ追加・おすすめセッティング反映 (12.31)",
+      "신규 구원자와 전용 아르카나 ‘아아… 실수해 버렸네?’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.": "新セイヴァーと専用アルカナ「ああ…間違えちゃった」を追加しました。おすすめ装備・アルカナ編成と旅程選択肢にも反映しました。",
       "나이트폴 이브 카넬리아 추가 및 추천 세팅 반영(12.17)": "ナイトフォール・イブ カネリア追加・おすすめセッティング反映 (12.17)",
       "신규 구원자와 전용 아르카나 ‘여명의 무도’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.": "新セイヴァーと専用アルカナ「暁の舞踏」を追加しました。おすすめ装備・アルカナ編成と旅程選択肢にも反映しました。",
       "버터플라이 드림 레이시 밸런스 패치 반영(12.17)": "バタフライ・ドリーム レイシーのバランス調整反映 (12.17)",
@@ -1270,6 +1278,8 @@
     const updateList = updateNotice?.querySelector(".site-update-list");
     if (updateList) {
       updateList.innerHTML = `
+        <li><strong>디펜더 추천 아르카나 갱신(12.31)</strong><br><span>디펜더 루나를 제외한 모든 디펜더의 추천 장비·잠재력·아르카나 세팅을 갱신했습니다. 활용도가 낮아진 공격형 디펜더 세팅은 제외했습니다.</span></li>
+        <li><strong>카페 스트레가 세라 추가 및 추천 세팅 반영(12.31)</strong><br><span>신규 구원자와 전용 아르카나 ‘아아… 실수해 버렸네?’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.</span></li>
         <li><strong>나이트폴 이브 카넬리아 추가 및 추천 세팅 반영(12.17)</strong><br><span>신규 구원자와 전용 아르카나 ‘여명의 무도’를 추가했습니다. 추천 장비·아르카나 세팅과 여정 선택지도 반영했습니다.</span></li>
         <li><strong>버터플라이 드림 레이시 밸런스 패치 반영(12.17)</strong><br><span>밸런스 패치에 맞춰 스킬 설명과 레벨별 강화 정보를 갱신했습니다.</span></li>
         <li><strong>사이트 UI 개선(12.13)</strong><br><span>첫 화면의 안내와 베로롱 TIP에 접기·펼치기 기능을 추가하고, 장비 및 아르카나 세팅을 한눈에 비교할 수 있도록 개선했습니다.</span></li>
