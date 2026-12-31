@@ -1184,16 +1184,37 @@
         if (part) node.textContent = part[currentLanguage] || part.ko;
       });
     };
+    Object.assign(I18N_DATA.ui.en, {
+      "은 고난이도 공허체를 상대할 때 넣는 걸 추천해!": " is recommended when facing high-difficulty Void Entities!",
+      "는 강인도를 높여 주기 때문에 코스모 게이트나 특정 상황에서는 매우 유용해!": " increase Toughness, making them very useful in Cosmo Gate or certain situations!",
+      "는 보호 아르카나라서 가능하면 사용하지 않는 걸 추천해. 여정이 어려워질 수 있어!": " is a Protection Arcana, so I recommend avoiding it if possible. It can make your Journey more difficult!"
+    });
+    Object.assign(I18N_DATA.ui.ja, {
+      "은 고난이도 공허체를 상대할 때 넣는 걸 추천해!": "は高難易度の虚空体に挑むときに編成するのがおすすめだよ！",
+      "는 강인도를 높여 주기 때문에 코스모 게이트나 특정 상황에서는 매우 유용해!": "は強靭度を高めてくれるので、コスモゲートや特定の状況でとても役立つよ！",
+      "는 보호 아르카나라서 가능하면 사용하지 않는 걸 추천해. 여정이 어려워질 수 있어!": "は保護のアルカナだから、できるだけ使用しないことをおすすめするよ。旅程が難しくなることがあるよ！"
+    });
+    const defenderTipCards = ["한여름밤의 하늘", "언더커버 캅", "본 투 비 와일드", "만족스러운 식사"]
+      .map((name, index) => ({ name, index: berorongTipCards.length + carneliaTipCards.length + index }));
+    const defenderTipMarkup = () => {
+      const [sky, cop, wild, meal] = defenderTipCards;
+      return `
+        <p>${berorongTipLink(sky.name, sky.index)}<span>은 고난이도 공허체를 상대할 때 넣는 걸 추천해!</span></p>
+        <p>부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!</p>
+        <p>${berorongTipLink(cop.name, cop.index)}, ${berorongTipLink(wild.name, wild.index)}<span>는 강인도를 높여 주기 때문에 코스모 게이트나 특정 상황에서는 매우 유용해!</span></p>
+        <p>${berorongTipLink(meal.name, meal.index)}<span>는 보호 아르카나라서 가능하면 사용하지 않는 걸 추천해. 여정이 어려워질 수 있어!</span></p>`;
+    };
     const beforeBerorongArcanaTip = createSaviorArcanaSettingMarkup;
     createSaviorArcanaSettingMarkup = function (savior, pveArcana, alternativeArcana) {
       const markup = beforeBerorongArcanaTip(savior, pveArcana, alternativeArcana);
-      if (!hasIndividualCasterArcanaBuild(savior?.id) && !hasIndividualStrikerArcanaBuild(savior?.id) && !hasIndividualAssassinArcanaBuild(savior?.id) && !hasIndividualRangerArcanaBuild(savior?.id)) return markup;
+      const isCommonDefender = savior?.className === "디펜더" && savior.id !== "white-pearl-luna";
+      if (!isCommonDefender && !hasIndividualCasterArcanaBuild(savior?.id) && !hasIndividualStrikerArcanaBuild(savior?.id) && !hasIndividualAssassinArcanaBuild(savior?.id) && !hasIndividualRangerArcanaBuild(savior?.id)) return markup;
       const namesFromSlots = (slots) => new Set((slots || []).flatMap((slot) => slot?.name ? String(slot.name).split(/\s+or\s+/i).map((name) => name.trim()) : []));
       const recommended = namesFromSlots(pveArcana);
       const alternatives = namesFromSlots(alternativeArcana);
       const visibleCards = berorongTipCards.map((name, index) => ({ name, index })).filter(({ name }) => !recommended.has(name) && alternatives.has(name));
       const isNightfallCarnelia = savior?.id === "carnelia-moon-striker";
-      const previewCards = isNightfallCarnelia ? [...visibleCards, ...carneliaTipCards] : visibleCards;
+      const previewCards = isCommonDefender ? defenderTipCards : isNightfallCarnelia ? [...visibleCards, ...carneliaTipCards] : visibleCards;
       const renderTipGroup = (indices, stat, description) => {
         const cards = visibleCards.filter(({ index }) => indices.includes(index));
         if (!cards.length) return "";
@@ -1216,6 +1237,7 @@
           </div>
           ${foldTip ? "" : tipHeader}
           <div class="berorong-tip-copy">
+            ${isCommonDefender ? defenderTipMarkup() : `
             <p>부족한 자리 대체 아르카나에 대해 설명해 줄게BERO!</p>
             ${renderTipGroup([0, 1], "는 속도", "를 높여 주기 때문에 대부분의 구원자에게 무난하게 사용할 수 있어.")}
             ${renderTipGroup([2], "은 치명타 확률과 생명력", "을 높여 줘서 공격 능력과 생존력을 함께 챙기기에 좋아.")}
@@ -1224,7 +1246,7 @@
               const card = visibleCards.find((item) => item.name === name);
               return card ? `<p>${berorongTipLink(name, card.index)}<span>${escapeHtml(description)}</span></p>` : "";
             }).join("")}
-            ${isNightfallCarnelia ? carneliaTipMarkup() : ""}
+            ${isNightfallCarnelia ? carneliaTipMarkup() : ""}`}
             <p>그 외의 아르카나는 클래스와 구원자의 특성에 따라 효율이 달라질 수 있어. 어떤 아르카나를 사용해야 할지 모르겠다면, 평소 이용하는 커뮤니티에 도움을 구하길 바라BERO!</p>
           </div>
         </${foldTip ? "details" : "aside"}>

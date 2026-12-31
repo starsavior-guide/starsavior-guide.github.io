@@ -1149,7 +1149,7 @@ const DEFENDER_COMMON_EQUIPMENT_SETS = Object.freeze({
 const DEFENDER_COMMON_ARCANA = Object.freeze({
   recommended: [
     { name: "조용한 휴식 시간", note: "" },
-    { name: "한여름밤의 하늘", note: "" },
+    { name: "스트라니스의 영애 or 한여름밤의 하늘", note: "" },
     { name: "아아… 실수해 버렸네?", note: "" },
     { name: "하얀 달의 온기는 햇빛처럼 or 완벽한 바니걸", note: "" },
     { name: "꽃들에게 죽음을", note: "" }
@@ -1157,7 +1157,7 @@ const DEFENDER_COMMON_ARCANA = Object.freeze({
   alternatives: [
     { name: "어느 한 기사의 맹세", note: "하얀 달의 온기는 햇빛처럼 대체" },
     { name: "만족스러운 식사", note: "아아… 실수해 버렸네? 대체" },
-    { name: "스트라니스의 영애 or 본 투 비 와일드 or 언더커버 캅", note: "특정 아르카나 부족 시 대체" }
+    { name: "본 투 비 와일드 or 언더커버 캅", note: "특정 아르카나 부족 시 대체" }
   ]
 });
 
