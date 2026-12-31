@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-17T05:21:03.594Z",
-  "arcanas": 87,
+  "built_at": "2026-12-31T04:43:14.310404+00:00",
+  "arcanas": 88,
   "journeys": 82,
-  "arcana_events": 221,
-  "variants": 615,
-  "referenced_assets": 245,
-  "included_assets": 245,
+  "arcana_events": 224,
+  "variants": 620,
+  "referenced_assets": 246,
+  "included_assets": 246,
   "missing_assets": [],
   "languages": [
     "ko",
@@ -14,6 +14,7 @@
   ],
   "source_match_except_image_extensions": false,
   "supplemental_sources": [
-    "https://ss.espr.gg/ko/database/arcanas/dance-of-dawn"
+    "https://ss.espr.gg/ko/database/arcanas/dance-of-dawn",
+    "https://ss.espr.gg/ko/database/arcanas/aah-my-mistake"
   ]
 }

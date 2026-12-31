@@ -37108,7 +37108,537 @@
       ],
       "source": "https://ss.espr.gg/ko/database/arcanas/dance-of-dawn",
       "capturedAt": "2026-12-17T04:24:41.322Z"
+    },
+    {
+      "id": 7300401,
+      "name": {
+        "ko": "아아… 실수해 버렸네?",
+        "en": "Aah... My Mistake?",
+        "ja": "ああ…間違えちゃった"
+      },
+      "character": {
+        "ko": "세라",
+        "en": "Sera",
+        "ja": "セラ"
+      },
+      "rarity": "SSR",
+      "mainStat": {
+        "ko": "체력",
+        "en": "Vitality",
+        "ja": "体力"
+      },
+      "assists": [
+        {
+          "ko": "강인도",
+          "en": "Toughness",
+          "ja": "強靭度"
+        },
+        {
+          "ko": "디펜더",
+          "en": "Defender",
+          "ja": "ディフェンダー"
+        }
+      ],
+      "image": "./data/arcana-assets/cards/7300401.webp",
+      "mainStatIcon": "./data/arcana-assets/status/health.webp",
+      "specialPotentialId": null,
+      "uniqueEffect": {
+        "name": {
+          "ko": "달콤한 꾸중",
+          "en": "Sweet Scolding",
+          "ja": "甘いお叱り"
+        },
+        "description": {
+          "ko": "인연 포인트 30 이상이면 추가 체력 능력치 획득 +2",
+          "en": "At 30 or more Bond Points, additional Vitality gain +2",
+          "ja": "絆ポイント30以上で追加体力獲得+2"
+        },
+        "unlockLevel": 35
+      },
+      "effects": {
+        "journeyStart": [
+          {
+            "unlockLevel": 20,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "인연 포인트 증가",
+              "en": "Bond Points Gain",
+              "ja": "絆ポイント増加"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "34": {
+                "value": 11,
+                "display": "11"
+              },
+              "35": {
+                "value": 12,
+                "display": "12"
+              },
+              "40": {
+                "value": 13,
+                "display": "13"
+              },
+              "45": {
+                "value": 14,
+                "display": "14"
+              },
+              "50": {
+                "value": 15,
+                "display": "15"
+              }
+            }
+          }
+        ],
+        "training": [
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "훈련 효과 상승",
+              "en": "Training Effectiveness",
+              "ja": "トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "1": {
+                "value": 1000,
+                "display": "10%"
+              },
+              "34": {
+                "value": 1528,
+                "display": "15.28%"
+              },
+              "35": {
+                "value": 1544,
+                "display": "15.44%"
+              },
+              "40": {
+                "value": 1624,
+                "display": "16.24%"
+              },
+              "45": {
+                "value": 1704,
+                "display": "17.04%"
+              },
+              "50": {
+                "value": 1784,
+                "display": "17.84%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 5,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "컨디션 효과 상승",
+              "en": "Condition Effect Increase",
+              "ja": "コンディション効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "34": {
+                "value": 496,
+                "display": "4.96%"
+              },
+              "35": {
+                "value": 510,
+                "display": "5.1%"
+              },
+              "40": {
+                "value": 538,
+                "display": "5.38%"
+              },
+              "45": {
+                "value": 580,
+                "display": "5.8%"
+              },
+              "50": {
+                "value": 608,
+                "display": "6.08%"
+              }
+            }
+          },
+          {
+            "unlockLevel": 15,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "추가 잠재력 포인트 획득",
+              "en": "Additional Potential Points",
+              "ja": "追加潜在力ポイントの獲得"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "34": {
+                "value": 2,
+                "display": "2"
+              },
+              "35": {
+                "value": 3,
+                "display": "3"
+              },
+              "40": {
+                "value": 3,
+                "display": "3"
+              },
+              "45": {
+                "value": 4,
+                "display": "4"
+              },
+              "50": {
+                "value": 4,
+                "display": "4"
+              }
+            }
+          }
+        ],
+        "telepathy": [
+          {
+            "unlockLevel": 35,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "감응 훈련 발생 확률 상승",
+              "en": "Sensory Training Chance",
+              "ja": "感応トレーニングの発生率の上昇"
+            },
+            "isRate": false,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "35": {
+                "value": 95,
+                "display": "95"
+              },
+              "40": {
+                "value": 190,
+                "display": "190"
+              },
+              "45": {
+                "value": 285,
+                "display": "285"
+              },
+              "50": {
+                "value": 380,
+                "display": "380"
+              }
+            }
+          },
+          {
+            "unlockLevel": 1,
+            "promotePerLevel": 1,
+            "valueType": {
+              "ko": "초감응 훈련 효과 상승",
+              "en": "Super Sensory Training Effectiveness",
+              "ja": "超感応トレーニングの効果上昇"
+            },
+            "isRate": true,
+            "valueInt": 0,
+            "valueRate": 0,
+            "valueIntPerPromote": 0,
+            "valueRatePerPromote": 0,
+            "values": {
+              "1": {
+                "value": 1600,
+                "display": "16%"
+              },
+              "34": {
+                "value": 2458,
+                "display": "24.58%"
+              },
+              "35": {
+                "value": 2484,
+                "display": "24.84%"
+              },
+              "40": {
+                "value": 2614,
+                "display": "26.14%"
+              },
+              "45": {
+                "value": 2744,
+                "display": "27.44%"
+              },
+              "50": {
+                "value": 2874,
+                "display": "28.74%"
+              }
+            }
+          }
+        ],
+        "supportQuest": []
+      },
+      "events": [
+        {
+          "id": 730040101,
+          "name": {
+            "ko": "죄송하지만, 제가 더 죄송합니다.",
+            "en": "I'm Sorry, but I'm Sorrier",
+            "ja": "すみませんが、私のほうこそすみません"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "세라가 잘못했다고 한다.",
+                "en": "Say it was Sera's fault.",
+                "ja": "セラが悪いと言う。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 10,
+                    "max": 10,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_CONDITION",
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            },
+            {
+              "name": {
+                "ko": "엘리사가 잘못했다고 한다.",
+                "en": "Say it was Elisa's fault.",
+                "ja": "エリサが悪いと言う。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_PROTECT",
+                    "statName": {
+                      "ko": "보호",
+                      "en": "Protection",
+                      "ja": "保護"
+                    },
+                    "icon": "./data/arcana-assets/status/protect.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_CONDITION",
+                    "min": 1,
+                    "max": 1
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "id": 730040102,
+          "name": {
+            "ko": "알려주세요, 스승님!",
+            "en": "Take Me as Your Pupil!",
+            "ja": "教えて、お師匠様！"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "",
+                "en": "",
+                "ja": ""
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 8,
+                    "max": 8,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21007
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        },
+        {
+          "id": 730040103,
+          "name": {
+            "ko": "실수는 계획대로",
+            "en": "Mistakes, as Planned",
+            "ja": "失敗は計画どおり"
+          },
+          "choices": [
+            {
+              "name": {
+                "ko": "안 봤다고 말한다.",
+                "en": "Say you didn't look.",
+                "ja": "見ていないと言う。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 15,
+                    "max": 15,
+                    "rewardStat": "JST_FOCUS",
+                    "statName": {
+                      "ko": "집중",
+                      "en": "Focus",
+                      "ja": "集中"
+                    },
+                    "icon": "./data/arcana-assets/status/focus.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_PROTECT",
+                    "statName": {
+                      "ko": "보호",
+                      "en": "Protection",
+                      "ja": "保護"
+                    },
+                    "icon": "./data/arcana-assets/status/protect.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 22007
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 30004
+                  }
+                ]
+              ],
+              "failureRewards": []
+            },
+            {
+              "name": {
+                "ko": "조금 봤다고 말한다.",
+                "en": "Say you looked a little.",
+                "ja": "少し見たと言う。"
+              },
+              "successRewards": [
+                [
+                  {
+                    "type": "RT_STAT",
+                    "min": 12,
+                    "max": 12,
+                    "rewardStat": "JST_HEALTH",
+                    "statName": {
+                      "ko": "체력",
+                      "en": "Vitality",
+                      "ja": "体力"
+                    },
+                    "icon": "./data/arcana-assets/status/health.webp"
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_STAMINA",
+                    "min": 10,
+                    "max": 10
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 30004
+                  }
+                ],
+                [
+                  {
+                    "type": "RT_SE_POTEN",
+                    "rewardId": 21002
+                  }
+                ]
+              ],
+              "failureRewards": []
+            }
+          ]
+        }
+      ],
+      "source": "https://ss.espr.gg/ko/database/arcanas/aah-my-mistake",
+      "capturedAt": "2026-12-31T04:43:14.310404+00:00"
     }
   ],
-  "lastNewSyncAt": "2026-12-17T04:24:41.322Z"
+  "lastNewSyncAt": "2026-12-31T04:43:14.310404+00:00"
 }

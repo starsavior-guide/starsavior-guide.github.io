@@ -52566,7 +52566,902 @@
       "blossomSkills": [],
       "source": "https://ss.espr.gg/ko/database/characters/carnelia-moon-striker",
       "capturedAt": "2026-12-17T04:24:41.322Z"
+    },
+    {
+      "id": 3004,
+      "rank": "SSR",
+      "name": {
+        "ko": "세라",
+        "en": "Sera",
+        "ja": "セラ"
+      },
+      "title": {
+        "ko": "카페 스트레가",
+        "en": "Cafe Strega",
+        "ja": "カフェ・ストレガ"
+      },
+      "description": {
+        "ko": "헤이즐과 카페 스트레가에서 일한다. 엉뚱하고 멍한 성격이며 고통을 즐기는 독특한 취향이 있다.",
+        "en": "Hazel’s eccentric coworker at Cafe Strega; rather absent-minded, with a peculiar fondness for pain.",
+        "ja": "カフェ・ストレガでヘーゼルと働く。ぼんやりした風変わりな性格で、苦痛を好む独特な嗜好を持つ。"
+      },
+      "resonancePotentials": [
+        {
+          "step": 3,
+          "unlockLevel": 60,
+          "id": 20002,
+          "strId": "POTEN_PASSIVE_0002",
+          "name": {
+            "ko": "생명의 감각",
+            "en": "Sense of Life",
+            "ja": "生命の感覚"
+          },
+          "description": {
+            "ko": "최대 생명력이 일정 비율만큼 소폭 증가합니다.",
+            "en": "Slightly increases self Max HP by a certain percentage.",
+            "ja": "最大HPが一定割合だけわずかに上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/sense-of-life.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        },
+        {
+          "step": 6,
+          "unlockLevel": 120,
+          "id": 20007,
+          "strId": "POTEN_PASSIVE_0007",
+          "name": {
+            "ko": "집중의 감각",
+            "en": "Sense of Focus",
+            "ja": "集中の感覚"
+          },
+          "description": {
+            "ko": "효과 적중이 일정 비율만큼 소폭 증가합니다.",
+            "en": "Slightly increases self Effect Hit by a certain percentage.",
+            "ja": "効果命中が一定割合だけわずかに上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/sense-of-focus.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        },
+        {
+          "step": 10,
+          "unlockLevel": 200,
+          "id": 21002,
+          "strId": "POTEN_PASSIVE_1002",
+          "name": {
+            "ko": "생명의 솜씨",
+            "en": "Skill of Life",
+            "ja": "生命の腕前"
+          },
+          "description": {
+            "ko": "최대 생명력이 2% 증가합니다.",
+            "en": "Increases Max HP by 2%.",
+            "ja": "最大HPが2%上がる。"
+          },
+          "icon": "./data/savior-skill-assets/potentials/skill-of-life.webp",
+          "background": "./data/savior-skill-assets/potentials/normal.webp"
+        }
+      ],
+      "skills": [
+        {
+          "id": 30044,
+          "type": 0,
+          "target": "NSTT_INVALID",
+          "cooltime": 0,
+          "baseCooltime": 0,
+          "break": 0,
+          "nova": 0,
+          "name": {
+            "ko": "고통의 희열",
+            "en": "Sweet Agony",
+            "ja": "苦痛の喜悦"
+          },
+          "novaDescription": {
+            "ko": "",
+            "en": "",
+            "ja": ""
+          },
+          "icon": "./data/savior-skill-assets/skills/3004_0-espr.webp",
+          "buffs": [
+            {
+              "strId": "BI_STREGA_FIRSTDOLL_2",
+              "name": {
+                "ko": "수상한 빈틈(해제불가)",
+                "en": "Suspicious Opening (Undispellable)",
+                "ja": "怪しい隙(解除不可)"
+              },
+              "description": {
+                "ko": "스택당 피해량이 2% 증가하며 최대 50회 중첩됩니다.",
+                "en": "Damage increases by 2% per stack, up to 50 stacks.",
+                "ja": "1スタックにつきダメージが2%上昇（最大50）。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_STREGA_FIRSTDOLL_2.webp"
+            },
+            {
+              "id": 10003,
+              "strId": "BI_ADJUSTTYPE_RESOURCE_STAR",
+              "name": {
+                "ko": "도약",
+                "en": "Leap",
+                "ja": "跳躍"
+              },
+              "description": {
+                "ko": "달 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Moon Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "月属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_STAR.webp"
+            },
+            {
+              "id": 1038,
+              "strId": "BI_BARRIER",
+              "name": {
+                "ko": "보호막",
+                "en": "Barrier",
+                "ja": "バリア"
+              },
+              "description": {
+                "ko": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+                "en": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+                "ja": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_BARRIER.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "피격 시 수상한 빈틈(해제불가) 1스택과 도약 1스택을 얻습니다. 단일 공격에 맞으면 수상한 빈틈(해제불가) 4스택을 추가로 얻습니다. 턴 시작 시 도약이 최대 중첩이면 최대 생명력의 5%에 해당하는 보호막을 2턴간 얻고 모든 스킬 쿨타임을 1턴 줄인 뒤 도약을 모두 소거합니다.",
+                "en": "When hit, gain 1 Suspicious Opening (Undispellable) and 1 Leap stack; single-target hits grant 4 extra Suspicious Opening stacks. At turn start with full Leap stacks, gain a Barrier equal to 5% of Max HP for 2 turns, reduce all skill cooldowns by 1 turn, and consume all Leap stacks.",
+                "ja": "被弾時、怪しい隙(解除不可)と跳躍を各1スタック獲得。単体攻撃を受けると怪しい隙(解除不可)を追加で4つ獲得。ターン開始時に跳躍が最大なら、最大HPの5%のバリアを2ターン得て全スキルのクールタイムを1ターン短縮し、跳躍を全て消去する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "최대 생명력이 5% 증가합니다. 피격 시 수상한 빈틈(해제불가) 1스택과 도약 1스택을 얻습니다. 단일 공격에 맞으면 수상한 빈틈(해제불가) 4스택을 추가로 얻습니다. 턴 시작 시 도약이 최대 중첩이면 최대 생명력의 5%에 해당하는 보호막을 2턴간 얻고 모든 스킬 쿨타임을 1턴 줄인 뒤 도약을 모두 소거합니다.",
+                "en": "Max HP +5%. When hit, gain 1 Suspicious Opening (Undispellable) and 1 Leap stack; single-target hits grant 4 extra Suspicious Opening stacks. At turn start with full Leap stacks, gain a Barrier equal to 5% of Max HP for 2 turns, reduce all skill cooldowns by 1 turn, and consume all Leap stacks.",
+                "ja": "最大HPが5%上昇。被弾時、怪しい隙(解除不可)と跳躍を各1スタック獲得。単体攻撃を受けると怪しい隙(解除不可)を追加で4つ獲得。ターン開始時に跳躍が最大なら、最大HPの5%のバリアを2ターン得て全スキルのクールタイムを1ターン短縮し、跳躍を全て消去する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "hp_rate",
+                  "value": 500
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "최대 생명력이 10% 증가합니다. 피격 시 수상한 빈틈(해제불가) 1스택과 도약 1스택을 얻습니다. 단일 공격에 맞으면 수상한 빈틈(해제불가) 4스택을 추가로 얻습니다. 턴 시작 시 도약이 최대 중첩이면 최대 생명력의 10%에 해당하는 보호막을 2턴간 얻고 모든 스킬 쿨타임을 1턴 줄인 뒤 도약을 모두 소거합니다.",
+                "en": "Max HP +10%. When hit, gain 1 Suspicious Opening (Undispellable) and 1 Leap stack; single-target hits grant 4 extra Suspicious Opening stacks. At turn start with full Leap stacks, gain a Barrier equal to 10% of Max HP for 2 turns, reduce all skill cooldowns by 1 turn, and consume all Leap stacks.",
+                "ja": "最大HPが10%上昇。被弾時、怪しい隙(解除不可)と跳躍を各1スタック獲得。単体攻撃を受けると怪しい隙(解除不可)を追加で4つ獲得。ターン開始時に跳躍が最大なら、最大HPの10%のバリアを2ターン得て全スキルのクールタイムを1ターン短縮し、跳躍を全て消去する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "hp_rate",
+                  "value": 1000
+                }
+              ]
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "최대 생명력이 15% 증가합니다. 피격 시 수상한 빈틈(해제불가) 1스택과 도약 1스택을 얻습니다. 단일 공격에 맞으면 수상한 빈틈(해제불가) 4스택을 추가로 얻습니다. 턴 시작 시 도약이 최대 중첩이면 최대 생명력의 15%에 해당하는 보호막을 2턴간 얻고 모든 스킬 쿨타임을 1턴 줄인 뒤 도약을 모두 소거합니다.",
+                "en": "Max HP +15%. When hit, gain 1 Suspicious Opening (Undispellable) and 1 Leap stack; single-target hits grant 4 extra Suspicious Opening stacks. At turn start with full Leap stacks, gain a Barrier equal to 15% of Max HP for 2 turns, reduce all skill cooldowns by 1 turn, and consume all Leap stacks.",
+                "ja": "最大HPが15%上昇。被弾時、怪しい隙(解除不可)と跳躍を各1スタック獲得。単体攻撃を受けると怪しい隙(解除不可)を追加で4つ獲得。ターン開始時に跳躍が最大なら、最大HPの15%のバリアを2ターン得て全スキルのクールタイムを1ターン短縮し、跳躍を全て消去する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": [],
+              "stats": [
+                {
+                  "type": "hp_rate",
+                  "value": 1500
+                }
+              ]
+            }
+          ],
+          "levelSummaries": [
+            {
+              "level": 1,
+              "description": {
+                "ko": "보호막 최대 생명력의 5%",
+                "en": "Barrier: 5% of Max HP",
+                "ja": "バリア：最大HPの5%"
+              }
+            },
+            {
+              "level": 2,
+              "description": {
+                "ko": "최대 생명력 +5% · 보호막 최대 생명력의 5%",
+                "en": "Max HP +5% · Barrier: 5% of Max HP",
+                "ja": "最大HP+5%・バリア：最大HPの5%"
+              }
+            },
+            {
+              "level": 3,
+              "description": {
+                "ko": "최대 생명력 +10% · 보호막 최대 생명력의 10%",
+                "en": "Max HP +10% · Barrier: 10% of Max HP",
+                "ja": "最大HP+10%・バリア：最大HPの10%"
+              }
+            },
+            {
+              "level": 4,
+              "description": {
+                "ko": "최대 생명력 +15% · 보호막 최대 생명력의 15%",
+                "en": "Max HP +15% · Barrier: 15% of Max HP",
+                "ja": "最大HP+15%・バリア：最大HPの15%"
+              }
+            }
+          ]
+        },
+        {
+          "id": 30041,
+          "type": 1,
+          "target": "NSTT_ENEMY_ONE",
+          "cooltime": 0,
+          "baseCooltime": 0,
+          "break": 0,
+          "nova": 0,
+          "name": {
+            "ko": "주문하신 음료입니다",
+            "en": "Here's Your Drink",
+            "ja": "ご注文の飲み物になります"
+          },
+          "novaDescription": {
+            "ko": "타격 시 일시적으로 강인도 고정 피해가 1 증가하고, 타격 후 적에게 100% 확률로 1턴간 공격력 감소를 부여합니다.",
+            "en": "On attack, fixed Toughness damage temporarily increases by 1; after the hit, inflicts ATK Down for 1 turn with a 100% chance.",
+            "ja": "攻撃時、一時的に強靭度固定ダメージが1上昇し、攻撃後100%の確率で敵に攻撃力ダウンを1ターン付与する。"
+          },
+          "icon": "./data/savior-skill-assets/skills/3004_1-espr.webp",
+          "buffs": [
+            {
+              "id": 10003,
+              "strId": "BI_ADJUSTTYPE_RESOURCE_STAR",
+              "name": {
+                "ko": "도약",
+                "en": "Leap",
+                "ja": "跳躍"
+              },
+              "description": {
+                "ko": "달 속성 유닛에게 주는 피해량이 1% 증가합니다. 최대 5스택까지 적용됩니다. 부스트 효과는 강화/약화 효과와 무관하게 독립적으로 적용됩니다.",
+                "en": "Damage dealt to Moon Attribute units increases by 1%. Applies up to 5 stacks. This boost applies independently of buffs and debuffs.",
+                "ja": "月属性ユニットへの与ダメージが1%アップ。最大5スタックまで適用される。ブースト効果は強化/弱体化に関係なく、独立して適用される。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ADJUSTTYPE_RESOURCE_STAR.webp"
+            },
+            {
+              "id": 1501,
+              "strId": "BI_ATTACK_DECREASE",
+              "name": {
+                "ko": "공격력 감소",
+                "en": "ATK Down",
+                "ja": "攻撃力ダウン"
+              },
+              "description": {
+                "ko": "공격력이 30% 감소합니다.",
+                "en": "Decreases ATK by 30%.",
+                "ja": "攻撃力が30%減少します。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ATTACK_DECREASE.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "Damage increases by 1%",
+                "ja": "ダメージ1%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "Damage increases by 1%",
+                "ja": "ダメージ1%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "Damage increases by 1%",
+                "ja": "ダメージ1%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "Damage increases by 1%",
+                "ja": "ダメージ1%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "적 하나를 공격하고 도약 1스택을 얻습니다. 피해량은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks one enemy and gains 1 Leap stack. Damage scales with own Max HP.",
+                "ja": "敵単体を攻撃し、跳躍を1つ獲得する。ダメージは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "Damage increases by 3%",
+                "ja": "ダメージ3%増加"
+              },
+              "barriers": []
+            }
+          ]
+        },
+        {
+          "id": 30042,
+          "type": 2,
+          "target": "NSTT_ENEMY_ALL",
+          "cooltime": 4,
+          "baseCooltime": 5,
+          "break": 0,
+          "nova": 1,
+          "name": {
+            "ko": "오늘의 스페셜 메뉴",
+            "en": "Daily Special",
+            "ja": "今日のスペシャルメニュー"
+          },
+          "novaDescription": {
+            "ko": "타격 시 일시적으로 자신의 강인도 고정 피해가 1 증가합니다.",
+            "en": "On attack, temporarily deals 1 additional fixed Toughness damage.",
+            "ja": "攻撃時、一時的に強靭度固定ダメージが1上昇する。"
+          },
+          "icon": "./data/savior-skill-assets/skills/3004_2-espr.webp",
+          "buffs": [
+            {
+              "id": 1038,
+              "strId": "BI_BARRIER",
+              "name": {
+                "ko": "보호막",
+                "en": "Barrier",
+                "ja": "バリア"
+              },
+              "description": {
+                "ko": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+                "en": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+                "ja": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_BARRIER.webp"
+            },
+            {
+              "strId": "BI_STREGA_FIRSTDOLL_2",
+              "name": {
+                "ko": "수상한 빈틈(해제불가)",
+                "en": "Suspicious Opening (Undispellable)",
+                "ja": "怪しい隙(解除不可)"
+              },
+              "description": {
+                "ko": "스택당 피해량이 2% 증가하며 최대 50회 중첩됩니다.",
+                "en": "Damage increases by 2% per stack, up to 50 stacks.",
+                "ja": "1スタックにつきダメージが2%上昇（最大50）。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_STREGA_FIRSTDOLL_2.webp"
+            },
+            {
+              "id": 1501,
+              "strId": "BI_ATTACK_DECREASE",
+              "name": {
+                "ko": "공격력 감소",
+                "en": "ATK Down",
+                "ja": "攻撃力ダウン"
+              },
+              "description": {
+                "ko": "공격력이 30% 감소합니다.",
+                "en": "Decreases ATK by 30%.",
+                "ja": "攻撃力が30%減少します。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_ATTACK_DECREASE.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 75% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 75% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に75%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 75% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 75% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に75%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 1% 증가",
+                "en": "Damage increases by 1%",
+                "ja": "ダメージ1%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 75% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 75% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に75%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 85% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 85% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に85%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "공격력 감소 발생 확률 10% 증가",
+                "en": "ATK Down chance increases by 10%",
+                "ja": "攻撃力ダウン付与確率10%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 85% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 85% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に85%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 85% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 85% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に85%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "쿨타임 1턴 감소",
+                "en": "Cooldown reduced by 1 turn",
+                "ja": "クールタイム1ターン減少"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 85% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 85% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に85%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 100% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 100% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に100%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "공격력 감소 발생 확률 15% 증가",
+                "en": "ATK Down chance increases by 15%",
+                "ja": "攻撃力ダウン付与確率15%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 100% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 100% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に100%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "Damage increases by 3%",
+                "ja": "ダメージ3%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "적 전체를 공격하고 아군 전체에게 2턴간 보호막을 부여합니다. 자신은 수상한 빈틈(해제불가) 3스택을 얻고, 적 전체에게 100% 확률로 2턴간 공격력 감소를 부여합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Attacks all enemies, grants all allies Barrier for 2 turns, and gains 3 Suspicious Opening (Undispellable) stacks. Has a 100% chance to inflict ATK Down on all enemies for 2 turns. Damage and Barrier scale with own Max HP.",
+                "ja": "敵全体を攻撃し、味方全体に2ターンのバリアを付与。自身に怪しい隙(解除不可)を3つ付与し、敵全体に100%の確率で攻撃力ダウンを2ターン付与する。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 5% 증가",
+                "en": "Damage increases by 5%",
+                "ja": "ダメージ5%増加"
+              },
+              "barriers": []
+            }
+          ]
+        },
+        {
+          "id": 30043,
+          "type": 3,
+          "target": "NSTT_MYSELF",
+          "cooltime": 2,
+          "baseCooltime": 2,
+          "break": 0,
+          "nova": 1,
+          "name": {
+            "ko": "혼나기 딱 좋은 날",
+            "en": "A Fine Scolding",
+            "ja": "叱り日和"
+          },
+          "novaDescription": {
+            "ko": "스킬 사용 후 자신의 강인도를 1 회복합니다.",
+            "en": "Recovers 1 Toughness after using the skill.",
+            "ja": "スキル使用後、自身の強靭度を1回復する。"
+          },
+          "icon": "./data/savior-skill-assets/skills/3004_3-espr.webp",
+          "buffs": [
+            {
+              "strId": "BI_STREGA_FIRSTDOLL_1",
+              "name": {
+                "ko": "남다른 취향(해제불가)",
+                "en": "Peculiar Tastes (Undispellable)",
+                "ja": "変わった嗜好(解除不可)"
+              },
+              "description": {
+                "ko": "해제되면 여흥은 여기까지가 혼나기 딱 좋은 날로 돌아가고 해당 스킬의 쿨타임이 최대가 됩니다. 강화 불가 효과의 영향을 받지 않습니다.",
+                "en": "When removed, Fun’s Over reverts to A Fine Scolding with its cooldown set to maximum. Unaffected by buff prevention.",
+                "ja": "解除時、余興はここまでが叱り日和へ戻り、クールタイムが最大になる。強化不可の影響を受けない。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_STREGA_FIRSTDOLL_1.webp"
+            },
+            {
+              "id": 1038,
+              "strId": "BI_BARRIER",
+              "name": {
+                "ko": "보호막",
+                "en": "Barrier",
+                "ja": "バリア"
+              },
+              "description": {
+                "ko": "피해를 받을 때 생명력을 대신해 정해진 수치만큼 피해를 흡수합니다.",
+                "en": "Absorbs a fixed amount of damage instead of losing HP when taking damage.",
+                "ja": "ダメージを受ける際、HPの代わりに一定分のダメージを吸収する。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_BARRIER.webp"
+            },
+            {
+              "id": 1515,
+              "strId": "BI_AGGRO",
+              "name": {
+                "ko": "도발",
+                "en": "Taunt",
+                "ja": "挑発"
+              },
+              "description": {
+                "ko": "턴 시작 시 도발한 시전자에게 강제로 기본기를 사용합니다.",
+                "en": "Forcibly uses a Basic Skill on the unit that inflicted Taunt at the start of the turn.",
+                "ja": "ターン開始時、挑発した発動者に強制的に基本スキルを使用する。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_AGGRO.webp"
+            },
+            {
+              "id": 1003,
+              "strId": "BI_DEFENSE_INCREASE",
+              "name": {
+                "ko": "방어력 증가",
+                "en": "DEF Up",
+                "ja": "防御力アップ"
+              },
+              "description": {
+                "ko": "방어력이 30% 증가합니다.",
+                "en": "Increases DEF by 30%.",
+                "ja": "防御力が30%上がる。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_DEFENSE_INCREASE.webp"
+            },
+            {
+              "strId": "BI_STREGA_FIRSTDOLL_2",
+              "name": {
+                "ko": "수상한 빈틈(해제불가)",
+                "en": "Suspicious Opening (Undispellable)",
+                "ja": "怪しい隙(解除不可)"
+              },
+              "description": {
+                "ko": "스택당 피해량이 2% 증가하며 최대 50회 중첩됩니다.",
+                "en": "Damage increases by 2% per stack, up to 50 stacks.",
+                "ja": "1スタックにつきダメージが2%上昇（最大50）。"
+              },
+              "icon": "./data/savior-skill-assets/buffs/BI_STREGA_FIRSTDOLL_2.webp"
+            }
+          ],
+          "levels": [
+            {
+              "level": 1,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "기본 효과",
+                "en": "Base Effect",
+                "ja": "基本効果"
+              },
+              "barriers": []
+            },
+            {
+              "level": 2,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "보호막 1% 증가",
+                "en": "Barrier increases by 1%",
+                "ja": "バリア1%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 3,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "보호막 1% 증가",
+                "en": "Barrier increases by 1%",
+                "ja": "バリア1%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 4,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 5,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 2% 증가",
+                "en": "Damage increases by 2%",
+                "ja": "ダメージ2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 6,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "보호막 2% 증가",
+                "en": "Barrier increases by 2%",
+                "ja": "バリア2%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 7,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "Damage increases by 3%",
+                "ja": "ダメージ3%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 8,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "보호막 3% 증가",
+                "en": "Barrier increases by 3%",
+                "ja": "バリア3%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 9,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "피해량 3% 증가",
+                "en": "Damage increases by 3%",
+                "ja": "ダメージ3%増加"
+              },
+              "barriers": []
+            },
+            {
+              "level": 10,
+              "skillDescription": {
+                "ko": "자신의 강인도를 3 회복하고 3턴간 보호막 및 남다른 취향(해제불가)을 얻습니다. 적 전체를 75% 확률로 1턴간 도발한 뒤 스킬이 여흥은 여기까지로 변경됩니다. 보호막은 최대 생명력에 비례합니다. 여흥은 여기까지: 남다른 취향(해제불가) 상태에서 피격되면 발동합니다. 아군 전체에게 3턴간 보호막과 방어력 증가를 부여하며, 자신에게 수상한 빈틈(해제불가) 5스택을 부여하고 남다른 취향(해제불가)을 해제합니다. 수상한 빈틈이 최대 중첩이면 타격 피해량이 200% 증가합니다. 피해량과 보호막은 자신의 최대 생명력에 비례합니다.",
+                "en": "Restores 3 Toughness and gains Barrier and Peculiar Tastes (Undispellable) for 3 turns; 75% chance to Taunt all enemies for 1 turn. The skill changes to Fun’s Over. Barrier scales with own Max HP. Fun’s Over: triggers when hit while Peculiar Tastes is active. Grants all allies Barrier and DEF Up for 3 turns, gains 5 Suspicious Opening stacks and removes Peculiar Tastes. At maximum Suspicious Opening stacks, attack damage increases by 200%. Damage and Barrier scale with own Max HP.",
+                "ja": "自身の強靭度を3回復し、バリアと変わった嗜好(解除不可)を3ターン獲得。敵全体に75%の確率で1ターンの挑発を付与し、余興はここまでに変化する。バリアは自身の最大HPに比例。余興はここまで：変わった嗜好状態で被弾すると発動。味方全体に3ターンのバリアと防御力アップを付与し、自身に怪しい隙(解除不可)を5つ付与して変わった嗜好を解除する。怪しい隙が最大スタックなら攻撃時のダメージが200%上昇。ダメージとバリアは自身の最大HPに比例する。"
+              },
+              "levelDescription": {
+                "ko": "보호막 3% 증가",
+                "en": "Barrier increases by 3%",
+                "ja": "バリア3%増加"
+              },
+              "barriers": []
+            }
+          ]
+        }
+      ],
+      "blossomSkills": [],
+      "source": "https://ss.espr.gg/ko/database/characters/sera",
+      "capturedAt": "2026-12-31T04:43:14.310404+00:00"
     }
   ],
-  "lastNewSyncAt": "2026-12-03T03:24:50.551866+00:00"
+  "lastNewSyncAt": "2026-12-31T04:43:14.310404+00:00"
 }

@@ -7,13 +7,13 @@
     "en",
     "ja"
   ],
-  "arcanaCount": 89,
-  "eventCount": 221,
-  "choiceCount": 278,
+  "arcanaCount": 90,
+  "eventCount": 224,
+  "choiceCount": 283,
   "potentialCount": 64,
   "journeyBuffCount": 13,
-  "assetCount": 175,
-  "assetBytes": 10057228,
+  "assetCount": 176,
+  "assetBytes": 10241160,
   "localOnly": true,
-  "lastNewSyncAt": "2026-12-17T04:24:41.322Z"
+  "lastNewSyncAt": "2026-12-31T04:43:14.310404+00:00"
 }

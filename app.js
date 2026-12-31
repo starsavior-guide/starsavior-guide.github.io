@@ -5,6 +5,12 @@
   core.async = false;
 
   core.addEventListener("load", () => {
+    I18N_DATA.saviorNames.en["세라"] = "Sera";
+    I18N_DATA.subtitles.en["카페 스트레가"] = "Cafe Strega";
+    I18N_DATA.arcana.en["아아… 실수해 버렸네?"] = "Aah... My Mistake?";
+    I18N_DATA.saviorNames.ja["세라"] = "セラ";
+    I18N_DATA.subtitles.ja["카페 스트레가"] = "カフェ・ストレガ";
+    I18N_DATA.arcana.ja["아아… 실수해 버렸네?"] = "ああ…間違えちゃった";
     I18N_DATA.subtitles.en["나이트폴 이브"] = "Nightfall's Eve";
     I18N_DATA.subtitles.ja["나이트폴 이브"] = "ナイトフォール・イブ";
     I18N_DATA.arcana.en["여명의 무도"] = "Dance of Dawn";

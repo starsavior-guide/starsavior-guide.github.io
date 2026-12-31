@@ -7,13 +7,13 @@
     "en",
     "ja"
   ],
-  "saviorCount": 61,
-  "skillCount": 244,
+  "saviorCount": 62,
+  "skillCount": 248,
   "blossomSkillCount": 32,
-  "resonancePotentialCount": 183,
-  "buffCount": 99,
-  "assetCount": 384,
+  "resonancePotentialCount": 186,
+  "buffCount": 101,
+  "assetCount": 390,
   "localOnly": true,
-  "lastNewSyncAt": "2026-12-17T04:24:41.322Z",
+  "lastNewSyncAt": "2026-12-31T04:43:14.310404+00:00",
   "lastSkillSyncAt": "2026-12-17T05:35:21.601176+00:00"
 }

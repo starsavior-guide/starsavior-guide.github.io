@@ -2870,5 +2870,203 @@
     ],
     "capturedAt": "2026-10-15T03:45:28.701Z",
     "lastNewSyncAt": "2026-11-12T03:20:04.910Z"
+  },
+  "3004": {
+    "key": "sera",
+    "id": 3004,
+    "slug": "sera",
+    "file": "./3004.html",
+    "source": "https://ss.espr.gg/ko/database/characters/sera",
+    "capturedAt": "2026-12-31T04:43:14.310404+00:00",
+    "profile": {
+      "birthday": "5월 12일",
+      "height": "162cm",
+      "origin": "카페 스트레가",
+      "affiliation": "카페 스트레가",
+      "cvKr": "이다은",
+      "cvJp": "타나카 리에",
+      "name": "세라",
+      "description": "헤이즐과 카페 스트레가에서 일한다. 엉뚱하고 멍한 성격이며 고통을 즐기는 독특한 취향이 있다.",
+      "grade": "SSR",
+      "element": "별",
+      "className": "디펜더",
+      "attackType": "정신",
+      "portrait": "./data/savior-detail-assets/3004-portrait.webp",
+      "illustration": "./data/savior-detail-assets/3004-art-2.webp",
+      "illustrations": [
+        "./data/savior-detail-assets/3004-art-1.webp",
+        "./data/savior-detail-assets/3004-art-2.webp",
+        "./data/savior-detail-assets/3004-art-3.webp",
+        "./data/savior-detail-assets/3004-art-4.webp",
+        "./data/savior-detail-assets/3004-art-5.webp"
+      ],
+      "localized": {
+        "ko": {
+          "birthday": "5월 12일",
+          "height": "162cm",
+          "origin": "카페 스트레가",
+          "affiliation": "카페 스트레가",
+          "cvKr": "이다은",
+          "cvJp": "타나카 리에",
+          "name": "세라",
+          "description": "헤이즐과 카페 스트레가에서 일한다. 엉뚱하고 멍한 성격이며 고통을 즐기는 독특한 취향이 있다."
+        },
+        "en": {
+          "birthday": "May 12",
+          "height": "162 cm",
+          "origin": "Cafe Strega",
+          "affiliation": "Cafe Strega",
+          "cvKr": "Lee Da-eun",
+          "cvJp": "Rie Tanaka",
+          "name": "Sera",
+          "description": "Hazel’s eccentric coworker at Cafe Strega; rather absent-minded, with a peculiar fondness for pain."
+        },
+        "ja": {
+          "birthday": "5月12日",
+          "height": "162cm",
+          "origin": "カフェ・ストレガ",
+          "affiliation": "カフェ・ストレガ",
+          "cvKr": "イ・ダウン",
+          "cvJp": "田中理恵",
+          "name": "セラ",
+          "description": "カフェ・ストレガでヘーゼルと働く。ぼんやりした風変わりな性格で、苦痛を好む独特な嗜好を持つ。"
+        }
+      }
+    },
+    "journey": {
+      "source": "https://ss.espr.gg/ko/database/characters/sera/journey",
+      "baseStats": {
+        "str": 10,
+        "hp": 30,
+        "end": 30,
+        "focus": 10,
+        "prot": 10
+      },
+      "resonances": [
+        {
+          "step": 1,
+          "unlockLevel": 20,
+          "journeyStat": {
+            "type": "hp",
+            "value": 30
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 2,
+          "unlockLevel": 40,
+          "journeyStat": {
+            "type": "focus",
+            "value": 45
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 3,
+          "unlockLevel": 60,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_0002"
+        },
+        {
+          "step": 4,
+          "unlockLevel": 80,
+          "journeyStat": {
+            "type": "hp",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 5,
+          "unlockLevel": 100,
+          "journeyStat": {
+            "type": "focus",
+            "value": 60
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 6,
+          "unlockLevel": 120,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_0007"
+        },
+        {
+          "step": 7,
+          "unlockLevel": 140,
+          "journeyStat": {
+            "type": "hp",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 8,
+          "unlockLevel": 160,
+          "journeyStat": {
+            "type": "hp",
+            "value": 40
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 9,
+          "unlockLevel": 180,
+          "journeyStat": {
+            "type": "focus",
+            "value": 75
+          },
+          "stats": [],
+          "potential": null
+        },
+        {
+          "step": 10,
+          "unlockLevel": 200,
+          "journeyStat": null,
+          "stats": [],
+          "potential": "POTEN_PASSIVE_1002"
+        }
+      ],
+      "potentialCodes": [
+        {
+          "step": 3,
+          "code": "POTEN_PASSIVE_0002"
+        },
+        {
+          "step": 6,
+          "code": "POTEN_PASSIVE_0007"
+        },
+        {
+          "step": 10,
+          "code": "POTEN_PASSIVE_1002"
+        }
+      ],
+      "charm": {
+        "name": {
+          "ko": "매너클",
+          "en": "Manacles",
+          "ja": "マナクル"
+        },
+        "effect": {
+          "ko": "혼나기 딱 좋은 날 사용 후 자신에게 2턴간 수호를 부여합니다. 타격 후 대상에게 100% 확률로 2턴간 중독을 부여하며 중독 피해는 자신의 최대 생명력에 비례합니다.",
+          "en": "After A Fine Scolding, gain Guard for 2 turns. After attacking, inflict Poison for 2 turns with a 100% chance; its damage scales with own Max HP.",
+          "ja": "叱り日和使用後、自身に守護を2ターン付与。攻撃後、100%の確率で対象に中毒を2ターン付与し、中毒ダメージは自身の最大HPに比例する。"
+        },
+        "flavor": {
+          "ko": "굵은 사슬로 연결된 수갑. 착용자의 자유를 제한하지만 만족도는 높다고 한다.",
+          "en": "Heavy chain-linked manacles that restrict movement, yet seem to satisfy their wearer.",
+          "ja": "太い鎖でつないだ手錠。自由を制限するものだが、着用者の満足度は高いという。"
+        },
+        "image": "./data/savior-detail-assets/3004-charm.webp"
+      }
+    }
   }
 }
